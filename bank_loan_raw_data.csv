@@ -1,0 +1,1846 @@
+Loan_ID,Customer_Name,Gender,Married,Dependents,Education,Self_Employed,ApplicantIncome,CoapplicantIncome,LoanAmount,Loan_Amount_Term,Credit_History,Property_Area,Loan_Status,Application_Date,Bank_Branch
+LN2798,Emily Anderson,Female,no,1,GRADUATE,Yes,9535,8267,348,360,,Semiurban,Rejected,15-Sep-2023,Lahore Main
+LN1345,Ayesha Davis,Male,no,1,,,17399,5727,,,0,Semiurban ,approved,2021-05-19,karachi dha
+LN1233,John Brown,F,Yes,2,graduate,,5420,9520,,180,1,Urban,Y,2022-10-18,Lahore Main
+LN1048,Kashif Taylor,M,N,,,yes,11399,,,,1,Urban,N,06-10-2023,Lahore Main
+LN2340,Sana Chaudhry,,yes,0,Not Graduate,Yes,22766,3563,559,120,,Semiurban,Pending,2020-07-22,Islamabad F-7
+LN1173,Robert Chaudhry,male,No,1,GRADUATE,,16493,7988,,,1,Urban,REJECTED,25/01/2022,Islamabad F-7
+LN2657,Hira Smith,FEMALE,N,,,no,19933,2056,,120,0,rural,Y,2019-11-10,New York
+LN1252,Ayesha Chaudhry,male,Yes,0,Under Graduate,,9066,0,187,,,Semiurban,Rejected,07-May-2023,  Lahore Main  
+LN1408,Sara Raza,MALE,yes,,Graduate,,4604,5314,,,,URBAN,Approved,2022-10-04,ISLAMABAD F-7
+LN1629,Sarah Ansari,female,Y,1,,no,7137,5763,374,,1,Semi Urban,REJECTED,05-Jul-2022,Islamabad F-7
+LN1743,Omar Siddiqui,MALE,Yes,0,graduate,yes,6003,0,421,120,,Semiurban,approved,21/05/2020,ISLAMABAD F-7
+LN2389,Salman Sheikh,MALE,N,1,GRADUATE,No,15105,6257,,360,0,URBAN,N,2021-08-03,ISLAMABAD F-7
+LN2025,Sarah Butt,Female,N,,Not Graduate,,19536,41,,,0,Semiurban ,approved,11/08/2024,Karachi DHA
+LN2707,Michael Chaudhry,FEMALE,N,1,Under Graduate,No,5849,2644,182,240,1,URBAN,REJECTED,2022-01-13,Multan Cantt
+LN1727,Sara Sheikh,Male,No,,GRADUATE,Yes,24351,0,,,,Semiurban ,Y,2023-01-03,Lahore Main
+LN2402,Sara Siddiqui,MALE,N,1,Graduate,,18324,0,,360,1,Semiurban ,REJECTED,14-Apr-2020,Faisalabad
+LN1889,Anna Anderson,male,Y,1,graduate,No,13748,0,110,240,0,rural,Approved,20-Mar-2019,ISLAMABAD F-7
+LN1958,Imran Brown,Male,N,2,,Yes,7945,8834,607,180,,Urban,Approved,2022-08-10,New York
+LN2726,Bilal Siddiqui,,N,,graduate,Yes,10480,0,565,180,1,Rural,Y,23/11/2021,Karachi DHA
+LN2537,Salman Brown,F,Yes,,graduate,,10315,,419,,0,rural,Rejected,2024-08-18,  Lahore Main  
+LN1658,Faisal Williams,FEMALE,No,0,Under Graduate,,15948,8057,,360,0,Rural,Pending,14-May-2022,Islamabad F-7
+LN1309,Robert Jones,Female,Y,,Not Graduate,no,3336,5915,428,120,1,Semiurban,approved,12-10-2022,  Lahore Main  
+,,,,,,,,,,,,,,,
+LN1680,Kashif Miller,MALE,No,3+,Under Graduate,yes,7915,,506,180,0,Urban,Approved,2023-05-07,Faisalabad
+LN2105,Hira Ansari,F,Yes,,graduate,,8175,,185,180,0,URBAN,approved,2021-12-15,karachi dha
+LN1136,Hira Johnson,M,No,,Not Graduate,,23688,,,240,0,Semi Urban,REJECTED,2021-06-08,Karachi DHA
+LN1883,Omar Ansari,F,,3+,GRADUATE,,11262,0,,,1,URBAN,approved,01-14-2024,New York
+LN1755,Usman Raza,female,yes,1,Graduate,yes,10688,9644,,360,1,Urban,N,22/10/2021,Lahore Main
+LN2148,Mariam Chaudhry,Male,N,,Graduate,no,14214,,,240,,Rural,Pending,12-Aug-2020,karachi dha
+LN1023,Anna Taylor,female,N,,GRADUATE,no,9494,6965,580,360,0,Semiurban ,Approved,13/02/2024,  Lahore Main  
+LN2090,Laura Miller,,No,1,graduate,,9651,,,180,0,URBAN,Approved,11-Apr-2023,  Lahore Main  
+LN2752,John Chaudhry,female,no,,GRADUATE,Yes,3796,3506,683,360,1,Rural,N,16/06/2024,Islamabad F-7
+LN1817,Tariq Chaudhry,female,No,1,,yes,24518,9108,323,240,,Semi Urban,REJECTED,12/07/2024,Islamabad F-7
+LN1499,Ayesha Wilson,Female,yes,,Not Graduate,No,14506,4466,100,,1,Rural,approved,14-Feb-2021,Islamabad F-7
+LN1756,Faisal Farooq,,No,0,GRADUATE,No,18005,9431,,120,,URBAN,Pending,2020-11-03,Karachi DHA
+LN2692,James Ansari,M,no,1,,no,13527,0,615,240,1,Urban,Pending,09-10-2023,Multan Cantt
+LN2552,Kashif Anderson,F,N,0,Graduate,no,21696,380,149,120,,Semi Urban,Y,2023-02-07,Lahore Main
+LN1232,Usman Malik,female,no,1,Under Graduate,,16993,0,,180,1,Urban,N,2021-06-11,Faisalabad
+LN2509,Omar Brown,Male,Yes,1,Graduate,No,17960,0,269,,0,URBAN,REJECTED,2023-08-31,Islamabad F-7
+LN1916,Salman Johnson,F,N,2,Under Graduate,no,7610,4032,,,,Semi Urban,Y,23/05/2021,Islamabad F-7
+LN2316,Faisal Iqbal,F,Yes,,GRADUATE,yes,17782,0,567,180,1,rural,approved,03-12-2021,London Central
+LN1046,John Siddiqui,female,N,1,GRADUATE,Yes,22266,0,,120,1,URBAN,Rejected,27-Sep-2021,ISLAMABAD F-7
+LN2480,Kashif Chaudhry,MALE,N,0,,,3340,1851,501,,,Semi Urban,N,2023-02-09,Faisalabad
+LN1667,Hira Wilson,female,No,2,Graduate,,14926,,,,,URBAN,REJECTED,11/04/2019,New York
+LN1960,Robert Iqbal,male,,3+,Under Graduate,,14127,0,567,,0,Semiurban ,N,07/07/2023,London Central
+LN2182,Usman Farooq,M,No,,,no,23021,1644,,360,,Urban,Approved,14-Nov-2023,ISLAMABAD F-7
+LN2352,Fatima Iqbal,F,,1,Not Graduate,,3044,7669,,360,0,URBAN,REJECTED,07-10-2021,  Lahore Main  
+LN1472,Hassan Jones,M,no,0,GRADUATE,,6102,,,240,1,rural,N,07-08-2022,Karachi DHA
+LN1187,Michael Taylor,,No,,Graduate,,19628,8328,156,,0,rural,approved,26-Aug-2024,London Central
+LN1607,James Malik,,Yes,1,Graduate,,12217,4630,699,360,1,rural,N,05/04/2020,karachi dha
+LN1559,John Wilson,female,yes,0,Not Graduate,yes,15464,6607,,360,,Rural,approved,12-31-2020,ISLAMABAD F-7
+LN2663,Nadia Williams,Male,,1,graduate,no,3124,0,,360,1,Rural,approved,2020-06-30,Multan Cantt
+LN1590,Sana Miller,Female,,1,Not Graduate,No,16645,,122,120,,rural,Approved,2024-12-27,  Lahore Main  
+LN1068,Ahmed Smith,Female,yes,1,Under Graduate,,23014,0,,120,,Semi Urban,Y,25/05/2023,ISLAMABAD F-7
+LN2633,Sana Butt,F,No,0,Not Graduate,yes,20231,355,468,180,0,Semiurban,N,2022-08-01,karachi dha
+LN2089,Ali Chaudhry,M,No,,graduate,No,24100,0,,,1,Semi Urban,Approved,22-Sep-2021,Multan Cantt
+LN1699,Fatima Butt,male,no,1,Not Graduate,,18207,8411,691,,,Semiurban,Rejected,11-Dec-2021,Lahore Main
+LN2536,Sarah Taylor,female,No,0,GRADUATE,,2650,8267,208,240,,Semiurban,Pending,09-Dec-2023,Islamabad F-7
+LN2512,Nadia Wilson,female,Yes,,Not Graduate,No,22013,0,61,360,1,rural,N,05-16-2024,Lahore Main
+LN2412,Ahmed Khan,male,No,3+,Graduate,No,14025,0,238,,1,rural,Pending,06-28-2019,Karachi DHA
+LN1546,Sara Davis,,Y,3+,,No,15202,3845,,120,,Rural,approved,09-Jun-2024,London Central
+LN1312,David Jones,female,Yes,0,Not Graduate,yes,11335,4713,553,360,,Semiurban,REJECTED,10-01-2019,ISLAMABAD F-7
+LN1907,Hassan Johnson,Male,yes,3+,Not Graduate,No,2638,0,591,240,1,Semiurban,Y,12-29-2021,  Lahore Main  
+LN1457,Hassan Ansari,MALE,N,3+,Graduate,No,15472,1642,62,240,1,Urban,Approved,2019-02-25,Islamabad F-7
+LN2455,John Taylor,,Y,3+,Graduate,,4967,,,240,1,Semi Urban,approved,2023-06-02,Faisalabad
+LN1539,Emily Davis,Female,No,0,GRADUATE,Yes,5837,,180,,0,Rural,Y,2022-04-16,New York
+LN2598,David Sheikh,F,yes,3+,graduate,no,24991,0,297,240,0,rural,Y,01-23-2019,karachi dha
+LN1706,John Davis,Female,no,,GRADUATE,yes,5413,1151,,180,,Urban,Y,30/09/2023,Lahore Main
+LN1383,James Iqbal,Female,,,Graduate,,16129,0,113,360,1,rural,Y,2023-11-04,Karachi DHA
+LN2392,William Davis,FEMALE,,1,graduate,No,2151,,,360,1,Semi Urban,Rejected,2020-08-09,ISLAMABAD F-7
+LN1966,Zainab Wilson,F,N,0,GRADUATE,yes,21431,,,,1,rural,Y,07/11/2022,London Central
+LN1673,Faisal Iqbal,female,N,0,graduate,yes,17312,7941,242,120,,Urban,Y,03-09-2021,Faisalabad
+LN1657,Hira Ansari,M,yes,1,Under Graduate,No,18942,,337,,0,URBAN,Approved,11/06/2019,London Central
+LN1128,Omar Chaudhry,male,yes,,Under Graduate,Yes,1814,,553,,,URBAN,REJECTED,2020-11-16,ISLAMABAD F-7
+LN1662,James Chaudhry,Female,No,1,Not Graduate,yes,3628,0,399,180,0,Semi Urban,N,03-02-2024,Karachi DHA
+LN2323,Ayesha Williams,MALE,N,1,Graduate,Yes,6744,0,,240,,rural,Rejected,2020-09-14,  Lahore Main  
+LN1496,Mariam Iqbal,FEMALE,N,,graduate,yes,11207,1356,260,240,1,Rural,Approved,04-Jun-2021,London Central
+LN2224,Mariam Raza,FEMALE,yes,,graduate,yes,21962,,375,120,1,Urban,REJECTED,01-21-2024,Lahore Main
+LN1660,Emily Siddiqui,M,no,,graduate,Yes,23018,9032,689,120,1,Rural,REJECTED,06-Apr-2023,Lahore Main
+LN1998,Anna Sheikh,Male,N,1,GRADUATE,no,5889,,655,360,0,Rural,approved,01/03/2023,karachi dha
+LN2080,Laura Wilson,male,no,1,Under Graduate,No,15219,,596,,,Semiurban,Pending,10/12/2021,London Central
+LN1176,Hassan Williams,Male,No,3+,,No,8420,,311,360,1,Semi Urban,Approved,2019-03-22,Karachi DHA
+LN1655,Emily Raza,MALE,Y,2,graduate,,19960,9421,374,180,,Semi Urban,Rejected,06-16-2024,ISLAMABAD F-7
+LN1198,Hassan Wilson,female,No,,Under Graduate,yes,6221,182,176,360,0,URBAN,Pending,12-15-2019,Faisalabad
+LN1343,Hassan Farooq,male,Y,,graduate,no,4437,0,,240,,Semiurban ,approved,16-Jan-2023,Multan Cantt
+LN1122,Faisal Taylor,MALE,Y,,Under Graduate,Yes,19093,1392,413,360,,Semi Urban,Y,06-25-2023,London Central
+LN1485,Omar Raza,,,3+,,no,10035,0,163,360,0,Semiurban,approved,2021-01-09,Karachi DHA
+LN1967,David Taylor,,,1,GRADUATE,yes,18988,161,577,120,0,Urban,N,09/05/2019,London Central
+LN1843,Ahmed Taylor,F,No,1,graduate,Yes,20537,8099,,,,Semi Urban,Pending,07-07-2021,London Central
+LN2567,David Brown,Male,Y,1,,,17869,6960,,360,,URBAN,Approved,2022-09-23,London Central
+LN1267,Michael Anderson,Female,yes,,Graduate,Yes,2236,3438,,120,0,Semiurban,N,2023-12-12,Multan Cantt
+LN2624,Ahmed Malik,female,N,3+,,No,20199,3030,623,360,0,Semi Urban,Approved,20/12/2024,karachi dha
+LN1452,Faisal Brown,,Y,0,Not Graduate,,10483,9276,457,180,1,Semiurban ,Pending,23-Apr-2023,London Central
+LN1915,Omar Ansari,F,no,3+,Graduate,no,20297,,591,240,0,Urban,Rejected,13/05/2020,London Central
+LN1097,William Siddiqui,Male,Yes,0,Under Graduate,,22514,8590,,180,,Urban,approved,27-Oct-2020,Multan Cantt
+LN2249,Faisal Farooq,male,Y,0,GRADUATE,,22574,,669,,0,Urban,REJECTED,2020-11-19,Lahore Main
+LN2442,Bilal Miller,FEMALE,No,2,Graduate,Yes,16956,,,,1,rural,approved,03/09/2020,Lahore Main
+LN2443,Faisal Chaudhry,Male,Yes,,Graduate,,9802,1136,677,,0,Semi Urban,REJECTED,2022-08-29,Islamabad F-7
+LN2608,Imran Smith,M,N,0,graduate,yes,21822,0,,,,Semiurban ,REJECTED,15/11/2021,Karachi DHA
+LN1631,Sara Sheikh,MALE,,0,Not Graduate,,18959,0,280,,1,Rural,Pending,09-26-2020,Lahore Main
+LN2112,Ahmed Iqbal,Male,No,1,Not Graduate,Yes,21433,,,,1,rural,Y,03-Feb-2021,Lahore Main
+LN2413,William Miller,male,,0,graduate,Yes,24753,1880,180,360,0,Semiurban,N,02-Feb-2022,ISLAMABAD F-7
+LN2258,Anna Ansari,F,Yes,0,Under Graduate,yes,19653,5710,,,,URBAN,Approved,28/11/2019,New York
+LN1750,Imran Jones,male,Yes,0,,no,10972,4643,231,240,,Semiurban ,Pending,25-Sep-2019,New York
+LN2016,Tariq Chaudhry,M,N,0,Not Graduate,,19164,,660,180,1,Rural,Approved,12-14-2024,karachi dha
+LN1645,Anna Iqbal,F,No,,Not Graduate,yes,14671,6927,329,,1,URBAN,N,22-Aug-2023,Multan Cantt
+LN2652,Imran Davis,female,yes,1,Under Graduate,No,10089,,,120,,rural,Pending,09-26-2022,Faisalabad
+LN2675,Salman Anderson,F,Y,3+,Graduate,Yes,7630,3132,369,,1,Semiurban,Approved,2024-04-06,  Lahore Main  
+LN1195,James Miller,FEMALE,no,0,graduate,,7808,0,,,,Semiurban ,Rejected,2023-10-04,Faisalabad
+LN2300,Ayesha Smith,MALE,no,1,GRADUATE,no,4009,0,443,,1,Semiurban,Pending,10/01/2021,Multan Cantt
+LN1141,Kashif Miller,,,0,Not Graduate,yes,5659,7034,,,0,Semi Urban,Approved,25-Jul-2024,karachi dha
+LN1762,Imran Davis,female,No,3+,,,4428,0,,,1,Semiurban ,approved,2019-05-03,Lahore Main
+LN1644,Mariam Ansari,,yes,0,Not Graduate,Yes,7585,,261,360,1,Rural,Y,04-21-2020,Lahore Main
+LN1104,Michael Wilson,MALE,Y,,Not Graduate,No,7676,,,180,1,Urban,Pending,18-May-2019,ISLAMABAD F-7
+LN1773,Fatima Chaudhry,MALE,N,1,Not Graduate,Yes,4248,8137,147,360,,URBAN,N,2024-11-18,Lahore Main
+LN1189,Emily Ansari,,Y,1,,Yes,20198,8747,482,360,1,Rural,Approved,20/08/2019,Multan Cantt
+LN2743,Zainab Ansari,FEMALE,N,0,Not Graduate,Yes,12829,4172,101,180,1,rural,N,15/09/2022,Multan Cantt
+LN1870,Imran Williams,MALE,yes,1,Graduate,Yes,22710,3683,,360,1,rural,N,06-Jan-2022,Lahore Main
+LN2550,David Jones,female,no,,Not Graduate,,12999,3356,341,120,0,Rural,Pending,25-Sep-2019,London Central
+LN2767,Sana Miller,Female,Yes,,GRADUATE,,19096,0,243,,1,Semiurban ,Rejected,06-Nov-2023,Faisalabad
+LN2556,Mariam Williams,F,No,1,Not Graduate,Yes,9204,0,583,180,1,Semiurban ,approved,09-15-2023,London Central
+LN1483,Salman Williams,Male,,,Not Graduate,,11924,2595,151,,0,Semiurban ,REJECTED,01/12/2021,New York
+LN2599,Salman Williams,F,No,0,graduate,Yes,15948,,,180,0,Rural,Rejected,12-25-2024,London Central
+LN2725,Nadia Wilson,FEMALE,Yes,,Not Graduate,,16521,8024,,120,,rural,REJECTED,2023-10-24,karachi dha
+LN1892,Tariq Farooq,male,Y,0,,No,23175,5041,147,,,Urban,Pending,13-Jun-2019,Lahore Main
+LN2383,Sara Farooq,,yes,1,Under Graduate,,2951,,673,,0,Urban,Pending,06-12-2020,Karachi DHA
+LN1936,Robert Johnson,,N,,Not Graduate,yes,20582,0,,360,1,Semi Urban,approved,07/05/2022,Multan Cantt
+LN2508,Hassan Sheikh,,Yes,1,,,11886,0,,360,0,Semiurban ,Y,27/08/2021,New York
+LN2563,William Davis,FEMALE,yes,1,GRADUATE,No,16211,0,,,1,Semi Urban,Rejected,01-Sep-2019,ISLAMABAD F-7
+LN1563,David Brown,female,Y,3+,GRADUATE,yes,13328,91,,120,0,Urban,Pending,2022-01-23,Multan Cantt
+LN2440,Hira Johnson,Female,Y,2,graduate,,16292,,,,0,URBAN,Rejected,25-Dec-2022,  Lahore Main  
+LN2728,Sana Davis,Female,yes,0,Graduate,,16725,,,360,1,Urban,REJECTED,06-24-2022,  Lahore Main  
+LN1318,Sarah Butt,Female,Y,3+,Under Graduate,No,7554,9498,,360,0,Urban,Approved,27/02/2019,Faisalabad
+LN1321,Fatima Sheikh,FEMALE,N,1,Not Graduate,Yes,17610,0,454,,0,Urban,Y,2020-11-22,New York
+LN2006,Salman Khan,female,N,2,GRADUATE,,21996,0,,,0,Urban,Y,07-02-2020,New York
+LN1368,Omar Malik,,No,1,graduate,yes,13770,,,180,0,Semiurban ,Y,2024-06-25,Karachi DHA
+LN1774,William Ansari,female,,0,Graduate,,5170,0,,240,,Semi Urban,REJECTED,12-16-2021,ISLAMABAD F-7
+LN2200,William Iqbal,MALE,N,1,graduate,,8707,8389,540,360,0,Rural,Y,06-18-2023,Multan Cantt
+LN1891,Ali Williams,FEMALE,no,,Not Graduate,yes,1763,,,120,0,URBAN,Rejected,2022-03-16,  Lahore Main  
+LN1374,Sarah Miller,MALE,Yes,0,Graduate,yes,16731,0,325,180,,rural,Y,05-29-2020,ISLAMABAD F-7
+LN1777,Emily Siddiqui,male,Y,,,Yes,13520,,495,360,,Rural,REJECTED,2019-03-15,Faisalabad
+LN2364,Michael Anderson,Female,Yes,,graduate,no,12191,,,360,1,Rural,Y,11-30-2019,Lahore Main
+LN2008,Tariq Brown,,N,,Not Graduate,No,1816,4411,517,360,,Rural,REJECTED,2019-12-29,ISLAMABAD F-7
+LN2350,David Malik,MALE,no,0,Under Graduate,Yes,17519,5121,,360,,Semiurban ,approved,26-Aug-2021,  Lahore Main  
+LN2490,Kashif Brown,,,,Not Graduate,,24477,6863,678,,1,Rural,Approved,2023-04-01,Islamabad F-7
+LN2778,David Williams,F,No,3+,Under Graduate,Yes,19616,,,,0,Semiurban ,approved,13-Jan-2019,Islamabad F-7
+LN1278,Faisal Sheikh,male,N,0,GRADUATE,,4063,1279,,360,,Urban,REJECTED,03-Feb-2024,ISLAMABAD F-7
+LN1443,Ayesha Khan,F,N,2,GRADUATE,yes,1790,8668,176,360,0,Semiurban ,Y,21/10/2021,  Lahore Main  
+LN1638,Hassan Farooq,MALE,No,3+,graduate,,4581,0,,360,0,Urban,Pending,2019-02-21,New York
+LN1181,John Ansari,Female,No,0,Not Graduate,Yes,20143,,417,,,Semiurban ,Y,19-Jun-2020,  Lahore Main  
+LN2209,Faisal Brown,MALE,N,,graduate,Yes,7293,0,639,,,Semi Urban,approved,2024-05-06,London Central
+LN1351,Zainab Taylor,Female,,0,Graduate,,16667,,371,,,URBAN,Pending,12-21-2021,Islamabad F-7
+LN2287,Laura Raza,,yes,1,Not Graduate,Yes,3227,,,,0,Urban,Y,10-22-2023,New York
+LN1419,Sara Williams,Female,yes,1,graduate,Yes,20690,1000,57,360,0,rural,N,30-Jan-2019,ISLAMABAD F-7
+LN1636,Michael Taylor,F,,0,Under Graduate,Yes,3826,,,360,,Semiurban ,Rejected,2021-01-12,  Lahore Main  
+LN1508,William Sheikh,M,No,0,GRADUATE,yes,23733,4280,,360,1,Semi Urban,approved,24/07/2020,Multan Cantt
+LN1274,Sana Wilson,M,no,,Not Graduate,No,11874,0,58,,0,Semiurban ,approved,09-13-2019,karachi dha
+LN1230,Emily Anderson,FEMALE,No,1,Graduate,No,19029,,58,180,1,URBAN,Rejected,01-Nov-2022,Multan Cantt
+LN2735,Imran Farooq,Female,no,2,graduate,,21160,,320,360,1,Semi Urban,REJECTED,21/09/2023,ISLAMABAD F-7
+LN2741,William Anderson,Male,no,,Graduate,,12265,,,240,1,Semiurban,approved,19-Nov-2021,London Central
+LN1620,Laura Butt,Female,Y,0,Not Graduate,yes,4218,2991,195,180,,Semi Urban,approved,22/11/2024,ISLAMABAD F-7
+LN2312,Fatima Jones,M,no,,Graduate,yes,4547,,337,,0,URBAN,REJECTED,20/04/2023,ISLAMABAD F-7
+LN2313,Ali Johnson,male,yes,,graduate,,22533,1110,288,,0,rural,Y,31-Jan-2021,London Central
+LN2225,Sara Anderson,Male,No,,,Yes,19809,0,496,120,0,URBAN,REJECTED,20-Oct-2024,Karachi DHA
+LN1022,Sana Raza,,no,2,,Yes,18390,3848,,360,1,Rural,REJECTED,26-Oct-2019,London Central
+LN1988,Rabia Iqbal,Female,Yes,3+,Under Graduate,No,17042,5727,486,,0,Semiurban,N,2024-12-31,karachi dha
+LN2584,Ayesha Ansari,male,No,3+,Under Graduate,yes,10152,4748,,,1,rural,REJECTED,22-Jun-2022,  Lahore Main  
+LN2058,Rabia Taylor,male,N,0,graduate,No,10363,1028,389,120,1,Semiurban,Rejected,2020-07-25,ISLAMABAD F-7
+LN2722,Tariq Smith,FEMALE,N,1,Under Graduate,Yes,13539,,70,,1,URBAN,N,21-May-2021,ISLAMABAD F-7
+LN1562,Hira Miller,Female,Y,3+,Not Graduate,,15827,8029,621,,1,Rural,Approved,06-Feb-2023,New York
+LN1569,Sana Ansari,Male,,,Not Graduate,,8402,3398,,360,0,Semiurban ,Rejected,23/11/2021,  Lahore Main  
+LN1731,Usman Davis,MALE,no,1,,,11413,0,210,180,1,Urban,Approved,05-09-2019,London Central
+,,,,,,,,,,,,,,,
+LN2374,Fatima Anderson,female,yes,0,GRADUATE,Yes,13881,0,,,0,Rural,approved,28-Nov-2023,New York
+LN2586,Bilal Butt,female,,,Under Graduate,No,17253,6990,,,1,Semiurban,Y,15-Jan-2023,ISLAMABAD F-7
+LN1530,Hira Anderson,MALE,,,,,5078,,,180,1,URBAN,Y,02/09/2021,Lahore Main
+LN1564,John Davis,MALE,Yes,0,graduate,,16927,7446,534,360,1,Urban,Pending,19/09/2020,Islamabad F-7
+LN2539,Hassan Johnson,FEMALE,No,3+,Graduate,,2581,642,138,360,1,Rural,Y,08-31-2020,  Lahore Main  
+LN1873,Rabia Wilson,male,no,0,graduate,Yes,1691,,,360,1,URBAN,REJECTED,2022-04-06,Islamabad F-7
+LN1730,James Siddiqui,F,No,3+,GRADUATE,No,3425,0,,,1,Semiurban,N,09-24-2022,ISLAMABAD F-7
+LN2220,Ali Butt,Female,No,2,Graduate,Yes,23647,6352,267,,1,Semi Urban,Pending,2023-04-10,karachi dha
+LN2768,Sarah Khan,male,No,0,Under Graduate,,11293,0,419,360,0,Semiurban,N,2019-11-01,New York
+LN1486,Faisal Johnson,female,no,1,GRADUATE,Yes,15057,,698,,0,Rural,approved,11/02/2019,ISLAMABAD F-7
+LN1154,William Smith,Male,Yes,2,Under Graduate,,6141,0,,180,0,Semi Urban,REJECTED,06-18-2024,Islamabad F-7
+LN1411,Robert Williams,,yes,2,GRADUATE,,1698,853,,360,0,Semiurban ,N,17/04/2021,karachi dha
+LN2674,Rabia Raza,MALE,N,3+,,,15474,0,,120,1,Semiurban ,Y,2021-08-04,karachi dha
+LN1949,Salman Taylor,F,Yes,0,GRADUATE,Yes,21614,8314,,180,,Semi Urban,REJECTED,07-28-2024,ISLAMABAD F-7
+LN2617,Sana Smith,M,no,,,no,10396,4650,576,180,,Semiurban,Y,14-Oct-2021,ISLAMABAD F-7
+LN2771,Tariq Ansari,Male,Yes,3+,Not Graduate,Yes,13329,0,250,360,1,Urban,Pending,06-11-2019,Lahore Main
+LN1971,Rabia Malik,,,,,Yes,5376,0,258,120,,Urban,Approved,08-03-2021,Multan Cantt
+LN1290,Ahmed Smith,Male,no,1,Not Graduate,,23719,2440,,240,,Urban,REJECTED,07/07/2019,Islamabad F-7
+LN1059,Omar Johnson,Female,Y,3+,Not Graduate,,12972,1882,281,,0,Semiurban ,N,04-18-2019,Lahore Main
+LN1968,Bilal Jones,Male,no,,graduate,,21220,8759,417,,0,Urban,Pending,2021-02-17,New York
+LN1157,Sana Brown,male,no,,GRADUATE,yes,17211,,,360,1,Semiurban,Approved,10-31-2019,Islamabad F-7
+LN1041,Sana Brown,Male,No,1,Under Graduate,no,15984,2146,498,360,,rural,N,07/09/2021,Multan Cantt
+LN2786,Kashif Taylor,Male,Yes,1,Not Graduate,yes,1572,0,,240,0,rural,N,30/08/2023,Islamabad F-7
+LN1433,Rabia Raza,male,Yes,0,Graduate,Yes,5586,6931,,,0,URBAN,Rejected,07-01-2024,karachi dha
+LN1606,Bilal Sheikh,F,,1,GRADUATE,,7533,5934,315,180,1,Semi Urban,REJECTED,17-Oct-2023,  Lahore Main  
+LN1510,Imran Jones,MALE,no,,Graduate,,6106,3975,,360,,Semiurban ,REJECTED,30-May-2020,Lahore Main
+LN2267,Rabia Miller,FEMALE,no,0,GRADUATE,,21775,1326,,120,1,Urban,N,2020-12-28,Islamabad F-7
+LN2296,Nadia Brown,M,N,0,Under Graduate,no,9662,,,120,1,URBAN,approved,04-16-2021,Lahore Main
+LN1209,Salman Butt,male,no,0,Under Graduate,,5770,,,,1,Semi Urban,Pending,24/10/2023,  Lahore Main  
+LN1354,Ali Butt,male,No,,GRADUATE,no,16229,0,391,,,Semi Urban,REJECTED,30-Aug-2023,ISLAMABAD F-7
+LN2669,Anna Smith,Female,no,0,graduate,,22447,0,,360,0,Semiurban,Rejected,2021-06-10,New York
+LN2085,Hassan Williams,male,Y,2,Under Graduate,no,7196,0,,360,0,Semi Urban,Pending,20/10/2022,  Lahore Main  
+LN1039,David Smith,M,Yes,1,Not Graduate,,20738,9441,581,120,0,rural,REJECTED,2024-07-07,  Lahore Main  
+LN2144,Sana Anderson,,Y,0,Not Graduate,No,8971,7019,605,360,,rural,approved,23-Mar-2024,ISLAMABAD F-7
+LN1736,Imran Malik,Female,,0,Under Graduate,,2035,,,,1,Semiurban ,Rejected,05-13-2023,Islamabad F-7
+LN2439,David Khan,female,No,3+,graduate,,11230,,282,,0,Rural,Pending,10-Jan-2023,ISLAMABAD F-7
+LN1134,Ayesha Ansari,FEMALE,no,0,GRADUATE,No,24063,1529,,,,Rural,Approved,06-12-2023,Faisalabad
+LN2582,Salman Brown,FEMALE,Yes,1,Graduate,Yes,22248,,,,0,Semi Urban,REJECTED,2019-10-09,  Lahore Main  
+LN1237,Laura Chaudhry,male,,0,Not Graduate,Yes,20210,8026,,360,,Urban,Approved,04-May-2021,Karachi DHA
+LN1596,Faisal Jones,Male,,3+,,No,13413,0,327,,1,URBAN,Pending,11/11/2024,Faisalabad
+LN2796,Hira Sheikh,female,N,,GRADUATE,,12434,1152,494,120,1,rural,approved,2020-07-30,London Central
+LN1739,James Sheikh,F,No,,Not Graduate,,9701,1039,,240,,Semi Urban,approved,05-03-2019,London Central
+LN2469,Hassan Taylor,MALE,,2,Graduate,Yes,12548,0,,180,0,Rural,Y,12-Mar-2024,Multan Cantt
+LN2132,Sarah Smith,,no,,Under Graduate,yes,23725,,256,,1,Urban,N,01/09/2019,London Central
+LN1243,Imran Butt,female,N,0,,,3273,8846,,180,1,Semi Urban,Y,29-May-2023,ISLAMABAD F-7
+LN1941,Ali Iqbal,female,yes,,GRADUATE,no,24183,,195,360,0,Semiurban,N,15/07/2022,Lahore Main
+LN2483,Zainab Smith,Male,Y,,Not Graduate,No,9968,0,149,,1,Semi Urban,Pending,2023-03-04,karachi dha
+LN2233,Ali Anderson,F,No,2,graduate,No,23600,7518,180,,1,Rural,Pending,24-Feb-2019,Lahore Main
+LN2604,Zainab Farooq,female,yes,,,yes,18804,0,237,360,0,Semiurban ,REJECTED,29-Apr-2019,karachi dha
+LN1818,James Williams,M,No,0,Under Graduate,yes,17822,,646,360,0,rural,Rejected,2023-12-08,Islamabad F-7
+LN1111,Laura Malik,Male,no,2,,No,8667,0,681,,1,Urban,Approved,19-Dec-2024,Lahore Main
+LN2471,Hassan Brown,,Yes,0,graduate,no,15232,,63,,,Semiurban ,Approved,10-14-2023,  Lahore Main  
+LN2527,Salman Williams,MALE,Y,1,graduate,No,24284,5795,,360,1,Urban,Approved,2023-08-27,  Lahore Main  
+LN1096,William Ansari,MALE,N,,GRADUATE,,8035,1465,,240,,Rural,Approved,15-Jun-2023,Islamabad F-7
+LN2333,David Siddiqui,MALE,no,,,no,2105,5307,,360,1,Semiurban ,Pending,04-29-2024,Islamabad F-7
+LN1124,Ayesha Chaudhry,F,yes,1,GRADUATE,No,17324,0,357,360,,Semiurban,Y,23/03/2020,Faisalabad
+LN1920,Fatima Chaudhry,male,No,0,,Yes,11069,9178,,,1,URBAN,Approved,25/03/2023,ISLAMABAD F-7
+LN1362,Nadia Malik,male,Y,0,,,18532,4986,,360,0,Rural,Y,13-Jul-2023,Faisalabad
+LN2223,Mariam Miller,Male,yes,0,,Yes,3507,,571,,0,Semiurban ,approved,2021-02-21,Multan Cantt
+LN1901,Michael Malik,F,N,3+,GRADUATE,no,16560,8802,,360,1,URBAN,Y,31-Oct-2019,Multan Cantt
+LN1462,Rabia Brown,M,No,1,graduate,No,14116,6782,301,240,0,URBAN,Pending,26-Dec-2024,karachi dha
+LN2221,Hassan Wilson,MALE,no,1,,No,22475,9938,,360,0,Semiurban,REJECTED,2022-02-20,Karachi DHA
+LN1997,Usman Khan,Male,Y,1,graduate,No,18298,,,,0,Urban,approved,05/10/2019,Faisalabad
+LN2406,Zainab Williams,FEMALE,yes,0,GRADUATE,no,18378,9194,553,240,1,Semiurban,REJECTED,07-06-2019,ISLAMABAD F-7
+LN2559,Ayesha Iqbal,,yes,1,,Yes,2349,0,,,1,Semiurban ,approved,2024-03-22,karachi dha
+LN1094,Faisal Johnson,,,0,graduate,Yes,23671,0,,240,,Semiurban,Y,16/05/2024,Faisalabad
+LN1199,David Johnson,female,no,2,Not Graduate,No,8734,0,612,120,,Urban,approved,07/02/2020,ISLAMABAD F-7
+LN1299,Anna Khan,MALE,Yes,0,GRADUATE,,2601,,296,,,URBAN,Rejected,06-27-2020,Multan Cantt
+LN1803,Anna Taylor,Female,yes,,Not Graduate,yes,4108,,401,180,0,Rural,REJECTED,26/06/2021,New York
+LN1056,John Khan,Male,no,,GRADUATE,,5037,1323,,360,,rural,Pending,24-Aug-2022,ISLAMABAD F-7
+LN2606,Sana Farooq,F,Y,0,,Yes,8286,,59,240,0,Urban,N,03-Jul-2019,New York
+LN2573,Hira Miller,M,Y,,Graduate,no,5038,135,,,1,Rural,Y,05-02-2020,New York
+LN2438,Michael Malik,MALE,N,2,GRADUATE,,13176,0,,240,0,Urban,REJECTED,01-Jan-2021,London Central
+LN2385,William Butt,F,Y,1,graduate,Yes,21303,1364,665,,1,Semiurban,N,02-26-2024,Karachi DHA
+LN2581,Zainab Siddiqui,F,No,,graduate,yes,24694,,,180,0,Semiurban ,Rejected,07-Feb-2022,Islamabad F-7
+LN1854,Salman Brown,MALE,no,,Graduate,yes,10089,,503,360,1,Semiurban ,approved,30/07/2022,Faisalabad
+LN1466,Bilal Malik,Male,Y,2,Under Graduate,No,14488,4227,,120,1,rural,REJECTED,27/05/2020,London Central
+LN1575,Sara Johnson,FEMALE,N,0,Not Graduate,,12636,,,240,0,Urban,Rejected,21-May-2022,Karachi DHA
+LN2337,Hassan Farooq,male,No,0,Under Graduate,,8544,,,240,,Semi Urban,Approved,2019-12-06,Multan Cantt
+LN2137,Salman Farooq,Female,No,0,,,1897,,,,1,Semiurban,Rejected,2022-01-05,Faisalabad
+LN2081,Rabia Siddiqui,male,Yes,3+,,,20877,3889,359,360,1,Semiurban,N,11-Sep-2023,Lahore Main
+LN2430,David Taylor,male,yes,1,Not Graduate,,22748,0,99,,,Semi Urban,Approved,12-07-2019,London Central
+LN1292,Michael Taylor,,No,1,Not Graduate,Yes,7183,2314,,240,0,rural,Approved,2020-06-30,ISLAMABAD F-7
+LN1782,Omar Chaudhry,,,1,Under Graduate,no,12325,0,,180,0,Urban,Rejected,07-02-2021,Islamabad F-7
+LN2678,Rabia Brown,female,N,1,Graduate,,4760,0,,240,,Semiurban,Y,02-10-2019,Lahore Main
+LN1360,Bilal Johnson,F,,2,Graduate,No,15888,5592,567,120,1,Semi Urban,N,08-27-2023,Faisalabad
+LN2076,Usman Johnson,MALE,,,Graduate,yes,8967,6960,77,240,,URBAN,Y,2021-05-14,London Central
+LN2656,Ayesha Jones,female,Y,2,Not Graduate,No,8742,7069,,,,Semiurban ,N,12-05-2023,Lahore Main
+LN1711,Zainab Iqbal,M,No,,Under Graduate,no,9497,0,,120,1,Urban,REJECTED,23-Nov-2023,London Central
+LN1302,John Wilson,Female,Y,3+,Not Graduate,yes,17179,9504,,360,,URBAN,approved,2019-08-12,New York
+LN2395,Hassan Miller,FEMALE,Y,3+,graduate,no,7992,0,,120,0,Semi Urban,N,2021-05-02,Islamabad F-7
+LN1076,Kashif Iqbal,Female,,1,Not Graduate,Yes,13044,7612,114,360,1,Rural,Approved,2021-03-28,New York
+LN1313,Faisal Taylor,MALE,,0,,,13729,287,216,180,1,URBAN,Y,07-08-2020,Islamabad F-7
+LN1135,Imran Sheikh,Female,Yes,3+,GRADUATE,Yes,20953,132,,240,1,Rural,REJECTED,2020-01-01,Karachi DHA
+LN2066,Sara Sheikh,female,no,0,,Yes,2196,610,337,360,,Semi Urban,REJECTED,13-Aug-2019,London Central
+LN2198,Tariq Smith,F,no,1,Under Graduate,,24367,0,667,360,,Urban,Y,05-05-2022,Islamabad F-7
+LN1885,Sana Miller,MALE,Yes,0,Not Graduate,yes,24573,884,74,,0,Semiurban,Rejected,07-14-2022,Karachi DHA
+LN1467,Salman Malik,female,no,2,,,4029,,,,1,Rural,approved,2020-03-20,Karachi DHA
+LN1480,Sana Brown,F,No,2,Under Graduate,no,24062,0,139,,1,rural,REJECTED,29-Feb-2020,ISLAMABAD F-7
+LN1760,Zainab Anderson,female,N,0,Not Graduate,no,11184,9525,105,360,1,URBAN,Y,2020-07-07,karachi dha
+LN1637,David Butt,F,Yes,1,GRADUATE,,23957,2269,,120,0,Semi Urban,REJECTED,29-Oct-2021,Karachi DHA
+LN2444,Salman Smith,F,yes,1,,,2138,1881,,180,1,Rural,Rejected,2019-07-15,Faisalabad
+LN2757,Ahmed Farooq,FEMALE,No,3+,,,9800,0,,360,,Semi Urban,REJECTED,2019-12-23,London Central
+LN2290,Emily Anderson,,,3+,Graduate,no,9548,0,146,,,Semiurban,approved,04/01/2022,Multan Cantt
+LN1614,Kashif Anderson,MALE,,2,GRADUATE,No,7222,5981,,120,1,Semi Urban,approved,12-22-2021,Lahore Main
+LN2353,Emily Taylor,MALE,no,1,,yes,18544,844,693,,1,rural,N,20-Sep-2020,Lahore Main
+LN2616,Imran Siddiqui,Male,No,1,Graduate,no,21018,3446,390,,1,rural,N,03/07/2020,  Lahore Main  
+LN2623,Ahmed Miller,,Y,1,,,13683,0,,,0,Rural,Approved,24-Oct-2020,Multan Cantt
+LN1587,Mariam Wilson,,no,3+,GRADUATE,no,16701,6554,,,1,Semi Urban,Rejected,07-Feb-2020,ISLAMABAD F-7
+LN1650,Michael Sheikh,MALE,Y,0,Under Graduate,,7067,,53,,1,Semiurban ,Pending,05/05/2020,Lahore Main
+LN1315,Ayesha Wilson,F,,2,Graduate,No,10721,0,,,0,Semiurban ,Pending,2024-11-23,London Central
+LN1693,Sana Williams,F,No,,Graduate,yes,11651,0,181,360,1,Urban,Pending,12-Jan-2021,Multan Cantt
+LN1203,Mariam Miller,Female,no,1,Under Graduate,Yes,21620,2717,,360,0,Semi Urban,N,21-Aug-2020,New York
+LN1272,Rabia Brown,female,Y,3+,Under Graduate,No,8323,,,180,,Semi Urban,Approved,2024-06-16,ISLAMABAD F-7
+LN2376,Ayesha Taylor,,,0,graduate,No,6191,105,,180,1,Semiurban,N,03-May-2019,karachi dha
+LN1670,Imran Davis,Male,yes,2,graduate,,11678,2120,,120,0,URBAN,Approved,14-Mar-2019,New York
+LN1271,Faisal Khan,Female,no,1,graduate,no,12923,0,,360,,Urban,N,22-May-2022,London Central
+LN1363,Anna Wilson,FEMALE,N,1,,no,11380,2064,,360,1,Semiurban ,Y,2020-10-17,Lahore Main
+LN1576,Hira Williams,male,no,2,graduate,yes,23627,6909,457,240,,Urban,approved,20-Feb-2020,Lahore Main
+LN1805,Usman Khan,female,yes,1,,,3941,9814,,360,0,Semiurban,N,2019-06-04,New York
+LN1661,Emily Farooq,MALE,yes,1,Under Graduate,no,12845,4285,,360,1,Semi Urban,Approved,2022-07-29,Lahore Main
+LN1492,Ahmed Davis,FEMALE,Yes,0,GRADUATE,Yes,12211,0,341,240,1,Rural,N,2023-07-08,karachi dha
+LN2168,John Smith,Male,N,1,Not Graduate,No,10947,,,360,1,Semiurban,Y,2020-08-03,Karachi DHA
+LN2716,Hira Taylor,Female,yes,1,Graduate,yes,15843,,,360,1,Semiurban,Approved,05-26-2020,Islamabad F-7
+LN2001,Emily Williams,female,Yes,,Graduate,No,19396,0,,,,Rural,REJECTED,24/08/2023,Karachi DHA
+LN2347,Tariq Khan,F,no,0,GRADUATE,yes,17935,8698,,240,0,Rural,Rejected,21-May-2022,Lahore Main
+LN1600,Ayesha Ansari,FEMALE,Yes,1,Under Graduate,no,15656,,,180,,Urban,N,07/08/2021,Multan Cantt
+LN2255,Fatima Farooq,male,,3+,Under Graduate,Yes,24337,5156,700,180,0,Urban,Approved,24/09/2023,New York
+LN1955,Laura Khan,Male,,,Not Graduate,,17812,5139,,,1,Semi Urban,approved,01-May-2020,Islamabad F-7
+LN2422,Usman Williams,Male,no,0,Graduate,Yes,15944,9821,,360,1,rural,Approved,2024-03-29,Faisalabad
+LN1366,Laura Brown,Female,Yes,0,GRADUATE,No,13601,,648,,1,URBAN,Y,28-Jun-2024,Islamabad F-7
+LN1841,Anna Johnson,,Y,3+,Under Graduate,no,1877,0,315,240,1,Semiurban,REJECTED,19/01/2020,Faisalabad
+LN2492,Robert Sheikh,Female,No,1,Not Graduate,,7595,0,454,120,,Semiurban,approved,09-22-2024,karachi dha
+LN2114,Mariam Sheikh,Female,Y,0,,,12898,5740,,240,1,Rural,N,11-18-2020,Islamabad F-7
+LN2272,Faisal Ansari,Male,Yes,0,graduate,No,4147,,,120,0,Semiurban,N,04-23-2019,Karachi DHA
+LN2048,Sana Malik,F,N,0,Graduate,yes,7997,4158,,,1,Semiurban ,N,10/12/2023,ISLAMABAD F-7
+LN2292,Imran Farooq,Male,Y,0,Graduate,yes,19166,,,,,Rural,approved,2022-08-23,ISLAMABAD F-7
+LN2106,William Miller,Male,,,GRADUATE,Yes,2894,0,663,360,,Semi Urban,N,01/03/2022,Karachi DHA
+LN1031,David Miller,M,Y,,GRADUATE,no,20914,4569,633,120,1,URBAN,N,24/08/2022,  Lahore Main  
+LN1054,Usman Chaudhry,female,Yes,3+,Under Graduate,No,9134,4542,,360,,Semiurban ,Approved,2020-06-23,New York
+LN1446,Ayesha Butt,Male,No,2,graduate,,23927,0,,120,1,Urban,N,23/10/2023,ISLAMABAD F-7
+LN1379,Fatima Sheikh,M,,3+,Not Graduate,no,24570,0,250,,1,rural,Pending,16/07/2024,karachi dha
+LN2568,Laura Chaudhry,FEMALE,yes,1,GRADUATE,no,21758,0,,360,1,Urban,approved,2020-08-09,Multan Cantt
+LN2653,Tariq Iqbal,F,no,,Graduate,No,4129,,310,180,1,Semiurban ,REJECTED,2020-04-03,ISLAMABAD F-7
+LN1065,Bilal Farooq,female,No,2,,Yes,19972,9248,,240,1,URBAN,REJECTED,05-25-2022,ISLAMABAD F-7
+LN2210,Michael Sheikh,Male,No,2,Not Graduate,Yes,22014,,539,180,1,Rural,Rejected,11/09/2020,  Lahore Main  
+LN1951,Tariq Sheikh,male,,2,Graduate,,13587,0,380,180,1,Rural,Pending,07-25-2022,ISLAMABAD F-7
+LN2179,Hassan Smith,M,,2,,,6888,5643,245,240,0,Semi Urban,Pending,2022-05-16,Faisalabad
+LN2734,Sana Miller,female,yes,1,GRADUATE,,16451,3957,456,360,1,Rural,Y,04-12-2021,karachi dha
+LN2149,Salman Iqbal,female,yes,,,yes,9449,,385,360,0,URBAN,N,25/10/2024,Faisalabad
+LN2718,James Williams,FEMALE,yes,0,GRADUATE,,19841,8368,372,120,0,Urban,N,2019-12-19,London Central
+LN2215,Hira Williams,FEMALE,no,0,Under Graduate,no,18254,9465,426,120,1,Semi Urban,Rejected,2022-07-13,London Central
+LN1254,Sarah Malik,MALE,N,1,GRADUATE,,22517,0,512,180,0,rural,REJECTED,10-Jun-2019,karachi dha
+LN2124,Usman Butt,Male,Yes,,graduate,No,15672,,528,180,0,Urban,REJECTED,2024-09-04,London Central
+LN1965,Sarah Jones,M,No,0,GRADUATE,yes,17070,9670,498,240,1,rural,Approved,02-17-2024,  Lahore Main  
+LN2082,Nadia Anderson,male,Yes,1,Under Graduate,no,21398,2660,,,,Rural,N,11/08/2019,Karachi DHA
+LN1768,Tariq Davis,FEMALE,No,3+,GRADUATE,,18812,0,,,0,rural,Pending,13-Jun-2022,Multan Cantt
+LN1011,Nadia Smith,Female,No,3+,Not Graduate,,6093,,613,,0,Semiurban ,Approved,18/01/2020,Islamabad F-7
+LN1164,Sarah Butt,M,,1,GRADUATE,yes,22956,2821,197,360,1,Semiurban,Y,2021-08-31,  Lahore Main  
+LN2547,Ali Williams,MALE,no,,,,14714,,354,180,0,rural,Pending,2023-01-07,Lahore Main
+LN1382,Sara Iqbal,female,No,1,graduate,Yes,21989,9708,306,240,0,Semiurban,N,08-11-2019,karachi dha
+LN1333,David Davis,Male,Yes,1,graduate,,3583,1479,291,360,,Semiurban ,Pending,11-21-2024,  Lahore Main  
+LN1303,Kashif Jones,FEMALE,Y,1,GRADUATE,,23726,6031,518,240,0,Semiurban,Approved,23/03/2020,Multan Cantt
+LN1934,Ahmed Ansari,Female,,,Graduate,no,11374,,394,,0,Rural,N,2020-05-29,Faisalabad
+LN2284,Usman Raza,MALE,Yes,3+,Graduate,no,21616,0,,360,1,Semi Urban,approved,03-02-2023,karachi dha
+LN2648,Bilal Ansari,FEMALE,Yes,2,GRADUATE,Yes,5716,0,,240,,Urban,Pending,10-06-2019,ISLAMABAD F-7
+LN2044,David Davis,,Y,,GRADUATE,,12608,9612,,,0,URBAN,Rejected,07/07/2023,  Lahore Main  
+LN2320,Mariam Smith,male,no,3+,graduate,Yes,4355,1373,,,1,Urban,approved,2021-07-04,Faisalabad
+LN2043,Ali Johnson,Male,N,2,GRADUATE,No,12227,7029,,,,Semi Urban,approved,13-Aug-2023,Lahore Main
+LN2500,Ali Siddiqui,M,Y,0,,,15630,2921,,120,0,URBAN,Y,2023-11-28,Lahore Main
+LN2278,Fatima Williams,,Y,3+,Graduate,Yes,23877,3732,,,0,Semiurban ,Y,10/04/2020,  Lahore Main  
+LN1921,Hira Raza,F,N,0,GRADUATE,No,22321,0,456,120,1,Semiurban ,Rejected,26-Jan-2019,New York
+LN2750,Laura Miller,F,Yes,,GRADUATE,,14168,6691,471,,,Semiurban ,Rejected,15-Jun-2021,New York
+LN1687,Imran Ansari,MALE,yes,,graduate,yes,17704,6681,,180,1,Semiurban,Y,26-Mar-2024,karachi dha
+LN1478,Anna Jones,male,no,1,Graduate,,10111,0,,240,,rural,N,11-Nov-2020,Faisalabad
+LN1970,Michael Johnson,MALE,,,Graduate,,13161,0,,,1,rural,Y,20-Apr-2022,  Lahore Main  
+LN2577,Omar Johnson,male,no,3+,,yes,17958,2442,,180,,Semiurban,Rejected,2022-09-01,Karachi DHA
+LN2361,Hira Iqbal,Male,no,0,Under Graduate,Yes,19999,3759,167,,1,Urban,Pending,10-11-2019,karachi dha
+LN1838,Faisal Taylor,M,No,3+,Not Graduate,yes,24073,9750,646,360,1,Semiurban ,Approved,10-02-2019,Islamabad F-7
+LN1426,Nadia Khan,,,,graduate,No,11226,9854,,120,0,Semi Urban,Approved,25-Jan-2022,Faisalabad
+LN1953,Hira Butt,female,No,1,Not Graduate,,20305,0,,360,,Rural,N,11-09-2019,Multan Cantt
+LN1616,Imran Wilson,FEMALE,No,0,graduate,no,23008,,,180,0,rural,Rejected,07/08/2020,Karachi DHA
+LN1503,Ahmed Khan,M,,3+,Under Graduate,,6303,,,,1,Semiurban,approved,2024-02-23,New York
+LN1541,Hira Jones,male,Y,0,Graduate,No,19985,,380,120,,Rural,Rejected,21/06/2019,London Central
+LN1642,John Raza,M,yes,2,GRADUATE,No,22023,0,,360,1,rural,REJECTED,06-Jun-2022,Multan Cantt
+LN2307,Usman Williams,FEMALE,Y,1,,Yes,19662,8124,,,1,Semi Urban,Rejected,03-14-2022,Islamabad F-7
+LN1982,Fatima Williams,male,Y,0,GRADUATE,,15590,0,87,360,0,rural,approved,18/05/2024,ISLAMABAD F-7
+LN2686,Anna Jones,FEMALE,no,,,no,3582,1252,671,360,0,Rural,Pending,13/02/2024,Lahore Main
+LN1646,Laura Raza,FEMALE,yes,0,,,14458,0,212,360,0,rural,approved,11-16-2020,London Central
+LN2022,Nadia Jones,Male,Y,,GRADUATE,,14195,0,502,,0,URBAN,Pending,01-09-2022,  Lahore Main  
+LN1746,Fatima Chaudhry,male,N,3+,GRADUATE,Yes,20397,3072,,360,,URBAN,Rejected,12-01-2024,New York
+LN2342,Mariam Sheikh,FEMALE,no,1,graduate,Yes,20262,1572,397,240,1,rural,Pending,29/12/2020,karachi dha
+LN1391,Tariq Williams,F,yes,,,No,21686,2434,,,0,Semiurban ,Pending,25/06/2024,Karachi DHA
+LN1887,Zainab Jones,F,Yes,,graduate,Yes,17632,0,,,1,Rural,Y,2019-09-27,Lahore Main
+LN2797,James Iqbal,female,yes,,Graduate,Yes,18775,7353,,,0,Semi Urban,Pending,06-18-2019,Karachi DHA
+LN2754,Tariq Farooq,Male,no,,,,7992,,,,1,URBAN,REJECTED,2019-04-09,  Lahore Main  
+LN2712,Salman Raza,female,no,,Not Graduate,Yes,21563,5101,213,,1,rural,Y,20/04/2019,London Central
+LN2760,Imran Taylor,Female,,2,,No,9616,0,,,1,Urban,REJECTED,2021-05-30,karachi dha
+LN2671,Usman Farooq,male,No,,GRADUATE,Yes,16186,,454,120,1,rural,Y,06-Aug-2024,Islamabad F-7
+LN2635,Ahmed Miller,Female,N,,Graduate,Yes,4171,,644,120,0,rural,Approved,29/09/2022,  Lahore Main  
+LN2548,Usman Miller,F,No,0,Not Graduate,no,7034,9273,,360,,URBAN,Rejected,11-19-2021,ISLAMABAD F-7
+LN2321,Ahmed Siddiqui,M,Yes,,GRADUATE,,3054,5907,377,240,,Semiurban ,Y,06/11/2023,Multan Cantt
+LN1204,Ahmed Iqbal,FEMALE,No,1,graduate,yes,2902,,,360,,rural,Y,01-25-2022,ISLAMABAD F-7
+LN1572,Omar Malik,female,,1,GRADUATE,no,10326,2726,,360,,Rural,Rejected,2022-09-26,Karachi DHA
+LN1129,Ali Iqbal,M,Yes,0,Not Graduate,,20035,0,,,0,Semiurban ,approved,20-Jun-2019,karachi dha
+LN2370,Rabia Davis,MALE,yes,,graduate,yes,23572,,220,,0,Rural,approved,09-07-2024,Multan Cantt
+LN1394,Salman Smith,MALE,no,,GRADUATE,no,13542,2942,,360,1,Semiurban ,Pending,2024-10-01,Multan Cantt
+LN1380,Fatima Taylor,male,Yes,2,,Yes,8969,0,,,0,URBAN,Approved,2023-10-16,New York
+LN1604,Ayesha Sheikh,female,No,1,,no,3007,6390,671,360,1,Urban,Y,11-04-2022,karachi dha
+LN1813,Laura Sheikh,male,No,2,,Yes,11489,132,318,180,0,Semi Urban,Pending,03-12-2024,Lahore Main
+LN1520,Kashif Brown,,,1,graduate,No,23859,7761,,,1,URBAN,REJECTED,2023-03-21,ISLAMABAD F-7
+LN2065,Fatima Ansari,Female,no,0,,Yes,2114,1382,,360,0,Rural,Rejected,10-18-2020,  Lahore Main  
+LN2317,Sarah Smith,,,1,graduate,No,13449,,,120,0,Semiurban ,Pending,08-26-2019,Karachi DHA
+LN2071,Hassan Iqbal,M,yes,,graduate,No,16200,2711,,,0,URBAN,N,14-Jul-2020,karachi dha
+LN1123,Ayesha Khan,Female,yes,3+,Under Graduate,,18499,,,120,1,URBAN,Approved,25-Apr-2022,Karachi DHA
+LN2742,Sara Jones,male,no,1,GRADUATE,No,12001,7670,466,360,1,Semi Urban,Rejected,08/06/2021,ISLAMABAD F-7
+LN1393,Anna Raza,FEMALE,,3+,GRADUATE,No,11526,0,,240,0,Semiurban,Rejected,18-Jun-2019,karachi dha
+LN1119,Faisal Sheikh,F,yes,3+,,,17746,0,390,,,Semiurban,REJECTED,03-Oct-2022,ISLAMABAD F-7
+LN1033,Usman Williams,female,yes,1,GRADUATE,,12764,7434,,360,,Rural,approved,04/05/2020,Faisalabad
+LN1792,Faisal Wilson,F,no,1,Not Graduate,No,3935,0,,360,0,Semiurban ,REJECTED,2022-04-19,Karachi DHA
+LN2092,Imran Williams,Female,no,,Not Graduate,No,20833,2528,378,,1,rural,Pending,15-Mar-2024,  Lahore Main  
+LN2691,Sana Miller,,Y,2,,,2525,634,59,,,rural,approved,2024-07-18,Karachi DHA
+LN1822,John Taylor,male,,1,,Yes,10582,0,676,360,1,URBAN,Approved,11-May-2021,Karachi DHA
+LN1983,Ali Wilson,female,,1,Not Graduate,Yes,14921,4759,351,120,,rural,N,10-17-2024,ISLAMABAD F-7
+LN1117,Kashif Butt,Female,Yes,0,GRADUATE,yes,4849,,155,120,0,Urban,Pending,21-Aug-2022,Lahore Main
+LN2578,Anna Jones,,N,2,Under Graduate,Yes,3009,5988,,360,1,URBAN,REJECTED,20-Apr-2024,London Central
+LN2357,Fatima Wilson,,Yes,3+,GRADUATE,,4767,0,,180,1,Urban,approved,09/11/2024,Faisalabad
+LN2116,Ali Chaudhry,female,yes,1,graduate,,8022,,285,240,1,Semiurban ,Approved,18-Jul-2022,Lahore Main
+LN2642,Bilal Farooq,male,no,0,GRADUATE,,12455,0,,360,,Semiurban ,Y,09-23-2019,Multan Cantt
+LN1168,Nadia Malik,male,,3+,Not Graduate,,23706,0,,360,,Urban,Rejected,10-30-2021,Multan Cantt
+LN2192,Anna Khan,Male,N,,GRADUATE,,3433,2221,533,180,0,rural,Y,2020-03-31,New York
+LN1172,Usman Johnson,female,N,0,GRADUATE,yes,13679,0,533,,,URBAN,Pending,07-May-2022,Lahore Main
+LN2061,Robert Anderson,Male,No,1,GRADUATE,,23307,8515,,,,rural,Rejected,06-Aug-2022,  Lahore Main  
+LN1742,James Malik,F,No,0,Under Graduate,no,2775,,,,1,Urban,Pending,2023-01-30,  Lahore Main  
+LN2377,Robert Brown,,Y,,Under Graduate,no,8993,9668,175,240,1,Urban,Pending,28-Aug-2022,London Central
+LN1214,Ali Raza,,yes,3+,Graduate,,18229,590,50,120,,URBAN,approved,07-Jun-2023,ISLAMABAD F-7
+LN2130,Mariam Siddiqui,FEMALE,yes,2,,No,18015,8055,259,360,,rural,Y,2024-06-01,New York
+LN1830,William Jones,F,no,0,Under Graduate,Yes,16010,4670,307,,1,Rural,N,25-Oct-2021,London Central
+LN2764,Ayesha Butt,FEMALE,N,0,,,19602,0,310,360,0,Semi Urban,Y,2024-10-29,karachi dha
+LN2447,Sara Khan,MALE,Yes,,GRADUATE,yes,-500,4708,389,360,1,Semi Urban,Y,25-Jan-2020,London Central
+LN2329,Anna Chaudhry,Male,Yes,1,,No,14023,9652,507,180,0,Urban,Rejected,2022-09-10,Multan Cantt
+LN1226,Salman Chaudhry,Female,N,,graduate,No,9606,0,,,1,URBAN,N,20-Jan-2022,Islamabad F-7
+LN1057,Mariam Siddiqui,FEMALE,Y,,Graduate,,19566,,,,1,URBAN,REJECTED,01-25-2020,London Central
+LN2101,Sara Anderson,Female,,,,Yes,24046,7918,,360,1,Semiurban,REJECTED,02-27-2021,Lahore Main
+LN2178,Zainab Wilson,MALE,,,Under Graduate,,14168,4507,170,120,1,Semiurban ,Rejected,04-May-2022,London Central
+LN1349,Rabia Anderson,MALE,Yes,,graduate,,7606,,208,360,,Semi Urban,Pending,12-10-2019,  Lahore Main  
+LN1610,Omar Ansari,Female,Yes,0,Not Graduate,,12920,3304,,180,0,Semiurban ,approved,22/04/2019,  Lahore Main  
+LN2070,Mariam Wilson,FEMALE,Yes,1,GRADUATE,,11323,2994,,240,1,Semiurban,N,2021-12-30,  Lahore Main  
+LN1526,Ahmed Chaudhry,FEMALE,No,0,Graduate,yes,21239,,540,360,1,rural,Rejected,07-20-2024,Faisalabad
+LN1473,Michael Brown,,no,0,,Yes,9522,9188,347,180,0,URBAN,N,26/10/2019,London Central
+LN2117,Kashif Miller,FEMALE,Y,0,graduate,No,7373,5347,,360,,URBAN,approved,05/02/2023,Karachi DHA
+LN2587,Hassan Malik,MALE,no,,Graduate,yes,19295,4134,,360,0,Urban,Approved,11-03-2024,London Central
+LN1419,Sara Williams,Female,yes,1,graduate,Yes,20690,1000,57,360,0,rural,N,30-Jan-2019,ISLAMABAD F-7
+LN1037,Hassan Wilson,Female,No,0,GRADUATE,no,24089,,,,,Semi Urban,Pending,21-Mar-2021,Karachi DHA
+LN2589,Rabia Johnson,F,N,1,Under Graduate,yes,17872,3233,248,120,0,URBAN,Rejected,25-Jun-2024,  Lahore Main  
+LN2620,James Sheikh,M,,1,Graduate,,17767,915,,360,0,Semiurban ,approved,12-17-2022,ISLAMABAD F-7
+LN1260,Kashif Malik,Female,,0,graduate,yes,13917,4797,,360,1,rural,Rejected,2021-05-06,Karachi DHA
+LN1589,David Anderson,MALE,Y,3+,Not Graduate,no,13593,2173,,360,1,URBAN,Rejected,23/12/2023,Islamabad F-7
+LN1401,Fatima Khan,male,no,1,GRADUATE,,18731,0,344,120,,Semiurban ,Y,03-May-2022,ISLAMABAD F-7
+LN1421,Robert Williams,male,Yes,1,Under Graduate,yes,21762,,,360,,Semiurban,N,07-07-2019,  Lahore Main  
+LN2493,Nadia Williams,female,yes,,graduate,,11214,9027,396,180,,rural,Y,11-Apr-2023,ISLAMABAD F-7
+LN1081,Sarah Farooq,FEMALE,No,0,,no,5518,0,377,360,0,Semiurban,approved,07/10/2020,New York
+LN2677,Kashif Sheikh,M,Y,0,,yes,13649,0,250,,1,rural,Approved,12-08-2022,Karachi DHA
+LN2409,Bilal Farooq,Male,No,1,graduate,yes,2279,0,,360,,URBAN,REJECTED,20/02/2024,karachi dha
+LN1876,Robert Taylor,male,No,1,GRADUATE,Yes,24775,3597,469,240,0,Rural,N,07-11-2020,  Lahore Main  
+LN2265,Ayesha Butt,F,Yes,,Not Graduate,,16825,6386,,,0,rural,Approved,17/10/2023,ISLAMABAD F-7
+LN1874,Faisal Siddiqui,MALE,Y,2,Graduate,Yes,22634,0,656,180,1,Semiurban,Rejected,28/10/2020,ISLAMABAD F-7
+LN1085,Sara Malik,M,N,3+,Under Graduate,no,22050,,,240,1,Semi Urban,Approved,09-Oct-2020,London Central
+LN1683,David Taylor,male,Yes,0,graduate,No,22660,0,354,120,0,Semiurban,REJECTED,2021-04-18,Lahore Main
+LN1283,John Johnson,MALE,Y,0,graduate,yes,4720,7554,,120,0,Urban,Y,2019-02-04,Lahore Main
+LN2659,Tariq Williams,FEMALE,Yes,1,graduate,Yes,8965,0,111,120,0,Semiurban ,REJECTED,04-25-2024,ISLAMABAD F-7
+LN2744,James Jones,FEMALE,No,3+,,,3789,0,,240,1,rural,Rejected,01-25-2023,  Lahore Main  
+LN1674,James Williams,MALE,N,0,graduate,yes,2444,1289,201,,1,rural,Rejected,12-25-2023,Karachi DHA
+LN2242,Kashif Wilson,female,N,3+,Graduate,,17792,8254,146,,1,Rural,Y,26/09/2023,  Lahore Main  
+LN1598,Tariq Malik,F,,1,Not Graduate,no,5314,8886,,360,1,rural,REJECTED,01-Apr-2020,Faisalabad
+LN1698,Bilal Williams,Male,yes,0,Under Graduate,Yes,20688,145,299,,0,Rural,Y,28-Apr-2024,  Lahore Main  
+LN1456,John Williams,male,no,3+,,,15718,,,360,1,Semi Urban,Rejected,2022-03-01,Multan Cantt
+LN2283,Laura Raza,,,0,GRADUATE,,8288,0,,180,,Semi Urban,Y,2020-12-04,London Central
+LN1678,Ahmed Wilson,Male,Yes,3+,GRADUATE,Yes,2882,5234,699,360,0,Semiurban ,approved,2024-07-09,London Central
+LN1664,Salman Ansari,FEMALE,yes,0,GRADUATE,No,1706,2357,,180,,Semiurban,N,21/07/2021,London Central
+LN2250,James Davis,female,Yes,2,graduate,No,22838,7392,,360,,Semiurban ,approved,2024-07-19,Multan Cantt
+,,,,,,,,,,,,,,,
+LN1926,Sara Anderson,male,No,,,no,12612,,,180,,Semi Urban,Rejected,18/06/2022,Karachi DHA
+LN1042,Tariq Khan,,no,1,Not Graduate,Yes,5349,8337,544,180,1,rural,Rejected,21/04/2023,ISLAMABAD F-7
+LN1548,Laura Davis,MALE,N,3+,Graduate,yes,10279,5295,471,,1,URBAN,REJECTED,2021-12-03,Multan Cantt
+LN1973,Salman Anderson,MALE,,,Not Graduate,yes,15441,129,,240,,Urban,approved,08-05-2024,  Lahore Main  
+LN1581,Sara Smith,F,Yes,2,Under Graduate,,4813,,,,,Semi Urban,Approved,2023-11-11,Faisalabad
+LN2054,Hira Malik,female,,,Under Graduate,,8320,3172,,240,0,rural,REJECTED,2020-06-25,karachi dha
+LN1102,Rabia Malik,,no,0,,Yes,8640,,402,360,1,Urban,approved,02/08/2023,Islamabad F-7
+LN1337,Zainab Sheikh,FEMALE,no,,graduate,,4789,1087,,240,,Urban,N,02/08/2019,  Lahore Main  
+LN2503,Kashif Raza,female,no,0,Not Graduate,yes,22336,7370,573,120,1,Semiurban,Pending,11-03-2023,  Lahore Main  
+LN2133,Sara Williams,MALE,No,0,Graduate,no,16233,6657,561,120,1,Semiurban ,N,08-Jan-2023,New York
+LN2050,Emily Ansari,FEMALE,No,1,Not Graduate,,5362,,178,,1,URBAN,REJECTED,18/09/2022,  Lahore Main  
+,,,,,,,,,,,,,,,
+LN2053,Rabia Malik,female,No,2,graduate,No,9602,0,,120,,Urban,Approved,07-15-2021,Multan Cantt
+LN2264,Omar Taylor,Male,N,0,,yes,7859,,,,1,Urban,Y,04-Oct-2020,  Lahore Main  
+LN1630,Sarah Williams,female,yes,,graduate,yes,13344,260,,,0,rural,Rejected,2023-06-19,Faisalabad
+LN2269,Ali Anderson,female,yes,,,,16548,8789,484,360,1,Rural,N,25-Jun-2020,Islamabad F-7
+LN2214,James Johnson,male,N,,GRADUATE,yes,15625,,,120,0,Semiurban ,Rejected,06-25-2024,London Central
+LN1856,Ali Brown,male,,2,Graduate,No,11137,7765,,360,1,URBAN,Approved,2020-02-29,Islamabad F-7
+LN1016,Mariam Davis,M,,0,Graduate,,15379,,614,360,1,Semi Urban,Rejected,05-28-2019,ISLAMABAD F-7
+LN2560,Sara Johnson,,Yes,,,,20118,,690,120,1,Urban,Pending,24/01/2020,ISLAMABAD F-7
+LN1521,Sara Chaudhry,,yes,1,Graduate,no,9055,4749,449,,,Rural,approved,03/11/2019,karachi dha
+LN2303,Sarah Williams,M,Y,1,,no,9671,0,,360,1,Rural,Approved,2019-12-13,Karachi DHA
+LN2279,William Malik,MALE,yes,3+,graduate,Yes,2931,0,,180,0,Rural,approved,2024-05-19,karachi dha
+LN1338,James Chaudhry,Male,no,3+,,yes,11780,,512,,,Rural,approved,12-11-2020,Multan Cantt
+LN2097,Tariq Chaudhry,Male,Yes,,,yes,16198,0,,240,0,Semiurban ,N,2022-04-04,Multan Cantt
+LN1125,Mariam Ansari,,No,1,Under Graduate,no,16640,,,240,0,URBAN,REJECTED,19/01/2019,Faisalabad
+LN1087,Omar Williams,MALE,No,2,graduate,,17827,8171,559,240,0,URBAN,Rejected,05-31-2021,Lahore Main
+LN2724,David Davis,Male,no,0,Graduate,no,10424,0,102,,,Semi Urban,REJECTED,06-19-2022,Faisalabad
+LN1192,Ahmed Brown,M,Y,0,Not Graduate,No,9856,2536,380,,,rural,N,18-May-2022,ISLAMABAD F-7
+LN2643,Tariq Miller,Male,,1,Graduate,Yes,8753,,257,120,1,Semi Urban,N,02-17-2023,Faisalabad
+LN2753,Rabia Wilson,male,Yes,0,Under Graduate,No,11703,3116,,360,1,Semi Urban,Y,05-Jun-2022,Islamabad F-7
+LN2135,Bilal Ansari,M,,0,graduate,Yes,18286,2354,466,360,0,Semiurban ,Rejected,27-Jul-2022,Lahore Main
+LN1561,Robert Khan,F,Yes,0,Not Graduate,,15439,8198,452,,1,Semi Urban,REJECTED,12-25-2022,karachi dha
+LN2748,Fatima Chaudhry,F,Y,,,no,13613,,,240,,Urban,Rejected,03-30-2022,London Central
+LN1352,Fatima Ansari,Female,N,0,,Yes,15714,,464,120,0,Semiurban ,Pending,17-Jan-2023,Multan Cantt
+LN2410,Mariam Davis,male,yes,,Graduate,no,8530,0,78,120,0,Semiurban,Rejected,12/06/2022,Lahore Main
+LN2596,Hira Brown,,Y,,Graduate,Yes,18662,,,,0,Semi Urban,Rejected,08-10-2023,Multan Cantt
+LN2751,Bilal Ansari,MALE,N,0,Under Graduate,yes,22387,2095,,120,1,rural,Y,17/02/2023,  Lahore Main  
+LN2654,Imran Taylor,female,No,1,Not Graduate,,9538,7837,378,360,0,rural,N,05-09-2024,Faisalabad
+LN2394,Salman Davis,male,N,0,,no,10270,3218,638,360,1,Semiurban,approved,18/05/2021,New York
+LN1040,Kashif Brown,F,yes,1,Not Graduate,yes,24230,,,120,1,Semiurban ,REJECTED,2024-10-08,karachi dha
+LN1236,Anna Khan,F,,3+,graduate,,3575,8586,,240,,Semiurban,Approved,2020-01-30,Lahore Main
+LN1938,Hassan Farooq,MALE,No,1,Graduate,yes,23234,0,,,,Rural,Pending,23-Feb-2022,ISLAMABAD F-7
+LN2013,James Smith,M,Y,1,Under Graduate,no,17229,9776,305,360,1,Semi Urban,N,27-Sep-2021,Karachi DHA
+LN1434,William Johnson,,Y,3+,,Yes,23212,4910,,360,1,Semiurban,Rejected,2023-09-25,karachi dha
+LN1131,Rabia Johnson,,yes,2,graduate,,18356,,,,,Rural,Rejected,08-22-2020,Faisalabad
+LN1381,Imran Brown,M,Yes,,GRADUATE,yes,18449,,55,180,1,Urban,Pending,14/04/2019,London Central
+LN1776,Faisal Smith,Male,Y,2,GRADUATE,No,21376,0,,120,1,URBAN,Approved,01-13-2020,Lahore Main
+LN2062,Bilal Williams,male,Yes,0,GRADUATE,no,23076,3550,132,180,0,Rural,Rejected,01-21-2021,Lahore Main
+LN2770,Tariq Iqbal,Male,N,,GRADUATE,yes,12632,5274,136,180,1,Rural,REJECTED,19/12/2023,Islamabad F-7
+LN1293,Nadia Ansari,Male,no,1,Graduate,Yes,4420,6819,,360,1,URBAN,Rejected,2020-12-15,ISLAMABAD F-7
+LN1536,Rabia Miller,,N,,Under Graduate,,18793,,,,0,Semiurban,Rejected,08/09/2022,New York
+LN1922,Usman Wilson,M,,1,,,12115,3600,,,1,Rural,Pending,04-23-2024,London Central
+LN1532,Sana Khan,FEMALE,Yes,1,GRADUATE,,19738,9999,,120,,Semiurban ,approved,29-Nov-2021,Islamabad F-7
+LN1972,Omar Farooq,male,Y,0,GRADUATE,no,15326,6567,89,180,,Semiurban ,Rejected,04-23-2020,New York
+LN1783,Sarah Brown,MALE,Y,0,GRADUATE,,24427,,81,180,,Rural,approved,23/07/2021,New York
+LN1571,John Butt,male,yes,0,Not Graduate,no,15885,,,120,,Semiurban,Pending,15-Oct-2022,London Central
+LN2261,Rabia Anderson,Male,no,3+,Graduate,,9196,0,496,120,1,Urban,Y,13/09/2022,Islamabad F-7
+LN1976,John Wilson,female,Y,1,Under Graduate,yes,24842,9575,,,,Semiurban,Approved,2023-07-22,karachi dha
+LN1358,Hassan Miller,Male,,1,graduate,no,5234,4224,,180,,Semi Urban,N,2024-10-12,Lahore Main
+LN1441,David Miller,Male,Y,,Not Graduate,,18654,0,557,180,1,Urban,approved,2021-10-20,Multan Cantt
+,,,,,,,,,,,,,,,
+LN1653,Nadia Jones,F,yes,1,,no,8609,3128,422,360,,Semiurban ,N,07-31-2023,Multan Cantt
+LN2487,Zainab Brown,Female,no,2,GRADUATE,yes,19041,,684,360,0,rural,REJECTED,04-11-2024,Multan Cantt
+LN1779,Laura Brown,,Y,2,GRADUATE,,17405,9197,,,1,Urban,Rejected,2022-05-30,karachi dha
+LN1811,Faisal Malik,,No,,Under Graduate,,23847,,650,180,1,Semiurban ,Y,28-Jun-2021,  Lahore Main  
+LN1295,Hassan Ansari,Male,Yes,1,graduate,No,15743,1710,79,360,1,Urban,Rejected,12-27-2023,London Central
+LN2282,Ayesha Brown,female,,1,Not Graduate,,16605,,362,180,1,rural,Pending,2019-10-18,ISLAMABAD F-7
+LN1690,Bilal Raza,Male,,1,GRADUATE,No,24271,0,245,360,1,Urban,Rejected,2021-01-30,Karachi DHA
+LN2230,Tariq Taylor,FEMALE,No,0,,no,19704,,,180,1,Rural,Y,23-May-2024,Faisalabad
+LN2461,Hira Siddiqui,Male,No,3+,GRADUATE,,21292,708,191,120,0,Rural,REJECTED,09-01-2021,New York
+LN2291,Sarah Wilson,M,No,0,Not Graduate,,10659,,471,360,,Semi Urban,Pending,2023-10-11,New York
+LN2525,Rabia Smith,FEMALE,Yes,3+,graduate,Yes,14816,0,243,,,Semiurban ,approved,20/03/2019,Multan Cantt
+LN2108,Sana Ansari,male,Yes,1,Not Graduate,,23720,5953,353,,0,Semi Urban,Y,17/07/2020,Karachi DHA
+LN2679,Zainab Sheikh,FEMALE,No,,Not Graduate,No,10046,0,,,,rural,Approved,2020-07-27,  Lahore Main  
+LN2256,Tariq Johnson,Female,yes,0,,No,24345,0,,180,1,Rural,REJECTED,20/12/2021,Faisalabad
+LN1109,Tariq Johnson,M,yes,1,Under Graduate,no,4731,6073,,,0,Urban,approved,09-07-2023,Islamabad F-7
+LN2467,Nadia Chaudhry,MALE,Y,0,Not Graduate,,6404,,156,240,,URBAN,Approved,10-02-2019,Karachi DHA
+LN2024,Omar Brown,MALE,Y,2,Graduate,No,12519,9905,,360,1,Semi Urban,Y,02-06-2022,Karachi DHA
+LN2788,Sara Farooq,M,No,0,GRADUATE,Yes,22525,,,180,0,Semi Urban,N,08-12-2022,  Lahore Main  
+LN2371,Michael Khan,female,Y,0,Under Graduate,,12931,,,,,Semi Urban,N,2023-07-29,Faisalabad
+LN1453,Salman Farooq,female,No,0,Not Graduate,,20902,8602,,,1,rural,Approved,01/12/2020,Lahore Main
+LN1556,Imran Sheikh,MALE,No,0,Not Graduate,,5480,6949,587,180,,Semiurban ,Pending,09-Sep-2023,Lahore Main
+LN1019,Robert Sheikh,M,yes,,,,12351,0,660,120,,Semiurban ,approved,2023-11-23,London Central
+LN2380,Ali Chaudhry,male,N,0,Graduate,,17526,,684,360,,Semiurban,REJECTED,28/08/2023,  Lahore Main  
+LN1304,Ayesha Chaudhry,FEMALE,No,3+,Under Graduate,,23860,7764,480,120,0,Urban,Approved,08-09-2021,London Central
+LN2615,Ayesha Taylor,MALE,N,1,graduate,yes,16359,4819,,,1,rural,Pending,07-11-2020,Multan Cantt
+LN2304,Robert Chaudhry,FEMALE,Y,,Under Graduate,yes,21501,8252,,360,1,Semiurban ,REJECTED,19/07/2019,London Central
+LN1188,Salman Iqbal,M,no,1,graduate,no,24438,4897,,180,0,rural,Y,04-05-2022,Islamabad F-7
+LN2157,Sana Khan,F,Yes,2,Not Graduate,Yes,19998,0,,,1,URBAN,Y,08-28-2019,karachi dha
+LN1045,William Jones,Male,N,2,GRADUATE,,3951,1315,,,,Semiurban ,REJECTED,2019-05-28,Faisalabad
+LN1900,Usman Chaudhry,male,N,,GRADUATE,yes,24288,3177,145,120,1,URBAN,approved,10/06/2023,Lahore Main
+LN2160,Michael Iqbal,M,Y,0,Graduate,No,15373,0,535,120,0,Semi Urban,approved,04-Feb-2022,Karachi DHA
+LN2279,William Malik,MALE,yes,3+,graduate,Yes,2931,0,,180,0,Rural,approved,2024-05-19,karachi dha
+LN2172,Fatima Farooq,male,N,0,,,16370,3973,,180,0,URBAN,N,08-08-2021,London Central
+LN1438,Kashif Wilson,,Y,,GRADUATE,,-500,2547,,360,,Semi Urban,approved,17-Oct-2021,  Lahore Main  
+LN1726,Ali Smith,F,Yes,0,Not Graduate,no,14487,3852,,180,0,Semiurban,Pending,2023-03-24,Karachi DHA
+LN1821,James Malik,female,Yes,0,graduate,No,20265,,,180,,Semi Urban,Pending,2020-01-19,Islamabad F-7
+LN1752,Zainab Miller,M,N,,Graduate,Yes,5010,4002,692,180,1,Semiurban,N,09-16-2023,Lahore Main
+LN2520,Mariam Brown,FEMALE,N,0,Graduate,no,9065,0,,180,0,URBAN,REJECTED,2023-06-25,Karachi DHA
+LN1859,Imran Johnson,MALE,,0,GRADUATE,,10174,2864,,360,1,Semiurban,approved,2022-01-04,Lahore Main
+LN1078,Kashif Miller,M,,1,,no,7413,0,,120,1,rural,Y,12/10/2023,  Lahore Main  
+LN2127,Usman Williams,female,,1,,no,10764,4378,,360,0,Rural,Pending,06-07-2024,ISLAMABAD F-7
+LN2618,Faisal Anderson,Male,Yes,,Graduate,,12344,,522,240,1,Rural,Rejected,28-Oct-2022,  Lahore Main  
+LN1603,Kashif Chaudhry,FEMALE,,0,Graduate,,8335,387,,360,0,Semi Urban,Rejected,30-May-2021,Multan Cantt
+LN1912,Mariam Johnson,male,No,1,Graduate,yes,16135,5215,,240,0,Semiurban ,REJECTED,11-29-2021,  Lahore Main  
+LN1465,Robert Ansari,Male,No,1,Not Graduate,Yes,9529,2988,356,240,,Semiurban,REJECTED,02-24-2019,Karachi DHA
+LN1340,Kashif Ansari,Female,Yes,,GRADUATE,,17692,,183,,0,rural,Rejected,05/03/2022,London Central
+LN1547,Salman Johnson,,no,0,Graduate,No,10913,0,,,1,Semiurban,Y,19/06/2023,  Lahore Main  
+LN1003,Sara Wilson,M,,1,Under Graduate,No,3779,0,334,,,Semiurban,Rejected,02-25-2023,Faisalabad
+LN2545,Michael Ansari,MALE,yes,0,graduate,No,24873,7023,,,0,rural,Pending,2021-05-24,Faisalabad
+LN2298,Ahmed Farooq,FEMALE,Yes,3+,Graduate,Yes,5968,8333,341,,1,rural,REJECTED,27-Oct-2023,ISLAMABAD F-7
+LN1314,Ahmed Farooq,F,no,1,Graduate,yes,4017,0,,,1,Semiurban ,N,05-18-2022,New York
+LN1692,Hira Johnson,Male,yes,,GRADUATE,,15351,,89,240,1,rural,Approved,06/12/2019,Karachi DHA
+LN2052,Robert Khan,male,Yes,0,,,7128,761,,,0,rural,Approved,02-18-2022,karachi dha
+LN1281,James Miller,Male,yes,1,Not Graduate,,17751,3898,,360,,Semiurban,N,2020-04-20,Islamabad F-7
+LN2034,Nadia Sheikh,Male,no,0,Not Graduate,No,22759,2564,,360,0,Semiurban,Pending,2022-04-14,Faisalabad
+LN2305,Hira Brown,male,Yes,3+,,no,8565,,662,,,Semi Urban,Rejected,2021-08-10,karachi dha
+LN1719,Anna Butt,M,yes,0,graduate,no,4059,,91,120,1,Rural,approved,06/09/2024,Lahore Main
+LN2693,Bilal Brown,male,,0,graduate,no,24296,0,170,240,,Urban,Rejected,19/09/2021,New York
+LN2349,Emily Raza,FEMALE,yes,1,,no,7757,0,,360,,Urban,Y,2019-06-11,  Lahore Main  
+LN1241,Bilal Siddiqui,Male,yes,3+,Not Graduate,yes,19642,9114,88,120,0,Rural,approved,12/02/2023,Faisalabad
+LN1422,Usman Anderson,FEMALE,no,1,graduate,no,4791,6305,196,180,1,Semiurban ,Approved,19-May-2022,Islamabad F-7
+LN1398,Ali Taylor,Male,No,2,graduate,,21259,,597,180,1,Urban,approved,01-24-2024,Karachi DHA
+LN2351,Nadia Iqbal,F,No,,GRADUATE,No,24543,0,109,180,0,rural,Pending,05-28-2021,Karachi DHA
+LN2217,Michael Farooq,male,Yes,2,Under Graduate,Yes,15822,71,349,240,0,Semiurban ,Y,01-26-2019,New York
+LN2551,Ali Butt,Female,Yes,0,graduate,,2250,7247,,,1,Semiurban ,N,20-Mar-2021,karachi dha
+LN1890,Imran Wilson,Male,Yes,,,no,17146,8207,,360,,Semiurban,approved,16/03/2023,Lahore Main
+LN2183,Fatima Malik,Female,yes,1,Graduate,no,24777,0,369,180,0,rural,N,05-Sep-2023,Karachi DHA
+LN2800,Hira Jones,MALE,yes,1,graduate,yes,21733,1815,,,,Semi Urban,Approved,2020-03-17,Islamabad F-7
+LN2421,Imran Jones,F,No,1,,,19736,0,596,,1,Semiurban,REJECTED,23/01/2020,New York
+LN1246,Hassan Johnson,FEMALE,Y,2,GRADUATE,Yes,6611,0,,,,Semiurban ,approved,02-26-2019,Karachi DHA
+LN2595,Salman Raza,male,,,GRADUATE,Yes,11600,,,,,Semiurban ,REJECTED,19-Jan-2019,karachi dha
+LN1716,John Anderson,Male,Yes,,Not Graduate,Yes,17554,,,,0,rural,Y,07-18-2023,karachi dha
+LN1083,Sara Chaudhry,F,N,1,GRADUATE,no,19565,9630,493,,1,rural,Rejected,30/05/2022,Islamabad F-7
+LN2059,John Butt,M,No,0,Under Graduate,no,20875,7637,,180,1,rural,Pending,08-25-2021,New York
+LN2277,Mariam Iqbal,Female,Y,,Under Graduate,,8289,445,370,360,0,URBAN,Pending,22-Sep-2024,Lahore Main
+LN2324,Kashif Williams,male,N,,Under Graduate,,7842,0,,360,0,Rural,Y,11-Dec-2022,Islamabad F-7
+LN2231,Ali Anderson,Male,Yes,,Graduate,No,3074,3169,,,1,Semiurban,Y,03-Jun-2024,  Lahore Main  
+LN2095,Ayesha Khan,female,Y,,graduate,No,2586,7123,,,,Semi Urban,Y,07-08-2020,Lahore Main
+LN1051,James Williams,Male,yes,1,GRADUATE,yes,13985,6086,,360,0,Semi Urban,Approved,03-16-2024,London Central
+LN2717,Ahmed Siddiqui,female,N,0,,yes,23847,,,120,0,Semiurban ,Rejected,2022-03-19,London Central
+LN2093,Salman Ansari,F,,,Graduate,yes,5478,8573,,360,0,Semi Urban,Rejected,13/12/2019,Islamabad F-7
+LN2063,Sarah Butt,,No,1,,,14795,,,180,,Urban,Approved,25/11/2020,Faisalabad
+LN1242,Zainab Siddiqui,Female,Y,,Under Graduate,No,12139,1562,640,360,,Urban,N,10-01-2022,London Central
+LN1015,Omar Ansari,FEMALE,,0,Under Graduate,,1756,2200,,120,1,rural,Rejected,05/11/2022,Multan Cantt
+LN1527,Sana Siddiqui,F,,0,,No,19241,884,686,120,1,Rural,Rejected,03/11/2024,Multan Cantt
+LN2213,Fatima Chaudhry,FEMALE,,0,Graduate,no,19645,0,,360,1,Urban,N,2022-01-30,London Central
+LN1404,Ali Farooq,Female,N,2,graduate,,4204,3969,,180,,Urban,Pending,16/02/2020,Multan Cantt
+LN1162,Omar Sheikh,MALE,,0,Under Graduate,,18435,1970,,180,1,URBAN,Approved,19/11/2023,Islamabad F-7
+LN1732,Hassan Davis,FEMALE,N,,,yes,5854,5157,,240,1,URBAN,approved,2020-08-29,Islamabad F-7
+LN1933,Zainab Khan,,,2,Not Graduate,No,3064,9919,,360,0,Rural,Approved,02-Feb-2019,Islamabad F-7
+LN1043,Mariam Chaudhry,Female,yes,,graduate,,11283,9501,601,120,1,rural,N,26-Mar-2023,New York
+LN2162,Sara Taylor,F,N,,Under Graduate,,6675,,434,120,0,Urban,Approved,06-05-2021,Lahore Main
+LN1301,Mariam Malik,M,no,0,,,19274,898,163,120,1,rural,Approved,02-06-2023,Islamabad F-7
+LN1568,Ahmed Williams,M,No,0,Not Graduate,,15065,2901,,360,1,Semiurban,Pending,01-29-2023,karachi dha
+LN1017,Tariq Chaudhry,MALE,No,0,graduate,yes,9676,,,,0,Semiurban ,N,26-Dec-2020,Lahore Main
+LN1250,Hira Williams,male,Yes,,Under Graduate,,21568,,,240,0,Rural,Rejected,21/07/2020,Islamabad F-7
+LN1914,Fatima Jones,Male,Yes,0,Graduate,,22120,0,426,360,1,Rural,REJECTED,30/12/2020,Karachi DHA
+LN1407,John Raza,female,Y,,GRADUATE,Yes,9115,6588,,240,0,Urban,Y,02-14-2022,Lahore Main
+LN1981,Ahmed Butt,,Y,1,graduate,no,17175,,,360,,URBAN,Pending,09-25-2019,Faisalabad
+LN2478,Ahmed Taylor,Male,Yes,,Graduate,Yes,2420,193,,,1,rural,REJECTED,31/10/2020,ISLAMABAD F-7
+LN2318,William Ansari,,no,1,graduate,,5124,3524,,120,0,Semiurban ,Pending,2020-01-11,Lahore Main
+LN1219,Sarah Miller,M,no,3+,Under Graduate,No,17173,8232,228,360,,rural,REJECTED,2022-07-16,Lahore Main
+LN1479,Kashif Raza,female,N,0,graduate,yes,2030,,,,0,URBAN,Pending,2022-10-07,Islamabad F-7
+LN1405,Ayesha Wilson,MALE,No,1,,Yes,23696,3549,502,240,,Semiurban,REJECTED,2019-08-03,Lahore Main
+LN1297,Kashif Chaudhry,FEMALE,N,3+,,yes,2551,977,163,240,1,Rural,N,08/11/2022,Multan Cantt
+LN1613,John Williams,FEMALE,Yes,0,,,12092,9250,,,1,Semiurban ,Approved,08/09/2019,Multan Cantt
+LN2465,Nadia Siddiqui,M,no,1,Not Graduate,,9910,0,,,1,URBAN,Approved,08-Aug-2024,  Lahore Main  
+LN1814,Tariq Ansari,FEMALE,no,1,,no,7420,4265,,240,0,URBAN,Rejected,05-14-2019,Islamabad F-7
+LN1450,Ayesha Butt,Male,N,2,graduate,yes,13341,,,,,rural,Approved,18/06/2019,Faisalabad
+LN1881,Fatima Siddiqui,,Yes,3+,,Yes,9948,9199,120,120,0,Semiurban ,N,14-Jan-2023,Multan Cantt
+LN2769,Ali Jones,F,,1,Graduate,,17943,,288,360,1,URBAN,REJECTED,2024-07-08,Lahore Main
+LN2521,Zainab Johnson,,yes,0,Under Graduate,Yes,10326,0,269,360,1,URBAN,Pending,2023-04-11,Karachi DHA
+LN2185,Ahmed Davis,Female,no,1,Not Graduate,,14022,0,258,360,,Semiurban,N,08/03/2019,Multan Cantt
+LN2356,William Johnson,female,No,1,,yes,5084,8721,268,240,0,rural,Approved,16/10/2022,Lahore Main
+LN2253,Hira Iqbal,male,Yes,,GRADUATE,yes,-500,9977,,,,Semi Urban,approved,16/05/2022,London Central
+LN1897,Hassan Butt,MALE,Y,0,,Yes,24416,,208,180,,rural,approved,09-20-2022,Lahore Main
+LN1691,Zainab Jones,Female,no,1,,no,24366,3415,684,,0,rural,Approved,2024-07-05,  Lahore Main  
+LN1537,Usman Jones,F,N,1,,No,13033,1252,,240,,URBAN,Rejected,28/05/2020,London Central
+LN1052,Ayesha Chaudhry,Male,Yes,0,GRADUATE,Yes,9193,,208,,1,Semiurban ,REJECTED,07-30-2023,Lahore Main
+LN2051,Robert Ansari,,N,0,graduate,No,22032,,567,120,,Urban,REJECTED,07-21-2024,London Central
+LN1927,Salman Sheikh,MALE,yes,0,Not Graduate,Yes,20447,5486,177,180,1,rural,Approved,2022-12-12,New York
+LN1306,Omar Ansari,male,,2,Not Graduate,No,5331,4266,238,,1,Semiurban,Rejected,08-Mar-2023,karachi dha
+LN1216,Omar Smith,Female,,0,Under Graduate,,13856,3985,519,240,1,Semiurban,Approved,17/04/2023,Faisalabad
+LN2375,Sarah Chaudhry,M,Yes,2,Under Graduate,yes,9444,4340,,120,0,URBAN,N,27/10/2022,Karachi DHA
+LN1300,Usman Sheikh,Male,no,0,Not Graduate,,20190,,429,,,Urban,N,17-Oct-2019,New York
+LN1396,Omar Johnson,MALE,no,0,GRADUATE,,18298,3438,651,,,URBAN,approved,12-18-2019,Faisalabad
+LN2416,Salman Iqbal,MALE,Yes,,Graduate,Yes,4531,0,,,1,Semiurban ,REJECTED,08-08-2020,  Lahore Main  
+LN2513,Hira Khan,Female,No,3+,Not Graduate,Yes,10134,0,,360,1,Semiurban ,REJECTED,2022-11-13,  Lahore Main  
+LN2021,Ali Johnson,FEMALE,N,3+,,yes,12959,,,180,1,Semiurban ,Approved,31-May-2020,Islamabad F-7
+LN2136,David Sheikh,FEMALE,Yes,3+,GRADUATE,No,2993,,112,,,Semiurban,Y,18/07/2019,Lahore Main
+LN1177,Imran Jones,MALE,Yes,0,GRADUATE,,6517,0,,240,,Urban,Pending,04-27-2020,Karachi DHA
+LN1745,Zainab Malik,male,Yes,1,Under Graduate,Yes,17129,1751,,360,1,Rural,Rejected,2020-03-01,  Lahore Main  
+LN1758,David Raza,F,N,0,,no,24041,6194,,,,URBAN,Approved,14/12/2019,Faisalabad
+LN1815,Salman Sheikh,,,,GRADUATE,,19646,,,360,1,Semi Urban,Rejected,23-Mar-2021,Faisalabad
+LN2506,Salman Ansari,Female,yes,1,GRADUATE,yes,24782,,,240,0,Urban,Pending,08-02-2020,Lahore Main
+LN2628,Omar Chaudhry,female,Y,0,Graduate,No,22032,,653,240,1,Semi Urban,N,2024-10-28,Karachi DHA
+LN1200,Faisal Smith,F,No,3+,Graduate,yes,3787,5379,,,1,URBAN,Rejected,01-20-2019,Faisalabad
+LN1095,Laura Wilson,M,Y,0,Not Graduate,Yes,3163,8700,152,120,,URBAN,Approved,2020-07-17,karachi dha
+LN1713,Emily Wilson,Male,yes,1,Under Graduate,yes,6383,,369,180,,Urban,Pending,02/08/2019,Multan Cantt
+LN2343,Sarah Smith,FEMALE,yes,,GRADUATE,no,12985,307,,,,Semi Urban,Rejected,07/06/2022,London Central
+LN2308,Rabia Johnson,female,no,,graduate,Yes,15259,0,321,,1,URBAN,REJECTED,2022-12-23,Multan Cantt
+LN1940,Hira Ansari,FEMALE,,1,,No,6523,3830,,240,0,Urban,Rejected,2021-04-17,Faisalabad
+LN1437,Ali Butt,MALE,No,,Graduate,Yes,11545,1565,,360,1,Urban,Rejected,26-Jul-2022,Islamabad F-7
+LN2140,Robert Siddiqui,male,Yes,3+,Graduate,,10861,7541,674,,1,Urban,Pending,10-09-2023,karachi dha
+LN2649,Ali Wilson,Female,N,,Graduate,Yes,14810,0,586,240,,URBAN,N,2024-07-23,Karachi DHA
+LN2637,Imran Sheikh,Male,Y,2,Not Graduate,Yes,19514,0,,,0,Urban,approved,2021-10-03,ISLAMABAD F-7
+LN1390,Hassan Farooq,Female,Yes,2,GRADUATE,,12588,6056,589,,1,Urban,Rejected,19/06/2020,Faisalabad
+LN1560,Ayesha Chaudhry,,Y,,graduate,,21681,7756,,360,,rural,Rejected,10/08/2020,  Lahore Main  
+LN2479,Hassan Malik,Female,Yes,2,Under Graduate,no,21959,7548,,360,,Semi Urban,REJECTED,06-20-2022,Islamabad F-7
+LN2180,Nadia Taylor,M,Y,1,,Yes,14058,,685,240,,Urban,REJECTED,07/07/2021,New York
+LN2219,Sana Chaudhry,Male,Y,0,graduate,Yes,14433,,,,,Semiurban ,N,31-Oct-2024,Faisalabad
+LN1829,Bilal Siddiqui,,N,1,graduate,yes,23928,3634,83,360,1,rural,approved,20-Jul-2023,ISLAMABAD F-7
+LN2450,Nadia Ansari,F,N,3+,Under Graduate,yes,3031,,524,,0,rural,Pending,26-Dec-2020,Lahore Main
+LN2311,Robert Malik,M,no,0,Under Graduate,,3798,,130,,1,Urban,Approved,02-21-2020,karachi dha
+LN1335,Kashif Butt,F,Y,,GRADUATE,,10600,6025,71,,,Semi Urban,N,12/08/2019,Multan Cantt
+LN1196,Tariq Brown,Female,N,2,Graduate,no,24990,0,,240,1,URBAN,Y,15-Jul-2023,New York
+LN2248,Sana Wilson,FEMALE,yes,,Graduate,,6129,0,,,1,Urban,Y,08-Sep-2024,Lahore Main
+LN1442,Omar Davis,M,yes,3+,Graduate,,11488,,682,120,1,rural,REJECTED,09-07-2022,New York
+LN2626,Faisal Farooq,male,N,,graduate,yes,2482,,295,360,,Semi Urban,approved,2024-10-23,karachi dha
+LN1518,Sarah Iqbal,Female,No,,GRADUATE,Yes,2726,7234,671,180,1,Urban,Y,16-Jan-2024,Islamabad F-7
+LN1163,Laura Anderson,M,yes,1,Graduate,no,10550,,,180,0,rural,Pending,2020-02-15,ISLAMABAD F-7
+LN2222,Robert Raza,male,yes,1,Graduate,,8550,1774,348,240,1,Semiurban ,Pending,2019-09-03,Faisalabad
+LN2113,Ahmed Anderson,,no,0,Not Graduate,no,17654,4223,,,0,rural,approved,03-14-2022,Faisalabad
+LN1231,James Davis,F,no,0,graduate,Yes,6287,8899,306,,1,Urban,N,16-Oct-2021,  Lahore Main  
+LN2072,Rabia Malik,M,N,,Not Graduate,No,18399,52,,,1,URBAN,Y,02/01/2022,Karachi DHA
+LN2463,Hira Johnson,F,N,,Graduate,No,2841,,,360,1,Semiurban ,REJECTED,2023-05-24,Islamabad F-7
+LN2309,Salman Jones,F,No,0,Graduate,Yes,11890,0,,,1,Semiurban ,REJECTED,07-Mar-2023,New York
+LN1808,Ali Farooq,F,No,3+,Under Graduate,,12913,,382,,,URBAN,Pending,12-17-2023,Multan Cantt
+LN2441,Robert Brown,Female,Yes,2,graduate,,11057,703,457,,0,Semi Urban,Rejected,11-11-2020,karachi dha
+LN1268,Bilal Ansari,M,Yes,0,Under Graduate,,12979,5218,,180,1,Semiurban,Pending,19-Oct-2022,Lahore Main
+LN2655,Usman Smith,F,No,,,No,10569,,566,180,0,Rural,REJECTED,03-17-2021,New York
+LN2715,Anna Anderson,M,Yes,,graduate,Yes,7047,,407,120,1,Semi Urban,Pending,2022-10-16,ISLAMABAD F-7
+LN2330,Robert Miller,F,N,3+,Under Graduate,No,20804,,,180,1,URBAN,Rejected,09-07-2021,Karachi DHA
+LN1552,Mariam Brown,Male,Yes,2,Graduate,,14316,0,330,180,1,Semiurban,Y,14-Apr-2024,Multan Cantt
+LN1326,Michael Johnson,M,yes,0,Graduate,,12931,440,149,120,1,URBAN,approved,20/08/2019,Faisalabad
+LN1169,Imran Williams,F,no,0,Not Graduate,no,23690,0,,120,,Urban,REJECTED,09-19-2019,Multan Cantt
+LN1628,Laura Brown,Male,No,2,Graduate,,12279,4153,,120,1,Semiurban ,Approved,22-Aug-2022,Multan Cantt
+LN2658,Faisal Johnson,Male,,2,GRADUATE,No,2635,6234,410,180,0,Semiurban,Rejected,2021-03-28,London Central
+LN1906,David Davis,Female,N,,Not Graduate,,9367,,,360,1,Semiurban ,Rejected,07-02-2020,  Lahore Main  
+LN2399,Salman Farooq,Female,Y,,Graduate,yes,17792,,,360,,Semi Urban,Rejected,11-Feb-2022,Faisalabad
+LN1377,John Farooq,FEMALE,yes,3+,,yes,8401,0,673,360,,Rural,REJECTED,25-Jun-2024,karachi dha
+LN1910,Bilal Smith,F,Y,,GRADUATE,yes,16136,7425,295,120,0,URBAN,Approved,2022-03-17,Multan Cantt
+LN2274,Salman Ansari,FEMALE,no,,Graduate,No,5311,,,360,1,URBAN,Approved,04-Jul-2020,London Central
+LN2101,Sara Anderson,Female,,,,Yes,24046,7918,,360,1,Semiurban,REJECTED,02-27-2021,Lahore Main
+LN2336,Anna Butt,MALE,no,,Not Graduate,,3132,0,,,1,Urban,N,02-Sep-2022,Islamabad F-7
+LN1962,Emily Khan,MALE,no,,GRADUATE,Yes,22115,6065,56,,,Semiurban ,approved,2021-10-10,ISLAMABAD F-7
+LN2661,Anna Sheikh,Female,Yes,1,,no,7681,,215,180,1,Semiurban ,approved,08-17-2022,London Central
+LN2176,Zainab Raza,M,no,1,Under Graduate,,9572,1659,629,360,,Rural,Pending,13-Nov-2019,Karachi DHA
+LN2326,Salman Johnson,Female,yes,1,Not Graduate,,18268,,66,120,0,Urban,Rejected,01-15-2021,Lahore Main
+LN2120,Robert Khan,Female,Y,2,Not Graduate,Yes,21274,,,360,,URBAN,approved,2021-11-27,Islamabad F-7
+LN1994,Michael Farooq,FEMALE,Yes,3+,Under Graduate,yes,8427,,316,360,0,Rural,Pending,13-Feb-2022,Multan Cantt
+LN2611,Usman Khan,FEMALE,Y,1,graduate,yes,3470,421,,180,1,rural,approved,2019-01-18,Multan Cantt
+LN1402,Laura Ansari,MALE,No,2,Under Graduate,,15658,,,120,,rural,approved,01/10/2019,  Lahore Main  
+LN1001,John Butt,Male,N,0,Not Graduate,No,6072,0,,180,0,rural,Approved,25-Mar-2021,Faisalabad
+LN2749,John Raza,female,No,0,GRADUATE,yes,23459,5475,,360,1,Semiurban,REJECTED,04-15-2021,Karachi DHA
+LN2145,Hira Farooq,Female,N,,GRADUATE,no,11787,0,265,360,1,Semiurban,Pending,09-23-2019,  Lahore Main  
+LN2382,Rabia Johnson,,no,2,Not Graduate,,24674,0,,240,0,Rural,Rejected,05-Jul-2020,  Lahore Main  
+LN1913,Ahmed Butt,FEMALE,No,2,,,12688,,,360,1,URBAN,Y,19-Aug-2022,Faisalabad
+LN2759,Imran Anderson,F,no,1,Not Graduate,,19897,0,607,360,1,rural,Y,02-19-2021,  Lahore Main  
+LN1288,Tariq Johnson,F,N,0,GRADUATE,Yes,22703,7530,257,240,,Rural,approved,2023-05-17,New York
+LN2539,Hassan Johnson,FEMALE,No,3+,Graduate,,2581,642,138,360,1,Rural,Y,08-31-2020,  Lahore Main  
+LN1184,Sana Taylor,FEMALE,Yes,,GRADUATE,yes,5389,0,620,,1,Semiurban ,Pending,01/06/2022,  Lahore Main  
+LN1159,David Wilson,M,N,0,graduate,No,3126,893,53,120,,Semi Urban,Y,21/05/2024,Karachi DHA
+LN1626,John Miller,F,no,0,graduate,Yes,1923,9597,,360,,Semiurban ,Y,21-Jun-2024,ISLAMABAD F-7
+LN1995,Robert Smith,F,Yes,3+,graduate,,5949,0,485,,1,Semiurban ,REJECTED,2022-01-14,Faisalabad
+LN2288,Anna Taylor,,no,2,,yes,21530,,,,,Urban,REJECTED,2023-06-29,Karachi DHA
+LN1585,Fatima Miller,F,yes,0,graduate,no,21975,,,360,,URBAN,Rejected,18/03/2023,London Central
+LN1099,Nadia Iqbal,FEMALE,,0,graduate,yes,20272,0,,240,,rural,Y,2022-06-27,Multan Cantt
+LN2259,Ayesha Sheikh,FEMALE,N,0,graduate,yes,16368,512,535,240,1,Rural,Rejected,12-17-2023,London Central
+LN1832,Ayesha Johnson,FEMALE,Yes,2,Under Graduate,Yes,5044,0,468,180,1,URBAN,Y,07-27-2021,Karachi DHA
+LN1190,Sarah Ansari,M,N,0,Not Graduate,Yes,24129,0,,,,rural,REJECTED,08-31-2021,Lahore Main
+LN2011,Kashif Smith,Male,No,3+,Graduate,Yes,2175,,295,360,1,Urban,Pending,2024-11-04,Karachi DHA
+LN1884,Sara Johnson,MALE,No,3+,Under Graduate,No,20966,,694,,0,Urban,Rejected,2020-02-13,Karachi DHA
+LN2358,Usman Smith,M,Yes,1,Graduate,No,16013,,348,240,1,Semi Urban,Pending,13-Feb-2019,  Lahore Main  
+LN1780,Sana Raza,F,yes,3+,GRADUATE,,19531,0,,240,,Semi Urban,Approved,07-14-2019,ISLAMABAD F-7
+LN1788,Mariam Malik,M,Yes,0,,,3897,,,360,,Semiurban,Rejected,02-20-2022,Lahore Main
+LN2774,Faisal Williams,FEMALE,no,,Graduate,,14577,,,,1,URBAN,REJECTED,06-09-2022,Karachi DHA
+LN2702,Hassan Farooq,FEMALE,no,,GRADUATE,yes,10168,555,487,360,1,Urban,REJECTED,19/12/2024,London Central
+LN2348,Omar Khan,FEMALE,Yes,0,GRADUATE,,9838,,301,360,1,Semi Urban,approved,2022-10-24,karachi dha
+LN2207,Ayesha Williams,male,No,1,GRADUATE,,3596,5798,,180,1,Semiurban,N,10/11/2022,Islamabad F-7
+LN1823,Salman Butt,male,no,0,,No,5369,,192,360,,Semi Urban,Y,2020-01-01,Karachi DHA
+LN2646,Sarah Sheikh,Male,N,1,,yes,21376,0,,240,1,Semi Urban,REJECTED,04-25-2019,Multan Cantt
+LN1481,William Wilson,Female,N,,Under Graduate,,2569,,250,360,1,Semiurban ,REJECTED,19-Aug-2023,Lahore Main
+LN1751,Omar Iqbal,FEMALE,No,0,GRADUATE,no,10335,,,360,1,Semi Urban,approved,11-08-2024,Karachi DHA
+LN2339,Bilal Williams,Male,Y,,GRADUATE,yes,14702,787,454,360,0,Semi Urban,Rejected,12-13-2024,London Central
+LN2164,Zainab Williams,Female,yes,,graduate,,6376,,,360,0,Semiurban ,Y,02-03-2019,Lahore Main
+LN2174,James Johnson,female,No,,Under Graduate,,6718,7115,,360,0,Semi Urban,Y,29/07/2023,ISLAMABAD F-7
+LN1937,Emily Smith,MALE,no,3+,Graduate,Yes,8801,4859,,360,,Rural,Rejected,23-Jun-2022,Multan Cantt
+LN1493,William Miller,Male,yes,0,Graduate,no,15101,0,370,360,1,URBAN,approved,05-Feb-2024,Karachi DHA
+LN1257,Tariq Williams,Male,,2,graduate,,23111,6874,,,0,Urban,Rejected,2021-04-10,ISLAMABAD F-7
+LN1474,Robert Jones,Female,yes,,GRADUATE,,7407,,,360,1,Semiurban,Pending,14/06/2024,  Lahore Main  
+LN1594,Omar Williams,M,N,3+,Graduate,No,11427,,,120,,Rural,Pending,08-14-2024,karachi dha
+LN2557,Imran Khan,M,Y,0,Not Graduate,no,10005,0,,180,1,Semiurban ,approved,01/07/2019,ISLAMABAD F-7
+LN2123,Rabia Miller,male,Y,0,,no,12021,,,240,0,Semi Urban,Pending,12/10/2019,karachi dha
+LN2709,Michael Smith,F,No,2,GRADUATE,no,17568,5215,284,180,,Semiurban ,Rejected,10/12/2023,ISLAMABAD F-7
+LN1799,Omar Johnson,FEMALE,N,,Graduate,,22957,,,360,,Semi Urban,Rejected,18-Apr-2019,Multan Cantt
+LN1733,Usman Miller,FEMALE,yes,3+,,No,2759,6111,157,,,rural,Rejected,14/05/2021,New York
+LN2019,Zainab Brown,MALE,Yes,0,Graduate,No,19901,485,180,360,1,Urban,Rejected,05-01-2019,karachi dha
+LN1400,Robert Brown,MALE,No,1,Not Graduate,,15210,3369,,360,0,Semiurban,Pending,11-Apr-2021,Multan Cantt
+LN1688,Robert Ansari,Male,yes,2,Under Graduate,yes,6724,,133,360,0,Urban,Pending,2020-03-01,Multan Cantt
+LN1538,Michael Taylor,male,Y,0,graduate,yes,15296,,,240,1,Rural,Approved,09-11-2023,karachi dha
+LN1682,David Williams,F,no,,Under Graduate,No,10850,0,50,,1,Semiurban,Approved,27-May-2022,London Central
+LN1113,Nadia Jones,female,N,3+,graduate,,4141,,615,360,,Urban,Y,2020-12-02,  Lahore Main  
+LN2459,Emily Taylor,MALE,yes,1,GRADUATE,,15152,,,,0,Semiurban,Y,09-Jun-2019,Faisalabad
+LN1091,Michael Butt,MALE,Y,0,,,10200,9477,647,180,0,Semi Urban,Y,07/04/2023,Faisalabad
+LN2086,John Farooq,Female,Yes,,Under Graduate,Yes,20909,,,360,0,Urban,Pending,2020-06-30,Faisalabad
+LN2721,Nadia Taylor,male,no,2,Graduate,No,6711,8131,448,180,1,Rural,N,2021-10-17,Lahore Main
+LN2322,Hira Siddiqui,Female,,2,Under Graduate,,21615,4372,,,1,rural,Y,2020-02-26,London Central
+LN2706,Imran Sheikh,FEMALE,Y,0,Under Graduate,no,11536,,,240,,Rural,Y,23-Mar-2020,Multan Cantt
+LN1276,Laura Brown,male,yes,2,Not Graduate,Yes,17448,0,475,,,rural,REJECTED,06-Jan-2021,karachi dha
+LN2644,Sana Malik,Male,Y,0,Graduate,no,10135,,326,360,1,Semiurban ,Rejected,28/10/2022,karachi dha
+LN2485,Anna Chaudhry,male,N,,graduate,No,17731,141,,,0,rural,N,2024-06-06,ISLAMABAD F-7
+LN2037,Faisal Iqbal,,yes,1,,Yes,19391,5398,,,0,URBAN,Pending,02-08-2020,New York
+LN1008,Usman Malik,female,Y,1,Graduate,,17424,2103,590,180,0,Semiurban ,Y,04-03-2021,London Central
+LN2417,Imran Wilson,,N,3+,graduate,Yes,2983,0,163,120,1,Semiurban,Approved,06/08/2021,New York
+LN1549,Faisal Iqbal,F,N,0,graduate,no,6957,1807,182,,1,Semiurban ,REJECTED,01-05-2020,New York
+LN1197,Ali Williams,Female,Y,0,,,21762,0,346,120,,URBAN,REJECTED,2023-06-07,  Lahore Main  
+LN2687,Zainab Miller,FEMALE,No,0,graduate,yes,12692,0,,360,0,rural,Y,06-May-2019,ISLAMABAD F-7
+LN2240,Mariam Iqbal,F,N,0,Graduate,yes,21979,0,275,240,1,Urban,Rejected,07-Sep-2023,Islamabad F-7
+LN1654,Fatima Williams,male,no,1,Under Graduate,,11340,833,,,1,rural,REJECTED,08-Jan-2021,Lahore Main
+LN1948,Hassan Williams,F,N,0,Under Graduate,,1549,8840,,240,,Urban,approved,19-Aug-2024,karachi dha
+LN2791,Emily Khan,MALE,No,1,graduate,,14371,0,,180,1,Rural,Y,14-Jul-2020,Multan Cantt
+LN2594,Sarah Raza,FEMALE,No,,graduate,No,7183,,,360,1,Urban,Y,01-31-2023,  Lahore Main  
+LN2790,Ahmed Johnson,female,Y,0,,,19046,9335,399,,0,rural,approved,06-Aug-2023,London Central
+LN2363,James Khan,male,No,1,GRADUATE,,19535,0,,180,,Semiurban,Pending,08-03-2021,Faisalabad
+LN1079,Kashif Jones,Male,N,1,Under Graduate,no,10496,6655,196,360,0,Urban,Rejected,02-09-2023,London Central
+LN2719,John Brown,FEMALE,N,2,GRADUATE,yes,9238,7373,515,360,1,Rural,approved,2021-05-21,London Central
+LN1055,James Iqbal,F,Yes,2,graduate,Yes,15294,0,,360,1,Semi Urban,N,11-05-2024,  Lahore Main  
+LN1463,Tariq Iqbal,MALE,Yes,,Under Graduate,,8687,0,621,180,1,Urban,approved,18/01/2023,Multan Cantt
+LN1329,Omar Taylor,MALE,,3+,Under Graduate,,20446,,,,1,Semi Urban,N,05-21-2022,London Central
+LN2555,Salman Williams,,yes,3+,Under Graduate,Yes,14445,,,120,0,Semiurban,N,08-09-2021,Multan Cantt
+LN2705,Michael Butt,FEMALE,yes,3+,Graduate,,14418,9576,,120,0,URBAN,Pending,04/01/2023,Faisalabad
+LN1369,Tariq Johnson,Female,,0,GRADUATE,no,11648,7786,566,,1,Semi Urban,REJECTED,09-02-2020,Karachi DHA
+LN2708,Ahmed Farooq,MALE,yes,1,Graduate,Yes,6853,260,,360,,rural,Rejected,05-Jun-2019,Multan Cantt
+LN2273,Hassan Raza,FEMALE,Yes,1,Graduate,Yes,4137,4252,670,180,0,URBAN,approved,18-Oct-2022,Karachi DHA
+LN2109,Sana Sheikh,M,no,1,Under Graduate,,9491,6348,,120,,Semiurban ,Pending,2023-03-20,New York
+LN1155,Emily Wilson,F,No,2,GRADUATE,yes,1558,0,,,0,Rural,Y,02-Mar-2020,Islamabad F-7
+LN2629,Michael Wilson,male,,2,Under Graduate,No,22148,,,180,1,Rural,REJECTED,01/05/2021,  Lahore Main  
+LN1554,Faisal Taylor,Female,N,0,graduate,No,22141,8025,194,360,,URBAN,Pending,2021-08-10,  Lahore Main  
+LN1212,Kashif Wilson,,no,0,graduate,,6024,,,360,1,Semiurban ,approved,02/08/2019,London Central
+LN2495,James Ansari,female,N,2,Graduate,No,15675,,,180,1,Rural,Pending,10-Mar-2024,Lahore Main
+LN1705,Hira Chaudhry,M,Y,1,graduate,Yes,13839,,,360,0,URBAN,Rejected,2021-12-24,London Central
+LN1826,Robert Khan,F,No,2,Under Graduate,yes,13806,,,,,rural,Pending,15/11/2022,ISLAMABAD F-7
+LN2226,Sara Taylor,FEMALE,,,GRADUATE,yes,20477,0,,,1,Semiurban,Pending,04-29-2021,Faisalabad
+LN2420,Salman Taylor,,no,0,Under Graduate,No,21437,4733,,360,1,Semiurban ,REJECTED,11/03/2019,Islamabad F-7
+LN1764,Hira Williams,Female,,0,graduate,yes,6347,,344,180,0,Semiurban ,N,2022-03-29,New York
+LN2553,Omar Johnson,FEMALE,,3+,,yes,15764,8089,602,,,Semiurban ,Y,26/08/2022,karachi dha
+LN1307,Hassan Wilson,M,Yes,0,GRADUATE,no,6263,8313,,,0,Semi Urban,Rejected,12-16-2023,Karachi DHA
+LN1641,Michael Wilson,Female,yes,3+,graduate,No,9346,,655,,,Semiurban,Pending,18-Dec-2024,karachi dha
+LN1255,Sarah Malik,female,yes,,GRADUATE,yes,11147,893,524,,0,Urban,Rejected,08-Jul-2020,London Central
+LN2104,James Wilson,Male,N,3+,Under Graduate,no,14399,,335,,1,rural,Pending,20/02/2019,London Central
+LN1842,Nadia Taylor,Female,yes,,Graduate,,4253,9673,,240,,Semiurban ,REJECTED,2024-05-08,Multan Cantt
+LN1387,Mariam Wilson,Male,no,1,Not Graduate,No,22489,7657,,360,1,URBAN,approved,2020-10-26,  Lahore Main  
+LN1877,Hassan Miller,male,Y,1,,yes,18544,8465,,360,0,URBAN,Approved,05-15-2023,Lahore Main
+LN1497,Fatima Davis,Female,yes,3+,Under Graduate,,11717,0,,240,1,Semiurban ,Pending,04/10/2024,London Central
+LN2045,David Raza,male,Yes,2,Not Graduate,,17298,,173,360,1,Rural,Approved,21/04/2022,ISLAMABAD F-7
+LN2732,Fatima Taylor,Male,No,2,Graduate,yes,19325,3111,297,360,1,Semiurban ,N,09-13-2024,Lahore Main
+LN1834,Fatima Butt,,Yes,1,Not Graduate,,21388,,,360,1,rural,Rejected,20-Jul-2020,Lahore Main
+LN1720,Ayesha Chaudhry,,yes,0,Graduate,,22165,,,120,1,Urban,N,2024-10-18,  Lahore Main  
+LN2427,Laura Johnson,,no,1,,No,6527,0,,120,0,Rural,N,24-May-2020,ISLAMABAD F-7
+LN2437,Imran Miller,Female,,1,Graduate,yes,8792,0,625,240,1,Semiurban ,approved,07-23-2022,ISLAMABAD F-7
+LN1266,Anna Miller,male,No,1,GRADUATE,,18658,8456,520,,,rural,Approved,01-17-2019,Lahore Main
+LN1985,Omar Miller,,No,,Graduate,no,12253,0,261,240,,Semiurban ,Rejected,12-Nov-2024,karachi dha
+LN1597,Zainab Ansari,female,No,,Not Graduate,Yes,4493,3113,585,180,0,Rural,Pending,08-May-2024,Karachi DHA
+LN2158,Fatima Davis,FEMALE,yes,0,,No,10957,0,,,1,rural,Y,24/04/2023,Karachi DHA
+LN1931,Ayesha Ansari,,No,,GRADUATE,,15477,8593,,120,1,Semi Urban,REJECTED,10-12-2021,New York
+LN2238,Nadia Malik,Female,yes,,Graduate,yes,20807,,,,1,Semi Urban,Y,22/03/2021,New York
+LN1517,Emily Miller,,yes,2,,yes,20529,0,212,,1,URBAN,Y,05-05-2024,Faisalabad
+LN1208,Laura Brown,male,,2,Under Graduate,,10167,0,437,180,1,Urban,Rejected,11-Nov-2024,Islamabad F-7
+LN2122,Ahmed Chaudhry,female,N,2,Graduate,,4577,6935,,120,0,Rural,approved,2024-07-19,ISLAMABAD F-7
+LN2426,Kashif Raza,MALE,N,1,,,17150,3546,,360,1,Semi Urban,Y,15/09/2020,karachi dha
+LN2466,Sarah Wilson,M,,3+,Not Graduate,,7781,1011,470,360,0,Semi Urban,Y,27-Sep-2021,ISLAMABAD F-7
+LN2190,Ayesha Taylor,F,no,,graduate,,8322,,,240,1,Rural,N,21-Jan-2023,New York
+LN2181,Usman Anderson,Female,Yes,1,GRADUATE,Yes,7064,1861,,,0,Urban,N,30/11/2019,Faisalabad
+LN2765,William Raza,M,N,1,Not Graduate,No,6996,409,232,360,0,Rural,Y,05/12/2022,  Lahore Main  
+LN2131,Michael Wilson,M,Yes,,Under Graduate,Yes,8051,9429,363,,0,rural,Pending,15-Jan-2022,Lahore Main
+LN2381,Hira Khan,Female,yes,2,GRADUATE,,23800,,,120,,rural,N,11/02/2021,Lahore Main
+LN1378,Sara Sheikh,,Yes,,,Yes,13833,0,,240,1,Rural,Y,03-23-2019,New York
+LN1665,John Taylor,M,Y,,Under Graduate,,12797,0,,360,1,Urban,REJECTED,2022-11-10,ISLAMABAD F-7
+LN2433,Robert Johnson,F,N,,Graduate,,18877,0,470,360,,URBAN,N,2022-03-23,  Lahore Main  
+LN1507,Ahmed Raza,M,,1,Graduate,no,11521,817,,360,,Semiurban,Rejected,16-Mar-2021,ISLAMABAD F-7
+LN1431,John Miller,female,Yes,,graduate,,17365,7105,151,,,Semiurban ,Pending,27-Jan-2021,Lahore Main
+LN2593,Ali Siddiqui,Female,yes,,Not Graduate,,21589,6240,,360,0,Semi Urban,REJECTED,2020-04-29,Islamabad F-7
+LN2489,Emily Taylor,female,yes,,Not Graduate,,10635,,298,,,Semi Urban,approved,2023-07-26,Karachi DHA
+LN1439,Hassan Jones,F,,,Under Graduate,yes,15517,,370,360,,Rural,Approved,2020-11-07,Karachi DHA
+LN2699,Laura Raza,,yes,2,graduate,no,5060,9353,195,,,Urban,Pending,02-01-2022,New York
+LN2665,Ayesha Raza,female,N,3+,GRADUATE,no,12658,,377,240,,rural,Approved,09-Mar-2023,karachi dha
+LN1077,William Siddiqui,,no,,graduate,Yes,3066,0,497,,1,URBAN,approved,04-Feb-2021,  Lahore Main  
+LN1353,Sara Chaudhry,male,Yes,3+,Graduate,Yes,7667,,,360,1,Semiurban ,REJECTED,29-Aug-2020,London Central
+LN1557,Omar Butt,MALE,yes,0,Under Graduate,yes,21655,4754,,240,1,Rural,approved,08/07/2020,karachi dha
+LN2415,Tariq Williams,female,N,1,Not Graduate,no,9190,0,,240,,URBAN,Y,05-13-2020,Karachi DHA
+LN2736,Fatima Williams,,yes,2,GRADUATE,,5331,,628,360,,Urban,Rejected,2024-07-18,ISLAMABAD F-7
+LN2532,Omar Williams,M,yes,,,,4177,,,,,Semiurban,N,27/06/2024,karachi dha
+LN2299,Tariq Anderson,M,no,0,GRADUATE,,4989,0,317,360,1,Urban,N,05-30-2021,  Lahore Main  
+LN1444,Nadia Johnson,M,yes,,Not Graduate,,5061,2291,,,,Rural,Approved,02-15-2021,Lahore Main
+LN1754,Faisal Iqbal,,yes,,Not Graduate,no,4881,,259,240,0,Semi Urban,Approved,25-Feb-2020,Islamabad F-7
+LN2785,Nadia Butt,Male,no,,Not Graduate,,16110,0,445,240,1,Semiurban ,N,26-Dec-2021,Karachi DHA
+LN1115,William Sheikh,M,No,3+,Under Graduate,no,6085,8204,150,180,,Urban,approved,06-13-2023,Lahore Main
+LN2009,Ahmed Davis,M,Y,2,Graduate,no,20219,,,,0,Semiurban ,approved,08-01-2021,karachi dha
+LN2115,Ayesha Davis,FEMALE,Yes,1,,no,13948,2286,604,240,1,Semiurban,REJECTED,23-Sep-2020,London Central
+LN2424,Sana Butt,MALE,,0,Graduate,yes,2274,0,392,240,1,Rural,Rejected,08-13-2021,ISLAMABAD F-7
+LN2609,Imran Davis,,yes,0,graduate,yes,19549,0,254,240,,Semiurban,REJECTED,01-21-2019,Islamabad F-7
+LN1375,Imran Jones,Female,,3+,Not Graduate,yes,7011,0,,,0,Urban,Approved,05-29-2024,ISLAMABAD F-7
+LN2229,Hassan Davis,MALE,no,3+,graduate,yes,3781,2696,,240,1,Rural,Approved,28/03/2024,Lahore Main
+LN2794,Sana Taylor,Male,Yes,,graduate,No,6670,,,,0,URBAN,REJECTED,2021-11-09,Islamabad F-7
+LN1116,John Farooq,FEMALE,no,3+,graduate,,20697,1404,302,120,0,URBAN,Y,23-Sep-2020,New York
+LN2139,Rabia Wilson,Male,No,,Graduate,No,21717,1474,,120,0,Semiurban,Pending,13-Mar-2019,Faisalabad
+LN1050,David Brown,male,No,2,Under Graduate,yes,17942,4835,167,180,,Rural,N,06-16-2023,Karachi DHA
+LN2028,Laura Taylor,Male,Yes,1,graduate,Yes,1932,,653,,,rural,REJECTED,2019-07-06,London Central
+LN1619,David Farooq,,yes,1,Not Graduate,yes,16452,5609,424,,1,rural,Rejected,23/01/2020,  Lahore Main  
+LN1864,Faisal Anderson,female,no,1,Graduate,,22829,0,599,360,0,Semi Urban,approved,01-May-2023,ISLAMABAD F-7
+LN2761,Sarah Johnson,male,Yes,0,,No,9379,1199,454,120,,Urban,Pending,2020-12-27,Islamabad F-7
+LN2099,Kashif Malik,female,no,1,Under Graduate,,12428,0,253,180,0,URBAN,Approved,02-16-2021,Islamabad F-7
+LN1738,Sarah Siddiqui,M,Y,1,Graduate,No,1609,,174,360,1,URBAN,Y,2022-02-13,New York
+LN1143,Tariq Brown,female,yes,3+,GRADUATE,,10388,0,233,240,1,URBAN,N,03-02-2022,New York
+LN1331,David Malik,,No,1,GRADUATE,No,6430,0,258,120,,Semiurban,Y,10-19-2020,ISLAMABAD F-7
+LN1150,Ali Williams,MALE,No,1,Not Graduate,No,10510,,613,360,1,Semiurban,REJECTED,16-Jul-2020,Faisalabad
+LN1545,Michael Malik,Male,No,2,Under Graduate,no,8715,,,,1,rural,N,2021-05-27,London Central
+LN1531,Zainab Farooq,Female,No,0,graduate,,2765,0,,,1,Semiurban ,Rejected,23-Dec-2023,Lahore Main
+LN1844,Kashif Butt,FEMALE,Y,,Not Graduate,yes,15316,,,,1,rural,REJECTED,04-15-2019,  Lahore Main  
+LN2166,Sara Farooq,female,no,,Under Graduate,no,22186,,96,,0,Semiurban,REJECTED,18/05/2022,New York
+LN1695,Faisal Iqbal,Male,no,2,GRADUATE,Yes,23881,,,180,0,Semi Urban,Pending,07-Apr-2019,  Lahore Main  
+LN2680,Sara Miller,female,yes,0,,no,23847,7229,,,,URBAN,N,2021-06-09,Karachi DHA
+LN1827,Faisal Khan,Female,No,,Graduate,No,13264,8841,,180,,Urban,approved,03/11/2019,Lahore Main
+LN2464,Ayesha Wilson,female,N,1,,No,23683,,,180,,Rural,Pending,2021-08-28,New York
+LN1737,Tariq Raza,Male,N,,Graduate,yes,22695,2127,313,180,1,Rural,Y,11-02-2020,Karachi DHA
+LN2775,William Davis,FEMALE,,0,Not Graduate,No,9743,3768,,240,1,Semi Urban,Rejected,14/08/2022,Islamabad F-7
+LN2632,William Iqbal,male,no,0,graduate,no,5018,4117,,180,1,Semi Urban,Pending,02-Nov-2023,Multan Cantt
+LN1182,Ayesha Brown,FEMALE,Yes,1,graduate,,23714,9447,396,240,,Semi Urban,Rejected,05-27-2024,London Central
+LN1784,Michael Anderson,F,N,3+,Under Graduate,No,23037,0,629,120,1,rural,N,26-Aug-2020,ISLAMABAD F-7
+LN1365,James Taylor,,,3+,graduate,yes,24924,2293,,,,Semiurban,REJECTED,06/02/2020,London Central
+LN1969,Faisal Siddiqui,,Y,3+,Under Graduate,,4972,5695,202,,1,Urban,Approved,03/01/2019,Lahore Main
+LN1235,Emily Davis,female,Y,2,Under Graduate,yes,21117,2627,,360,1,URBAN,Approved,03-Sep-2024,Islamabad F-7
+LN2328,Anna Williams,F,N,1,GRADUATE,No,18894,,,360,0,URBAN,Y,03-Aug-2019,Islamabad F-7
+LN1992,Ali Smith,female,yes,2,Under Graduate,Yes,24594,0,688,120,,Rural,approved,12-May-2022,Multan Cantt
+LN1763,Sarah Khan,Male,,0,Graduate,yes,4207,0,,360,,Semi Urban,Y,16/04/2019,New York
+LN2167,Sarah Jones,Male,no,0,Not Graduate,no,23013,4313,62,360,0,Rural,Approved,27-Jan-2021,New York
+LN2325,Sarah Chaudhry,,N,,Graduate,,3027,4379,,120,,Rural,Pending,2024-03-11,Islamabad F-7
+LN1373,Ahmed Anderson,F,No,0,,Yes,14277,,,180,,rural,Pending,26-Aug-2021,karachi dha
+LN1715,Hira Ansari,M,Y,0,Under Graduate,,14404,2554,,240,0,URBAN,Rejected,26/03/2020,Islamabad F-7
+LN1265,Emily Malik,M,no,1,GRADUATE,No,13676,8603,164,,0,Urban,REJECTED,2024-09-03,  Lahore Main  
+LN1489,Nadia Butt,M,No,3+,,no,16119,,,120,,Semiurban ,Approved,15/01/2024,Lahore Main
+LN2688,Michael Williams,M,N,0,Not Graduate,,5004,8355,,180,,URBAN,Y,2020-07-28,New York
+LN2173,Laura Sheikh,F,N,2,GRADUATE,no,12395,7994,428,360,1,URBAN,approved,03-07-2020,  Lahore Main  
+LN1591,Faisal Malik,M,,,,Yes,18262,0,,,,rural,N,02/04/2020,New York
+LN1289,Faisal Sheikh,FEMALE,N,3+,Not Graduate,Yes,7827,0,365,360,,Semiurban ,REJECTED,2019-03-09,New York
+LN1415,Anna Malik,Female,no,2,Not Graduate,no,17511,,,240,1,Semiurban ,approved,26/04/2019,Multan Cantt
+LN2129,Ayesha Chaudhry,Female,No,1,,Yes,12298,0,236,240,,Semi Urban,Rejected,17/07/2020,ISLAMABAD F-7
+LN1066,Ahmed Johnson,,Yes,0,GRADUATE,no,2732,,523,240,,rural,Y,02-10-2021,ISLAMABAD F-7
+LN1477,Imran Davis,FEMALE,Y,2,,no,1825,0,,120,,Semiurban ,Y,2022-07-20,Islamabad F-7
+LN1689,William Wilson,male,N,3+,,,13733,,,,1,Semi Urban,N,11/03/2020,  Lahore Main  
+LN2175,Tariq Smith,female,No,0,Not Graduate,,17682,,210,,,Semi Urban,REJECTED,15/03/2021,New York
+LN1975,David Johnson,female,Yes,2,,,3346,0,,,1,URBAN,Rejected,10-10-2023,karachi dha
+LN2523,Mariam Farooq,female,no,,Graduate,yes,8001,4600,412,,1,Urban,Approved,2021-08-03,Karachi DHA
+LN1928,Faisal Williams,M,yes,,graduate,no,24796,,366,240,1,Semiurban,Pending,09-Jan-2024,Multan Cantt
+LN2638,Bilal Jones,M,No,1,Not Graduate,no,15425,,,120,0,Urban,REJECTED,08-19-2020,  Lahore Main  
+LN1679,Tariq Sheikh,Male,No,0,Not Graduate,No,-500,9528,218,180,0,rural,Approved,02-26-2022,karachi dha
+LN2533,William Wilson,F,N,2,Not Graduate,no,19835,0,107,,0,Semiurban,Rejected,12-07-2020,Karachi DHA
+LN2733,Nadia Johnson,M,Y,1,graduate,,11978,,156,120,0,URBAN,Pending,02-17-2024,New York
+LN1778,Robert Malik,,No,1,GRADUATE,no,4396,0,378,180,,Rural,approved,10-26-2022,Lahore Main
+LN2498,Hassan Wilson,F,,,Graduate,yes,2868,5424,347,360,0,Semi Urban,N,02-Jul-2021,  Lahore Main  
+LN2747,Usman Smith,male,no,0,,,16115,923,,180,1,Urban,Approved,2019-06-27,London Central
+LN2729,John Williams,FEMALE,,,GRADUATE,yes,15689,767,,,,Rural,Pending,11-20-2023,New York
+LN1893,Kashif Iqbal,Male,N,,Under Graduate,yes,9461,,275,120,,Semiurban,REJECTED,30-Sep-2022,New York
+LN1422,Usman Anderson,FEMALE,no,1,graduate,no,4791,6305,196,180,1,Semiurban ,Approved,19-May-2022,Islamabad F-7
+LN2102,Salman Sheikh,,,1,Under Graduate,Yes,4090,,327,,1,Rural,Pending,24-Apr-2020,Lahore Main
+LN2414,Ahmed Taylor,,no,3+,GRADUATE,Yes,6105,4617,360,180,0,Semiurban ,approved,09-03-2020,karachi dha
+LN1543,Salman Malik,,Y,3+,Graduate,no,13609,7288,514,,,Semiurban ,Approved,26-Dec-2023,  Lahore Main  
+LN1501,Emily Williams,MALE,no,1,Not Graduate,,24165,4718,,360,,rural,REJECTED,04/06/2022,Islamabad F-7
+LN1950,Emily Ansari,MALE,no,3+,Not Graduate,,15069,7768,,360,0,Urban,REJECTED,26-Nov-2019,New York
+LN1388,Anna Malik,FEMALE,No,0,,No,24215,,,,1,Semiurban,Approved,10-30-2019,Lahore Main
+LN2319,Fatima Wilson,Female,,0,GRADUATE,No,5665,1684,,,,Urban,N,21/02/2020,Karachi DHA
+LN1428,Sara Miller,M,yes,3+,,,14403,4981,190,,1,Semiurban,Rejected,09/05/2021,Faisalabad
+LN2083,Sana Wilson,Female,no,,Under Graduate,Yes,22275,1866,590,360,1,Semi Urban,N,31/10/2021,karachi dha
+LN1014,Fatima Smith,female,yes,,Not Graduate,,22651,0,,360,1,Rural,approved,09/10/2019,New York
+LN1857,Zainab Butt,Female,yes,0,Under Graduate,,1700,,578,240,,URBAN,Pending,07/06/2020,Karachi DHA
+LN1696,Kashif Brown,Male,N,1,,,15217,0,,,1,URBAN,REJECTED,08/09/2024,Islamabad F-7
+LN1244,Rabia Miller,Female,No,,graduate,no,17092,,137,360,1,Semiurban ,Y,18/06/2020,  Lahore Main  
+LN1191,William Williams,MALE,no,1,Under Graduate,Yes,1924,6025,351,180,,Urban,Rejected,2020-12-12,London Central
+LN2776,Ahmed Anderson,F,N,2,Under Graduate,yes,19982,8225,,180,,Semi Urban,approved,2024-04-19,Islamabad F-7
+LN2003,Sarah Malik,FEMALE,No,2,Graduate,Yes,8191,0,,180,1,Urban,N,11-05-2021,Multan Cantt
+LN1640,Ali Anderson,Male,Y,1,graduate,yes,20836,,,360,1,URBAN,Y,12-May-2023,Karachi DHA
+LN1516,Anna Miller,MALE,Y,1,Not Graduate,,13029,2294,360,,,URBAN,REJECTED,16/04/2024,ISLAMABAD F-7
+LN2627,Faisal Jones,M,yes,2,graduate,no,16110,6291,,180,1,Semiurban ,approved,14-Sep-2022,London Central
+LN1954,Mariam Butt,F,Y,2,GRADUATE,,19056,0,,360,0,Urban,REJECTED,06-20-2022,Islamabad F-7
+LN1277,Imran Wilson,FEMALE,no,1,Not Graduate,No,21310,8220,,360,1,rural,REJECTED,2023-02-18,ISLAMABAD F-7
+LN1974,Anna Williams,M,Y,0,,yes,21071,2797,,360,1,Semiurban ,Approved,07-15-2020,New York
+LN2766,Nadia Ansari,F,No,0,Not Graduate,Yes,16813,5674,,240,1,Semi Urban,Approved,2020-02-20,London Central
+LN2302,James Wilson,MALE,Yes,,,,20761,4926,,360,1,Semiurban ,Y,02-Jul-2024,Islamabad F-7
+LN1455,Anna Anderson,M,yes,0,,Yes,13148,0,,,1,Rural,approved,05/01/2022,ISLAMABAD F-7
+LN1544,Zainab Sheikh,male,yes,1,graduate,Yes,3936,0,89,360,,Semiurban ,Pending,24/07/2022,karachi dha
+LN1160,Ali Raza,male,N,0,Graduate,no,11604,,429,120,0,URBAN,Approved,14-Dec-2021,  Lahore Main  
+LN1944,Imran Butt,male,yes,0,GRADUATE,yes,22465,2430,,180,1,rural,Approved,06-Nov-2022,London Central
+LN1061,Bilal Ansari,Male,N,1,graduate,no,15394,0,403,120,,Semi Urban,Pending,06-16-2024,Lahore Main
+LN1234,Kashif Chaudhry,,,1,Not Graduate,no,11878,0,,120,1,URBAN,Y,11-28-2023,karachi dha
+LN1896,William Miller,Female,Y,,,Yes,23991,,,120,0,rural,Approved,05-Jul-2022,  Lahore Main  
+LN2033,Zainab Williams,FEMALE,Yes,,GRADUATE,,21807,4028,,360,,Urban,N,07-24-2023,Islamabad F-7
+LN1782,Omar Chaudhry,,,1,Under Graduate,no,12325,0,,180,0,Urban,Rejected,07-02-2021,Islamabad F-7
+LN2445,Imran Khan,FEMALE,No,2,Not Graduate,yes,2754,3119,,240,1,Semiurban ,Rejected,14-Apr-2020,ISLAMABAD F-7
+LN1622,Anna Miller,MALE,no,,graduate,No,24710,0,,180,1,Semiurban ,Rejected,20-Sep-2021,Islamabad F-7
+LN2084,Sara Smith,Male,No,,Graduate,Yes,3282,,99,360,,rural,Approved,2024-10-21,  Lahore Main  
+LN2664,John Sheikh,male,Yes,2,Not Graduate,yes,22245,0,395,120,,Semiurban ,Approved,12-05-2024,Multan Cantt
+LN2121,Robert Wilson,male,yes,3+,Not Graduate,no,20955,3061,,360,,Rural,Rejected,12-31-2024,Islamabad F-7
+LN2585,David Davis,M,Yes,,Graduate,No,14115,,,,0,Semiurban ,Rejected,07/05/2020,karachi dha
+LN2245,Tariq Anderson,,Y,0,GRADUATE,yes,11919,8772,399,240,1,Rural,REJECTED,14-Aug-2022,London Central
+LN2405,Mariam Iqbal,Male,Y,3+,Graduate,no,18553,9333,,120,0,rural,Rejected,14-Aug-2023,Karachi DHA
+LN1722,Ahmed Siddiqui,Male,No,3+,GRADUATE,,15183,9309,265,180,,Urban,approved,2024-05-30,Faisalabad
+LN1140,Tariq Smith,MALE,Y,1,graduate,,9319,0,366,360,,Rural,Y,16/02/2019,  Lahore Main  
+LN2257,Sarah Davis,F,No,1,,,5159,478,,180,1,Semiurban ,approved,02-Sep-2020,London Central
+LN1074,Ali Sheikh,Male,yes,3+,Not Graduate,,21451,0,479,360,1,Semiurban ,REJECTED,09/03/2019,Islamabad F-7
+LN2046,Anna Wilson,F,Yes,0,graduate,,20411,,,360,,Semiurban ,Rejected,2021-02-05,Islamabad F-7
+LN2468,Hassan Malik,Male,No,3+,graduate,yes,2586,,,,0,Semiurban ,Y,2021-08-05,ISLAMABAD F-7
+LN2591,Imran Davis,male,No,3+,Under Graduate,,1925,0,146,180,0,Urban,approved,2022-06-15,Multan Cantt
+LN1416,Salman Jones,male,yes,3+,Under Graduate,,4524,0,243,180,,URBAN,approved,22-May-2022,ISLAMABAD F-7
+LN2518,Laura Chaudhry,F,Y,1,,yes,13167,,,360,,Rural,N,21-Aug-2021,  Lahore Main  
+LN2610,Imran Anderson,Male,Yes,1,Not Graduate,No,21391,6589,,180,1,Semiurban ,REJECTED,12-15-2022,Lahore Main
+LN2075,Anna Sheikh,,yes,0,Graduate,No,6970,181,91,,,Semiurban ,Pending,2023-04-27,Multan Cantt
+LN1350,Imran Sheikh,FEMALE,yes,2,Not Graduate,,11182,0,96,360,1,URBAN,Approved,03-18-2024,New York
+LN2672,Sara Malik,FEMALE,N,1,Not Graduate,yes,8665,0,662,180,1,Semiurban ,REJECTED,07-17-2020,Multan Cantt
+LN2565,Hassan Smith,F,Y,,Under Graduate,,5945,4661,664,,1,rural,Y,2023-05-04,ISLAMABAD F-7
+LN1522,William Anderson,,yes,,Under Graduate,Yes,24356,0,,180,1,Semiurban ,Approved,24/07/2020,karachi dha
+LN2497,Hira Brown,male,No,2,GRADUATE,no,24891,3489,415,180,1,Rural,N,08/03/2024,Islamabad F-7
+LN1833,Ahmed Siddiqui,F,Y,0,GRADUATE,yes,8037,,,240,1,Semi Urban,REJECTED,05-Nov-2021,Lahore Main
+LN1080,Rabia Malik,male,N,,graduate,yes,4019,5150,305,,0,URBAN,Pending,2023-05-05,Multan Cantt
+LN1108,James Taylor,,No,,Not Graduate,yes,7726,1922,259,180,0,Semiurban,N,05-Mar-2022,  Lahore Main  
+LN1888,Nadia Siddiqui,female,yes,0,Not Graduate,,5383,2065,,360,1,rural,approved,20/01/2020,New York
+LN1845,Mariam Siddiqui,male,Yes,,Graduate,No,19877,5825,,360,0,Rural,Approved,20/08/2024,Multan Cantt
+LN2773,Tariq Williams,female,N,1,Not Graduate,yes,3335,0,302,360,1,Urban,Approved,01-28-2022,London Central
+LN1228,Bilal Siddiqui,Male,Yes,2,graduate,yes,19034,0,,,1,rural,approved,11-Feb-2021,karachi dha
+LN1121,Tariq Ansari,,Yes,,,No,11046,2280,,,1,Semiurban ,REJECTED,30-Oct-2019,ISLAMABAD F-7
+LN1334,Anna Sheikh,female,Y,1,graduate,yes,14277,0,,240,1,Semiurban,N,18-Aug-2019,karachi dha
+LN1565,Sara Brown,Female,Yes,,,,11796,273,,360,1,Semi Urban,REJECTED,2023-09-02,Karachi DHA
+LN1082,Mariam Iqbal,Female,No,2,Not Graduate,no,13325,0,366,,,URBAN,Pending,10-Aug-2023,ISLAMABAD F-7
+LN1573,Omar Chaudhry,F,no,,Not Graduate,no,23081,5038,258,360,,Rural,Rejected,2023-03-13,  Lahore Main  
+LN1317,Omar Chaudhry,female,No,1,GRADUATE,,4047,0,83,240,1,Semiurban,Approved,09-29-2019,Lahore Main
+LN2384,Rabia Chaudhry,Male,Yes,2,Under Graduate,,13061,0,,,1,rural,approved,01/09/2024,ISLAMABAD F-7
+LN1761,Hassan Wilson,female,,2,Not Graduate,Yes,18159,0,397,120,1,Semiurban,Pending,11/07/2020,Lahore Main
+LN1126,Zainab Sheikh,Female,,2,graduate,yes,16493,,675,120,1,Semiurban ,REJECTED,12-07-2020,ISLAMABAD F-7
+LN1484,Fatima Sheikh,Female,Yes,,Graduate,,24685,,183,,,Semiurban ,approved,03/02/2021,Faisalabad
+LN1005,Anna Smith,female,N,,GRADUATE,,9581,8830,488,120,0,Rural,Pending,2024-07-14,Lahore Main
+LN1899,Faisal Farooq,female,N,2,,,13293,0,179,180,1,Semi Urban,Rejected,07-27-2019,Islamabad F-7
+LN1171,David Iqbal,,N,,,yes,23048,0,,,,rural,N,01-19-2021,Karachi DHA
+LN2023,Sana Sheikh,male,Y,0,,No,5066,,,180,1,Semiurban ,approved,05-08-2021,Lahore Main
+LN1249,William Miller,M,yes,,GRADUATE,,2102,3869,,240,,Urban,Pending,21/02/2022,Islamabad F-7
+LN1392,James Davis,Female,No,,,,17837,,,360,1,Semi Urban,N,30/05/2019,Faisalabad
+LN1771,Emily Miller,,No,0,graduate,,5899,615,,180,0,Rural,N,25/12/2022,karachi dha
+LN2475,Nadia Siddiqui,FEMALE,,1,,Yes,6229,2854,,120,,Semi Urban,approved,07-Dec-2019,Lahore Main
+LN2612,Bilal Raza,Female,N,2,,Yes,24203,0,,360,1,Semiurban,Pending,25-Mar-2022,Faisalabad
+LN1144,Sara Wilson,FEMALE,Yes,1,Not Graduate,yes,11458,,,180,1,URBAN,Approved,08-12-2021,Lahore Main
+LN2543,Anna Miller,female,Y,0,graduate,no,4203,207,274,360,0,rural,N,2023-03-03,  Lahore Main  
+LN2176,Zainab Raza,M,no,1,Under Graduate,,9572,1659,629,360,,Rural,Pending,13-Nov-2019,Karachi DHA
+LN2251,Omar Williams,F,no,,graduate,Yes,19284,4147,,,1,Semiurban,REJECTED,24-Oct-2023,New York
+LN1701,Mariam Siddiqui,FEMALE,,1,GRADUATE,,4280,654,,240,,Semiurban ,approved,05-28-2022,Multan Cantt
+LN1894,Robert Taylor,male,Yes,2,Under Graduate,,20950,,,240,1,Semiurban,Pending,2021-02-03,Multan Cantt
+LN2538,Rabia Farooq,FEMALE,no,1,Graduate,Yes,7851,,,360,0,Rural,N,05-13-2023,New York
+LN1649,Fatima Malik,MALE,no,2,graduate,,8880,,,360,0,Rural,Pending,2022-07-24,Karachi DHA
+LN1210,James Williams,F,Y,1,GRADUATE,No,17134,,313,,,Semiurban ,Approved,2024-11-10,karachi dha
+LN1681,Fatima Taylor,M,,3+,Under Graduate,yes,13327,9287,,360,0,Semiurban ,Rejected,29/09/2022,  Lahore Main  
+LN1583,James Brown,male,yes,0,GRADUATE,,22302,0,344,360,1,Semi Urban,Pending,08-Sep-2022,  Lahore Main  
+LN2079,Zainab Wilson,MALE,,1,Under Graduate,no,23873,0,461,240,0,Semiurban ,Pending,2020-12-27,ISLAMABAD F-7
+,,,,,,,,,,,,,,,
+LN1165,William Farooq,F,Yes,1,graduate,yes,10686,2201,,,1,rural,Y,01/01/2020,  Lahore Main  
+LN2571,Sarah Wilson,MALE,no,0,Not Graduate,yes,14607,,177,120,1,Rural,N,31-Jul-2024,Multan Cantt
+LN2484,Zainab Brown,MALE,Y,1,Under Graduate,No,4002,1929,,,1,Semi Urban,N,2024-12-18,Lahore Main
+LN1202,David Sheikh,Female,Yes,0,Under Graduate,,2701,,424,180,,rural,Y,06/04/2022,  Lahore Main  
+LN1101,Ayesha Malik,,Y,3+,Under Graduate,,6891,,572,,1,URBAN,Rejected,03-Oct-2024,  Lahore Main  
+LN1205,Tariq Taylor,male,no,,graduate,,22908,6649,548,360,1,rural,Rejected,07/12/2023,Faisalabad
+LN1044,Robert Raza,female,Y,,Not Graduate,no,11926,,,,1,Semiurban ,N,2023-12-09,karachi dha
+LN1399,Hassan Butt,,No,0,,,2379,4650,348,240,1,Semiurban,Pending,15/02/2019,New York
+LN1595,Kashif Williams,FEMALE,N,2,Under Graduate,no,1966,1060,,180,1,rural,N,04/05/2020,New York
+LN2268,Sarah Williams,,No,,Under Graduate,,11647,5672,373,240,,URBAN,Approved,2021-08-31,Multan Cantt
+LN1945,Sarah Wilson,M,N,0,Under Graduate,,6331,0,,360,1,Urban,Approved,14-Dec-2024,karachi dha
+LN2432,Mariam Siddiqui,MALE,,0,,,24728,0,,360,1,URBAN,Y,24/03/2024,London Central
+LN2456,Fatima Miller,FEMALE,N,1,Not Graduate,,19876,0,,360,1,URBAN,Y,2021-09-21,ISLAMABAD F-7
+LN1436,Laura Chaudhry,F,,,GRADUATE,Yes,5583,,117,120,1,Semiurban ,approved,22/08/2020,Multan Cantt
+LN2473,Faisal Jones,FEMALE,,0,GRADUATE,Yes,21646,8941,208,,0,Rural,Pending,23-Aug-2020,Karachi DHA
+LN2668,Anna Miller,M,N,0,GRADUATE,,18326,0,200,180,,rural,Approved,09-Oct-2021,  Lahore Main  
+LN1414,Salman Davis,Female,yes,2,,no,7913,,475,,1,URBAN,REJECTED,2022-06-14,London Central
+LN1146,Bilal Williams,Female,Y,0,GRADUATE,,9258,,328,180,0,Semiurban ,N,22/03/2020,Karachi DHA
+LN2206,Ahmed Brown,Female,N,0,Graduate,,13744,,136,360,1,Semi Urban,Approved,01-22-2021,London Central
+LN1339,Fatima Sheikh,MALE,yes,2,GRADUATE,no,2252,,,360,1,rural,REJECTED,01/12/2021,Karachi DHA
+LN1794,Anna Taylor,,,2,Graduate,,7836,8947,671,180,,URBAN,N,06/08/2021,Karachi DHA
+LN2049,Zainab Jones,MALE,No,0,Under Graduate,No,2565,2560,,360,,rural,Rejected,10/07/2021,  Lahore Main  
+LN1882,Mariam Iqbal,F,,2,GRADUATE,,14791,,,,1,Semiurban,Pending,23/08/2024,karachi dha
+LN1798,Imran Anderson,,yes,0,Not Graduate,No,21330,,,,0,Semiurban,Pending,2022-10-15,Karachi DHA
+LN2600,Rabia Raza,male,N,1,Not Graduate,no,21188,,,360,,Semiurban,Approved,2022-12-11,London Central
+LN1858,Hassan Taylor,F,no,0,graduate,no,6877,6963,163,180,0,Semiurban,Rejected,05-14-2024,Faisalabad
+LN1917,Hassan Chaudhry,FEMALE,No,3+,Under Graduate,,7211,3638,,240,1,Urban,Pending,2022-12-04,  Lahore Main  
+LN1506,Ayesha Brown,FEMALE,Y,1,graduate,Yes,17848,8571,,120,1,Semiurban,Approved,2022-04-22,  Lahore Main  
+LN1286,Sana Sheikh,FEMALE,No,,Not Graduate,,17623,7234,155,360,0,Semi Urban,approved,2024-01-01,  Lahore Main  
+LN2684,Fatima Raza,M,yes,2,Graduate,Yes,14979,0,,360,0,Urban,Rejected,10-09-2022,New York
+LN1075,Omar Brown,Male,Y,1,Not Graduate,,4305,0,449,,1,Semiurban,approved,03-08-2019,Karachi DHA
+LN1919,Usman Wilson,,N,2,,Yes,23330,8751,,120,1,Semiurban ,approved,20/06/2020,Faisalabad
+LN2730,Anna Smith,male,Yes,,graduate,Yes,20283,,,120,,Semiurban,Rejected,2020-11-13,London Central
+LN1372,Ahmed Davis,Male,yes,,Not Graduate,no,2288,1878,,120,,Urban,Rejected,10-Jun-2022,Islamabad F-7
+LN1130,Fatima Brown,Female,N,3+,graduate,Yes,10111,1923,409,180,0,Rural,N,26/04/2021,Lahore Main
+LN1579,Sana Johnson,Male,Y,1,graduate,no,2271,2928,415,240,1,Semiurban,Y,2019-05-26,New York
+LN2446,Bilal Wilson,Male,,1,GRADUATE,,15468,,,180,,Urban,approved,03-12-2023,Multan Cantt
+LN2069,Sana Davis,MALE,Y,1,GRADUATE,no,15327,9902,,240,,Urban,REJECTED,09-04-2022,Karachi DHA
+LN2609,Imran Davis,,yes,0,graduate,yes,19549,0,254,240,,Semiurban,REJECTED,01-21-2019,Islamabad F-7
+LN2756,Hira Smith,male,yes,,Not Graduate,,17121,2338,212,180,,Semiurban,Y,19/08/2023,  Lahore Main  
+LN1724,Sarah Iqbal,female,,0,GRADUATE,no,12252,840,,360,0,Semiurban ,N,15/06/2021,  Lahore Main  
+LN1403,Imran Wilson,Female,yes,1,Graduate,,12182,,124,240,1,Semi Urban,REJECTED,07-Mar-2021,Lahore Main
+LN2703,Omar Wilson,MALE,No,,graduate,yes,8966,,71,180,1,Urban,N,2021-11-07,  Lahore Main  
+LN1178,James Butt,FEMALE,No,3+,graduate,,8108,,,180,1,Urban,Y,2019-12-31,ISLAMABAD F-7
+LN1213,John Khan,Female,,2,GRADUATE,,4388,0,,,0,Urban,N,18-Dec-2020,  Lahore Main  
+LN2530,Hassan Iqbal,F,N,1,Not Graduate,,7037,7731,465,,0,Urban,Rejected,08-26-2023,London Central
+LN2602,Robert Brown,Male,No,3+,Not Graduate,no,7941,5499,,,,Urban,Approved,2019-12-30,Islamabad F-7
+LN2368,John Davis,female,Yes,3+,Not Graduate,No,20510,4325,,360,1,rural,N,06-26-2019,  Lahore Main  
+LN1519,John Taylor,,No,3+,graduate,no,8092,2655,138,,,Urban,Rejected,17/05/2019,Lahore Main
+LN2454,James Butt,F,N,2,Not Graduate,Yes,18594,0,,240,1,Semi Urban,Y,16/10/2019,karachi dha
+LN2247,Robert Johnson,MALE,yes,1,Under Graduate,,11604,0,419,,0,Rural,approved,09/01/2022,karachi dha
+LN1718,Imran Chaudhry,FEMALE,,2,,yes,9511,,,180,1,Rural,REJECTED,30/07/2019,Islamabad F-7
+LN1028,Sarah Brown,M,,1,GRADUATE,Yes,19175,0,303,360,0,Rural,Rejected,2024-04-23,ISLAMABAD F-7
+LN2338,Ali Raza,female,yes,0,Graduate,yes,13779,,,120,1,URBAN,Approved,14/11/2022,ISLAMABAD F-7
+LN1224,Imran Anderson,MALE,,1,Graduate,No,8978,,,,0,rural,REJECTED,23/08/2023,Islamabad F-7
+LN2681,Omar Anderson,female,No,1,Graduate,,18010,5477,,,0,Urban,Pending,18/03/2019,London Central
+LN2696,Sara Farooq,F,N,,graduate,Yes,13532,0,,180,,URBAN,approved,21/03/2021,New York
+LN2737,Sarah Malik,F,,2,Graduate,No,19195,0,,120,,Semiurban ,REJECTED,12-03-2020,Multan Cantt
+LN1139,Rabia Sheikh,Male,yes,3+,Graduate,Yes,24851,,,120,1,Semiurban,Approved,25/09/2024,Islamabad F-7
+LN2020,Emily Johnson,Male,no,,GRADUATE,yes,9972,,,240,,Urban,Approved,12-27-2019,Faisalabad
+LN1775,Ayesha Brown,Male,Y,3+,GRADUATE,yes,21480,0,,360,0,Semiurban,Rejected,05-Aug-2021,karachi dha
+LN1652,John Ansari,MALE,yes,2,graduate,,2186,7535,,180,1,URBAN,REJECTED,01-Mar-2024,  Lahore Main  
+LN1394,Salman Smith,MALE,no,,GRADUATE,no,13542,2942,,360,1,Semiurban ,Pending,2024-10-01,Multan Cantt
+LN1432,Nadia Wilson,,,,Graduate,,20660,3399,663,360,1,Semiurban ,approved,2020-05-18,Islamabad F-7
+LN1215,Fatima Miller,Male,N,1,Graduate,,19821,4530,515,120,0,URBAN,Pending,2020-03-12,karachi dha
+LN2740,Zainab Johnson,Male,,3+,,No,20644,,,120,1,Semiurban,N,2021-04-08,Lahore Main
+LN2118,Michael Smith,FEMALE,Y,0,graduate,,4119,,357,360,0,URBAN,approved,2023-05-10,karachi dha
+LN1476,John Ansari,Female,No,1,graduate,no,11275,3507,238,240,1,Semiurban ,approved,04/11/2020,New York
+LN1824,Nadia Williams,Female,No,2,Graduate,Yes,12737,8669,,360,1,rural,Rejected,03-Nov-2023,New York
+LN2396,Usman Brown,M,Yes,2,Not Graduate,yes,20179,,,180,1,Urban,approved,25-Oct-2019,Lahore Main
+LN1580,David Malik,,N,,Not Graduate,No,6239,7063,,,,Semi Urban,N,14-Nov-2024,Lahore Main
+LN2017,Anna Sheikh,FEMALE,yes,1,Not Graduate,no,13247,5104,402,360,1,Urban,Rejected,23/01/2020,karachi dha
+LN1633,Emily Johnson,M,no,1,graduate,No,11990,5270,569,360,1,Urban,N,07-22-2021,karachi dha
+LN1475,Ayesha Farooq,FEMALE,Yes,2,GRADUATE,No,2526,1022,,360,0,Semiurban ,Approved,09-29-2023,Multan Cantt
+LN1904,Ahmed Siddiqui,M,,0,graduate,,2685,5016,631,120,1,Semiurban,Y,24/03/2023,  Lahore Main  
+LN2150,Hira Johnson,FEMALE,Yes,,GRADUATE,No,4827,5290,398,,,Semiurban ,approved,2023-12-08,New York
+LN1528,David Wilson,female,Yes,1,,No,9203,,,360,1,Semiurban,N,2019-12-13,Multan Cantt
+LN2254,Salman Smith,,Yes,1,Graduate,,13335,522,325,240,0,Semi Urban,N,2019-02-03,  Lahore Main  
+LN2038,Zainab Chaudhry,MALE,,0,,,16634,4843,,240,,URBAN,REJECTED,2020-08-01,New York
+LN2064,William Farooq,Female,yes,2,Under Graduate,Yes,21340,0,469,360,1,Semiurban ,approved,08-04-2019,London Central
+LN1430,Usman Malik,Female,No,,GRADUATE,yes,22890,,331,120,1,Urban,Approved,2019-12-05,  Lahore Main  
+LN2540,Nadia Davis,F,Yes,2,graduate,,22238,0,264,,,URBAN,Pending,05/05/2021,Islamabad F-7
+LN1072,John Davis,F,Y,1,,,10840,7361,,,1,Semiurban,Approved,2023-08-27,London Central
+LN1114,Robert Brown,F,Y,1,Under Graduate,Yes,24184,0,126,180,,Semiurban,Approved,28/04/2021,London Central
+LN1145,Hira Khan,MALE,,0,Graduate,No,18860,0,582,,1,URBAN,Y,2019-12-14,karachi dha
+LN1053,Emily Johnson,female,no,,Not Graduate,yes,23968,6523,175,360,,Rural,Y,2019-03-29,New York
+LN1084,Hira Iqbal,F,Y,0,Graduate,yes,7932,0,,180,,rural,Y,2022-10-14,Lahore Main
+LN2411,Faisal Farooq,Female,no,,graduate,yes,14197,0,670,180,0,Semiurban,Rejected,01-27-2024,London Central
+LN2289,Anna Raza,female,Y,,Not Graduate,no,16338,3708,,180,,Rural,Y,11-30-2020,Karachi DHA
+LN1647,Omar Wilson,M,yes,0,Graduate,Yes,8123,0,530,360,0,Urban,N,09/05/2023,Karachi DHA
+LN1251,Omar Miller,male,no,2,,,18964,3016,,240,1,Semiurban,REJECTED,26/01/2022,Faisalabad
+LN1791,William Williams,Female,no,1,GRADUATE,Yes,4075,,274,180,,rural,Y,25/07/2022,  Lahore Main  
+LN1602,James Brown,M,No,0,GRADUATE,yes,13097,7368,626,,1,Urban,N,2023-07-14,London Central
+LN2239,Anna Brown,female,no,3+,Graduate,Yes,3407,8623,616,360,1,Semi Urban,Approved,2022-06-22,Islamabad F-7
+LN2576,Fatima Davis,,Yes,1,,Yes,23817,6691,581,,0,Semi Urban,approved,21-Jan-2023,  Lahore Main  
+LN1169,Imran Williams,F,no,0,Not Graduate,no,23690,0,,120,,Urban,REJECTED,09-19-2019,Multan Cantt
+LN1106,Omar Farooq,Male,Y,2,,,12785,8592,,120,1,Rural,N,23/04/2024,Faisalabad
+LN2057,Ayesha Davis,F,No,,Not Graduate,no,23381,,155,360,1,Urban,REJECTED,2021-07-25,Lahore Main
+LN2267,Rabia Miller,FEMALE,no,0,GRADUATE,,21775,1326,,120,1,Urban,N,2020-12-28,Islamabad F-7
+LN2662,Hassan Khan,male,Yes,3+,graduate,,9713,4095,54,,1,Rural,Y,23/04/2022,Multan Cantt
+LN1100,Kashif Anderson,female,No,2,GRADUATE,No,24501,7714,303,360,1,rural,Y,2023-01-21,ISLAMABAD F-7
+LN2042,Kashif Anderson,male,No,,,,23514,,,360,,Semiurban,N,26/02/2023,Multan Cantt
+LN2142,Sarah Farooq,male,no,,GRADUATE,yes,18419,,,,,Semi Urban,Approved,2023-03-02,karachi dha
+LN1558,Emily Davis,Male,yes,,Not Graduate,No,3697,0,,360,1,rural,REJECTED,2020-10-02,New York
+LN1648,Sarah Sheikh,female,no,1,GRADUATE,,2845,8251,375,180,1,Semiurban ,approved,12-19-2020,  Lahore Main  
+LN2431,Sara Brown,Female,,,Not Graduate,,21930,8425,139,360,,Semi Urban,Pending,28/09/2024,Faisalabad
+LN1860,Michael Brown,M,yes,1,graduate,,16809,1825,,,0,rural,N,2024-07-05,  Lahore Main  
+LN1059,Omar Johnson,Female,Y,3+,Not Graduate,,12972,1882,281,,0,Semiurban ,N,04-18-2019,Lahore Main
+LN1361,Bilal Miller,MALE,,3+,Not Graduate,no,18413,,199,360,1,Semiurban,REJECTED,04-Nov-2020,Lahore Main
+LN1280,Sara Chaudhry,,Yes,0,graduate,No,21678,1827,204,120,,Rural,approved,25-Aug-2021,Islamabad F-7
+LN1194,Sarah Anderson,,no,0,Graduate,,22545,653,166,120,0,Semi Urban,approved,04-12-2019,karachi dha
+LN1435,Zainab Farooq,MALE,N,2,GRADUATE,no,4228,0,,,1,rural,Y,25/09/2024,London Central
+LN2710,Imran Taylor,male,Yes,1,Graduate,Yes,6020,1109,,,0,URBAN,Pending,04-17-2023,Faisalabad
+LN2772,Hassan Siddiqui,Male,no,1,Graduate,Yes,16870,,,360,1,Semiurban ,N,07-Dec-2023,karachi dha
+LN2783,Robert Khan,Male,no,1,Graduate,yes,13577,4554,,240,,rural,Rejected,12-01-2021,Faisalabad
+LN2694,Sana Malik,M,N,0,Not Graduate,Yes,13827,,312,,0,Semi Urban,N,08-22-2019,Faisalabad
+LN2094,Nadia Khan,Male,Yes,1,graduate,yes,22876,0,362,,1,Semi Urban,Pending,17/10/2019,Multan Cantt
+LN1879,Laura Jones,Male,,2,Not Graduate,Yes,15596,0,545,360,0,Semiurban ,approved,09-02-2022,Faisalabad
+LN2341,Nadia Ansari,MALE,yes,3+,Under Graduate,yes,17153,,624,,1,Semiurban ,approved,2019-12-03,ISLAMABAD F-7
+LN2060,Emily Wilson,Female,Y,2,,Yes,19284,8072,,360,0,rural,REJECTED,2022-12-22,New York
+LN1725,Anna Chaudhry,Female,N,1,GRADUATE,,14602,,117,240,1,Semiurban ,REJECTED,22-Sep-2020,  Lahore Main  
+LN1103,Sarah Brown,F,no,,GRADUATE,no,4129,5697,,,0,Semiurban ,Approved,04-04-2019,  Lahore Main  
+LN1494,Laura Johnson,Female,Yes,3+,Graduate,Yes,24031,7138,,,0,Urban,Y,08-04-2019,Lahore Main
+LN2660,Fatima Johnson,M,,2,Graduate,Yes,18045,6810,,120,1,Semiurban,Rejected,12-05-2024,karachi dha
+LN2091,Salman Anderson,,no,0,Under Graduate,Yes,13716,0,240,180,0,URBAN,Pending,2020-06-11,London Central
+LN2126,David Malik,male,no,0,Graduate,,13520,,,360,1,Semiurban ,REJECTED,2020-10-16,Lahore Main
+LN1872,Mariam Davis,Female,yes,0,graduate,,4040,0,,360,1,Rural,REJECTED,08-Jan-2023,karachi dha
+LN1555,Zainab Brown,M,N,1,Not Graduate,Yes,12033,,,,0,Semiurban,REJECTED,2024-06-01,Karachi DHA
+LN2418,John Butt,FEMALE,,0,graduate,yes,16259,0,445,120,,Semiurban ,Pending,23/02/2024,Karachi DHA
+LN1012,Imran Davis,FEMALE,No,,Graduate,No,1570,,,180,1,rural,Y,09-07-2019,Lahore Main
+LN2731,Sara Wilson,F,N,0,GRADUATE,,16816,,332,240,,URBAN,Rejected,04-Jun-2022,London Central
+LN2373,Sara Sheikh,Male,no,3+,graduate,Yes,5760,532,,180,0,Semi Urban,N,2021-09-17,Islamabad F-7
+LN1156,Hira Sheikh,female,yes,1,Not Graduate,,24731,186,,120,,Urban,Y,2019-01-06,London Central
+LN2477,John Butt,Male,no,0,Graduate,yes,19455,,,240,1,Semi Urban,Approved,2022-09-03,Karachi DHA
+LN2622,Imran Malik,M,No,1,GRADUATE,Yes,12301,,,240,0,URBAN,Approved,2021-09-20,London Central
+LN1923,Sara Smith,M,,,Graduate,yes,7210,0,488,360,0,Semiurban ,Y,11-02-2022,London Central
+LN1801,Ali Williams,male,N,3+,graduate,Yes,10325,6241,517,360,,Urban,Rejected,19/02/2022,New York
+LN1534,Usman Johnson,Female,Yes,,Graduate,,9265,,339,120,0,Semiurban ,approved,04-Oct-2022,New York
+LN1651,Rabia Wilson,Female,Yes,,Under Graduate,,10755,8037,515,180,1,rural,approved,05/07/2021,Multan Cantt
+LN2482,Michael Malik,F,Y,0,Under Graduate,,18415,0,395,180,1,Semi Urban,Approved,27-Dec-2022,Multan Cantt
+LN1980,Faisal Wilson,FEMALE,No,0,graduate,,7527,,,,,Rural,approved,16-Jul-2021,karachi dha
+LN2002,Rabia Johnson,female,no,0,Graduate,yes,16732,1569,189,360,,URBAN,Rejected,2024-03-05,Faisalabad
+LN1836,Sarah Wilson,Female,,0,Under Graduate,Yes,11823,0,311,,0,Semiurban,Y,28-Jul-2024,ISLAMABAD F-7
+LN1397,Imran Brown,female,no,,Under Graduate,Yes,6053,8188,280,240,,Semiurban ,REJECTED,05-12-2022,ISLAMABAD F-7
+LN1588,John Brown,MALE,no,3+,,Yes,21813,,,180,0,Semi Urban,REJECTED,01-08-2020,Lahore Main
+LN2345,Ahmed Malik,Female,Yes,1,,yes,10928,0,599,180,0,Semiurban,approved,04-02-2024,London Central
+LN1668,Nadia Chaudhry,MALE,yes,0,GRADUATE,,7161,,,120,0,Urban,REJECTED,26/05/2023,Multan Cantt
+LN2491,Emily Chaudhry,FEMALE,N,0,Not Graduate,No,3232,,,120,1,Semiurban ,N,13-Dec-2022,Faisalabad
+LN2504,Emily Taylor,M,yes,,graduate,,12747,5613,,360,,Semi Urban,Approved,2023-12-20,Multan Cantt
+LN1006,Robert Butt,male,N,2,,no,3581,0,,,,Semiurban,Approved,17-Apr-2022,Islamabad F-7
+LN1207,Ahmed Chaudhry,male,No,0,Under Graduate,No,7399,0,,240,0,URBAN,N,26/05/2024,Faisalabad
+LN1943,James Khan,Female,no,2,Not Graduate,,5838,6776,609,,1,Semi Urban,Y,07-21-2024,Multan Cantt
+LN2202,Ayesha Smith,F,No,,Under Graduate,Yes,19017,,560,360,0,Semiurban,Rejected,20-Feb-2023,Lahore Main
+LN1990,Usman Raza,F,No,0,,Yes,22033,,,,1,Semiurban ,REJECTED,07-Sep-2021,ISLAMABAD F-7
+LN2583,Mariam Williams,Male,N,2,Graduate,yes,20858,,,240,1,rural,N,04/07/2019,Faisalabad
+LN1741,Fatima Khan,F,Yes,1,,yes,15116,0,189,240,0,rural,Y,2022-10-27,ISLAMABAD F-7
+LN1769,Hassan Khan,female,no,2,graduate,,15619,0,348,180,1,Semiurban ,approved,2022-04-05,Islamabad F-7
+LN1459,Laura Malik,Female,Y,0,Graduate,,15108,,,,1,Rural,Y,2023-04-25,  Lahore Main  
+LN2031,Faisal Chaudhry,male,No,,graduate,no,5452,,479,360,0,Semiurban ,approved,03-03-2019,New York
+LN2502,Rabia Miller,Male,N,1,Not Graduate,,18033,8917,414,120,0,Semiurban ,Approved,2019-06-06,Karachi DHA
+LN1605,Kashif Jones,M,Yes,,Not Graduate,,3924,9663,637,240,0,Semiurban,Pending,12-03-2021,Lahore Main
+LN2199,Mariam Anderson,,no,0,GRADUATE,Yes,3088,7411,430,360,1,Semiurban,Rejected,25-Dec-2023,Karachi DHA
+LN2234,Kashif Siddiqui,FEMALE,N,3+,GRADUATE,Yes,22489,1353,88,360,1,Semi Urban,N,12-Sep-2020,Lahore Main
+LN1409,William Taylor,FEMALE,no,3+,Under Graduate,,24589,,299,360,0,Semiurban,REJECTED,29/04/2022,Islamabad F-7
+,,,,,,,,,,,,,,,
+LN2387,Emily Jones,FEMALE,No,0,graduate,No,11517,,668,120,1,Urban,approved,07-22-2023,Faisalabad
+LN1908,Sarah Williams,M,no,1,GRADUATE,no,10290,3266,,360,1,Semiurban ,approved,29-May-2023,ISLAMABAD F-7
+LN1451,Emily Jones,Female,Yes,1,graduate,,17038,,,120,1,Semi Urban,Y,25-Apr-2020,Karachi DHA
+LN1878,Faisal Sheikh,Male,,1,Under Graduate,,3433,,,180,1,Urban,Y,06-28-2019,Faisalabad
+LN1977,Hira Davis,F,Y,1,GRADUATE,Yes,18837,5951,,240,1,Semiurban,approved,15/04/2024,New York
+LN1812,Anna Jones,M,N,,Not Graduate,,18385,6042,,,,Rural,Y,09/03/2020,Faisalabad
+LN1875,Faisal Smith,,Y,1,GRADUATE,Yes,10161,1724,431,,,Urban,approved,18/11/2023,Lahore Main
+LN2184,Nadia Wilson,Male,N,1,Under Graduate,,2796,8223,,180,1,Rural,approved,2021-03-19,London Central
+LN1024,Michael Miller,,Y,1,GRADUATE,,15483,,,,,rural,REJECTED,09-06-2021,  Lahore Main  
+LN1324,Fatima Siddiqui,FEMALE,no,0,Under Graduate,yes,19411,,435,240,1,Urban,Rejected,26/05/2022,  Lahore Main  
+LN1137,Bilal Butt,MALE,yes,,graduate,No,9631,9830,,360,0,rural,Rejected,05-24-2023,Lahore Main
+LN1206,Sara Miller,M,No,2,Not Graduate,No,5377,6793,543,240,0,rural,Rejected,2023-08-11,Faisalabad
+LN2125,Nadia Siddiqui,FEMALE,Yes,,Graduate,No,19801,5489,,180,,Semiurban,Approved,03-Jun-2019,Multan Cantt
+LN2128,James Sheikh,M,Y,,Graduate,,11821,9784,,180,0,Rural,Y,06-30-2021,London Central
+LN1440,David Siddiqui,,no,0,GRADUATE,,18375,,,,,Urban,Y,10-07-2023,Faisalabad
+LN1458,Usman Sheikh,M,No,0,Graduate,Yes,19272,,,240,0,Rural,Approved,2021-12-31,Lahore Main
+LN1060,Hassan Farooq,M,yes,1,Graduate,No,6194,502,479,120,0,Semiurban,approved,2022-08-21,Lahore Main
+LN1287,Bilal Khan,Male,N,,graduate,No,24439,,496,360,0,Urban,REJECTED,2024-05-28,ISLAMABAD F-7
+LN1002,Sana Taylor,M,,0,Not Graduate,,12649,,,360,1,Semiurban ,Approved,2024-02-25,London Central
+LN1482,Kashif Iqbal,,yes,0,,yes,15089,0,,120,0,rural,REJECTED,17-Sep-2021,Faisalabad
+LN1898,Michael Butt,,No,2,,no,6825,4825,,,0,Urban,approved,12-30-2019,Multan Cantt
+LN1086,Faisal Jones,female,yes,2,graduate,,12817,0,297,360,1,URBAN,Rejected,2020-07-31,Lahore Main
+LN2096,Hira Anderson,male,Yes,2,Not Graduate,yes,2515,0,317,180,0,Semiurban ,N,05-20-2019,London Central
+LN2010,Zainab Miller,MALE,yes,,Graduate,,5342,,241,180,1,Rural,Rejected,06/07/2024,Lahore Main
+LN2088,Hassan Johnson,female,no,0,Under Graduate,Yes,6618,9032,512,,,Semi Urban,Approved,20-Oct-2021,  Lahore Main  
+LN1071,Salman Siddiqui,FEMALE,No,3+,graduate,no,13553,,590,180,,Rural,N,07-20-2020,Lahore Main
+LN1840,James Sheikh,female,yes,,Not Graduate,Yes,19112,0,609,120,1,rural,Rejected,2020-10-20,  Lahore Main  
+LN1471,Usman Raza,Female,No,,Graduate,Yes,11643,7451,,360,1,rural,approved,2022-12-18,Karachi DHA
+LN2793,Sarah Taylor,F,Yes,,,no,13379,7960,,120,1,Rural,Rejected,09-17-2022,London Central
+LN2260,Ayesha Chaudhry,Female,N,1,GRADUATE,yes,15366,0,576,360,,Semi Urban,REJECTED,26/05/2023,Lahore Main
+LN2342,Mariam Sheikh,FEMALE,no,1,graduate,Yes,20262,1572,397,240,1,rural,Pending,29/12/2020,karachi dha
+LN1785,Sarah Johnson,,N,2,GRADUATE,,14031,,,360,0,URBAN,N,2023-10-11,Islamabad F-7
+LN2562,William Butt,MALE,Yes,2,Under Graduate,No,6103,9445,,360,,Urban,N,23-May-2021,Karachi DHA
+LN1063,Robert Malik,MALE,Yes,,Graduate,yes,24748,0,,180,,rural,REJECTED,2023-01-22,London Central
+LN1942,Hassan Farooq,F,No,0,Graduate,No,20561,0,,360,0,rural,approved,2024-02-21,ISLAMABAD F-7
+LN1316,Sana Sheikh,Female,,2,Graduate,no,11709,8570,226,,,Urban,Rejected,11/06/2020,Faisalabad
+LN1179,Michael Davis,male,Yes,1,,,9885,0,152,,1,Semiurban,N,04-Jul-2022,Karachi DHA
+LN1584,William Wilson,Male,yes,1,graduate,yes,16061,,311,,,rural,Approved,06-15-2024,Karachi DHA
+LN2187,Omar Brown,female,Y,1,Not Graduate,,2729,0,,180,,Rural,Approved,11-27-2022,Lahore Main
+LN1240,Anna Smith,,yes,1,GRADUATE,,19953,6145,513,240,1,Semi Urban,Approved,2022-03-11,karachi dha
+LN1032,Fatima Johnson,M,yes,0,Under Graduate,,10552,,296,,,URBAN,REJECTED,2019-03-12,Multan Cantt
+LN1786,Sarah Raza,,yes,1,Graduate,yes,7792,5091,691,,0,URBAN,N,2021-07-05,Lahore Main
+LN1386,Ahmed Chaudhry,M,Y,,Under Graduate,,13222,7692,,120,1,rural,Pending,2020-08-15,Faisalabad
+LN2211,Ayesha Wilson,F,Y,2,Graduate,No,10821,,275,360,1,Semiurban ,Rejected,30/06/2022,Lahore Main
+LN1747,Bilal Williams,MALE,Y,0,graduate,No,9855,0,,,1,Semi Urban,Rejected,2021-01-25,Faisalabad
+LN2156,Imran Williams,Male,no,3+,graduate,yes,14092,5658,607,,1,Semiurban,Y,15-Apr-2020,Karachi DHA
+LN1427,Faisal Siddiqui,MALE,Yes,1,Not Graduate,,8401,6419,72,120,1,Semi Urban,REJECTED,27-Nov-2022,London Central
+LN1291,Ali Ansari,Male,yes,1,GRADUATE,,7093,8145,257,120,,Semiurban ,Y,07-05-2023,Karachi DHA
+LN2755,Mariam Chaudhry,M,yes,,GRADUATE,no,13862,79,580,360,0,Semi Urban,Y,2022-12-29,karachi dha
+LN2359,Imran Butt,,No,,GRADUATE,No,13728,,146,180,1,Semiurban,Pending,14-Nov-2024,karachi dha
+LN1909,Sarah Miller,MALE,,1,GRADUATE,No,5644,0,,360,1,Semiurban ,approved,29-Jan-2021,ISLAMABAD F-7
+LN2281,William Chaudhry,Female,no,1,Graduate,yes,14909,0,59,240,0,Semi Urban,N,07-Jul-2022,Faisalabad
+LN2275,William Jones,,No,0,graduate,yes,7909,7828,,180,,Semi Urban,Y,28-Mar-2022,Karachi DHA
+LN2218,Faisal Taylor,FEMALE,,2,graduate,Yes,11045,396,,360,1,URBAN,Pending,12/08/2020,Faisalabad
+LN1753,Faisal Raza,male,Yes,0,,no,9730,9856,439,360,0,Rural,approved,07-07-2019,New York
+LN2481,Usman Jones,female,,,GRADUATE,no,13929,0,,240,,Urban,N,02-19-2024,ISLAMABAD F-7
+LN2640,Imran Taylor,Male,yes,,Graduate,Yes,4227,7432,,,,Rural,Pending,29/07/2021,Lahore Main
+LN1070,Bilal Chaudhry,Female,yes,1,Under Graduate,,18753,9785,,,1,Urban,REJECTED,01/02/2023,  Lahore Main  
+LN1034,Fatima Davis,M,N,0,Graduate,No,11207,2073,,,0,Semi Urban,N,2024-07-03,Lahore Main
+LN1697,Ayesha Khan,male,Yes,2,,No,13732,0,646,360,0,Urban,Rejected,09/04/2021,Multan Cantt
+LN2474,Emily Williams,M,Yes,,Graduate,Yes,3942,0,446,360,0,Urban,N,2021-04-04,London Central
+LN2795,Ahmed Iqbal,,yes,0,Graduate,no,3428,9344,196,360,,Semiurban,REJECTED,04/08/2022,karachi dha
+LN2098,Usman Siddiqui,FEMALE,yes,1,,No,11919,,149,240,1,URBAN,Rejected,2020-11-25,  Lahore Main  
+LN2111,Nadia Williams,female,no,0,graduate,Yes,4374,0,688,360,,Rural,Pending,2019-06-29,Islamabad F-7
+LN1487,John Anderson,Male,Yes,1,graduate,no,6690,4169,670,360,0,Semiurban ,Rejected,06-04-2021,Karachi DHA
+LN2666,Hassan Taylor,Male,N,1,Not Graduate,,4306,1681,,360,1,Semiurban,Approved,2022-03-10,Karachi DHA
+LN1810,Hira Khan,male,,0,Graduate,Yes,9022,3802,,,1,Urban,Rejected,01-23-2019,New York
+LN1839,Anna Brown,male,Yes,3+,GRADUATE,Yes,18394,,106,,,Semi Urban,Y,2021-11-28,karachi dha
+LN2369,David Raza,Female,Y,1,graduate,no,12670,7454,356,240,,Urban,Approved,2020-03-16,  Lahore Main  
+LN1939,Ahmed Chaudhry,Female,N,,GRADUATE,yes,16763,0,,360,0,Rural,N,22-Feb-2022,London Central
+LN1638,Hassan Farooq,MALE,No,3+,graduate,,4581,0,,360,0,Urban,Pending,2019-02-21,New York
+LN1525,Tariq Chaudhry,Female,no,1,Under Graduate,yes,13027,0,282,,1,Semiurban ,Y,2021-10-20,Karachi DHA
+LN1389,Tariq Butt,male,yes,,Not Graduate,,20691,3241,,120,,rural,Rejected,01/01/2021,Lahore Main
+LN1608,Robert Sheikh,FEMALE,Y,3+,Graduate,,6487,5413,397,360,,Semi Urban,Y,2023-11-07,London Central
+LN2189,Ali Chaudhry,F,yes,,,Yes,21069,8529,,360,0,rural,Rejected,2019-08-28,New York
+LN1540,Anna Smith,Female,N,0,Graduate,,16209,,187,180,1,rural,Pending,24-Feb-2023,London Central
+LN2619,Ayesha Chaudhry,F,yes,3+,graduate,Yes,10134,6153,,240,0,Semi Urban,REJECTED,06-16-2023,Faisalabad
+LN1625,Rabia Ansari,FEMALE,,0,Not Graduate,,21269,,492,,1,Semiurban ,N,02-21-2022,Multan Cantt
+LN2153,James Farooq,F,no,0,graduate,no,17000,7000,117,180,0,rural,approved,19/05/2024,  Lahore Main  
+LN1269,Bilal Khan,FEMALE,N,0,Graduate,no,7364,,,120,,Rural,Y,2024-12-25,  Lahore Main  
+LN1049,Rabia Malik,FEMALE,,0,Not Graduate,,8676,0,366,360,1,Semi Urban,Rejected,01-05-2020,New York
+LN2155,Laura Sheikh,F,Y,1,,,11471,0,434,360,1,Semi Urban,Y,07/11/2021,ISLAMABAD F-7
+LN1551,Robert Khan,,Yes,,GRADUATE,Yes,9036,553,436,180,,Semi Urban,approved,2019-12-14,Karachi DHA
+LN2293,Ahmed Miller,male,no,1,,Yes,22569,4377,,180,1,URBAN,Y,13-Apr-2023,ISLAMABAD F-7
+LN2541,Faisal Brown,female,No,0,Not Graduate,No,6721,3782,,180,1,Semiurban ,Pending,2021-05-01,Lahore Main
+LN1223,Ali Brown,Female,yes,3+,Under Graduate,,22770,,130,360,1,URBAN,Y,16/08/2020,New York
+LN1793,Imran Farooq,M,Yes,3+,GRADUATE,No,9696,8752,,180,1,Urban,N,2020-10-23,  Lahore Main  
+LN2494,Ahmed Smith,M,no,0,Not Graduate,,6622,589,,360,,Rural,N,17-Nov-2020,Karachi DHA
+LN1342,Zainab Sheikh,Female,Y,0,Graduate,yes,21369,0,566,120,1,Semi Urban,approved,2020-06-25,ISLAMABAD F-7
+LN2605,Faisal Smith,MALE,,,Graduate,no,24424,1961,294,,0,rural,Approved,05/06/2020,  Lahore Main  
+LN1282,Sana Williams,FEMALE,yes,,,,13945,,345,240,,Semiurban,Pending,2019-06-18,karachi dha
+LN2697,Anna Williams,FEMALE,yes,0,,yes,4495,0,,360,,Urban,Approved,21/04/2019,Lahore Main
+LN2526,Laura Miller,M,Y,0,Not Graduate,,16684,7979,640,120,,Rural,Pending,12-26-2022,Multan Cantt
+LN1903,Imran Davis,Male,Y,0,graduate,no,13577,,,360,0,rural,N,06-01-2023,New York
+LN1721,Sarah Davis,MALE,,0,,,18078,7206,,360,0,URBAN,approved,04/06/2023,Lahore Main
+LN2524,Sara Anderson,MALE,N,2,Not Graduate,no,13834,7726,,240,,rural,Rejected,12-31-2024,Lahore Main
+LN2762,Faisal Malik,male,No,1,Under Graduate,,15473,0,150,240,,Semiurban,REJECTED,2019-02-26,Lahore Main
+LN1820,David Malik,,No,2,Graduate,Yes,19660,,,,0,Semiurban,Rejected,27-Aug-2021,Lahore Main
+LN1504,Omar Smith,,,,Graduate,yes,23971,6722,415,180,0,Semi Urban,Y,10-31-2023,Faisalabad
+LN1183,Bilal Wilson,Male,Yes,2,Under Graduate,no,6919,5421,,360,,URBAN,REJECTED,2021-08-20,  Lahore Main  
+LN2177,Kashif Iqbal,,Yes,1,GRADUATE,,22988,,,240,1,URBAN,Y,2020-11-11,Karachi DHA
+LN2636,Ali Ansari,F,Y,,Graduate,Yes,11000,0,545,,,Semi Urban,approved,20/05/2020,Lahore Main
+LN2651,Michael Butt,male,No,0,graduate,Yes,20142,7529,410,240,1,Urban,REJECTED,03-27-2024,karachi dha
+LN2018,Emily Smith,Female,Y,1,,no,22089,0,343,360,1,URBAN,Pending,09/12/2020,Lahore Main
+LN1905,Fatima Chaudhry,male,no,2,GRADUATE,Yes,4398,2251,,,0,Urban,Y,2024-10-09,karachi dha
+LN1957,William Taylor,Female,Yes,,Under Graduate,no,20966,0,,360,,rural,Approved,22/08/2019,London Central
+LN2564,Laura Johnson,Female,no,1,GRADUATE,,7005,0,,,,rural,N,26/06/2021,Lahore Main
+LN1567,Laura Sheikh,FEMALE,Yes,1,Graduate,No,4331,2774,433,,0,Semiurban,N,21/02/2021,Multan Cantt
+LN1248,Sana Khan,Female,no,0,,,5035,0,373,180,0,rural,REJECTED,2019-03-30,Faisalabad
+LN1672,Faisal Khan,F,Y,1,GRADUATE,No,12039,0,,,,Semiurban,Y,08-09-2020,Lahore Main
+LN1152,James Davis,,yes,3+,Not Graduate,Yes,18987,,,180,0,Semiurban,N,2023-01-09,New York
+LN2496,David Iqbal,male,Yes,,GRADUATE,,4121,118,,120,,Semi Urban,approved,17-Feb-2023,Faisalabad
+LN1347,Salman Khan,F,Yes,,graduate,,3095,0,610,360,1,Semiurban,Rejected,10-Sep-2021,Karachi DHA
+LN2386,James Siddiqui,male,yes,,Not Graduate,,12832,1306,,,0,Semiurban ,REJECTED,16/01/2024,London Central
+LN2527,Salman Williams,MALE,Y,1,graduate,No,24284,5795,,360,1,Urban,Approved,2023-08-27,  Lahore Main  
+LN2727,John Ansari,male,No,3+,Under Graduate,,18675,0,266,120,,Semiurban,Pending,11-25-2021,London Central
+LN2035,Ali Khan,M,Yes,,Under Graduate,Yes,2006,0,,,,Semi Urban,Pending,05-09-2023,London Central
+LN2228,Anna Davis,F,Y,0,Graduate,,19175,8979,54,180,,rural,approved,17/04/2021,  Lahore Main  
+LN1328,Ayesha Davis,Female,N,3+,graduate,no,23368,5952,558,,,rural,Rejected,03-23-2022,Lahore Main
+LN1729,Sana Anderson,M,No,1,GRADUATE,,24078,,,120,,Semi Urban,N,01-Jul-2023,Faisalabad
+LN2026,Mariam Miller,M,Y,,Under Graduate,Yes,14776,0,,,1,Semiurban,Rejected,2022-02-16,Islamabad F-7
+LN1148,Kashif Williams,,Yes,0,graduate,No,19717,0,,360,1,Urban,N,29/06/2021,Faisalabad
+LN2237,Kashif Chaudhry,,No,0,GRADUATE,,12414,2105,52,,,Semi Urban,Y,2020-08-01,karachi dha
+LN2110,Usman Khan,male,N,,Graduate,,11369,0,447,360,1,Semiurban ,Approved,31/05/2023,Lahore Main
+LN1599,Rabia Anderson,FEMALE,Yes,0,GRADUATE,,12268,8424,,120,1,Semi Urban,Pending,08-22-2024,  Lahore Main  
+LN2276,Omar Siddiqui,MALE,no,2,GRADUATE,no,-500,,,180,,Semi Urban,Approved,15/03/2023,Multan Cantt
+LN1582,Rabia Farooq,M,Y,3+,,Yes,20287,0,,,1,Semiurban,Approved,26/07/2023,Lahore Main
+LN1311,Ali Brown,M,no,2,Under Graduate,no,24773,6254,617,,,Semiurban,N,29-May-2022,karachi dha
+LN2401,Ahmed Smith,,N,,Under Graduate,yes,22869,1267,270,360,1,Semi Urban,N,2019-06-05,Lahore Main
+LN1816,William Taylor,male,,0,graduate,No,20075,3507,,,,rural,Approved,26/05/2022,karachi dha
+LN2621,Hira Johnson,MALE,,2,Graduate,no,13722,,,,1,Semiurban,N,2020-01-11,karachi dha
+LN2397,Bilal Iqbal,male,yes,1,Graduate,no,4441,0,651,120,0,Rural,Y,05-10-2022,London Central
+LN1935,Ali Malik,M,yes,,graduate,no,8821,894,,,1,Rural,Y,03-05-2024,London Central
+LN1127,Rabia Sheikh,male,yes,1,Not Graduate,yes,6132,6364,442,180,1,Semi Urban,Pending,10/12/2020,  Lahore Main  
+LN2138,Kashif Williams,M,Y,0,graduate,yes,13874,0,379,,,Rural,Pending,2021-10-25,New York
+LN2451,Usman Sheikh,FEMALE,yes,0,Not Graduate,Yes,18986,,606,360,,Semiurban ,N,21/06/2022,Islamabad F-7
+LN2027,Usman Khan,Female,N,,Graduate,yes,18797,,,180,1,Semi Urban,Rejected,06-Mar-2020,karachi dha
+LN1825,Fatima Wilson,Male,N,2,GRADUATE,,23295,0,142,,0,Semi Urban,REJECTED,19/11/2024,New York
+LN1757,John Taylor,Male,N,0,Not Graduate,No,6643,3425,352,,1,Rural,Pending,2020-07-04,Karachi DHA
+LN1646,Laura Raza,FEMALE,yes,0,,,14458,0,212,360,0,rural,approved,11-16-2020,London Central
+LN1512,Bilal Wilson,FEMALE,No,3+,,,11359,0,50,360,1,Rural,Rejected,29-Feb-2020,Lahore Main
+LN1098,Emily Ansari,Male,N,1,graduate,,7829,8442,138,180,0,URBAN,approved,2021-10-13,Multan Cantt
+LN1702,Robert Davis,,no,,,,21331,,143,120,0,rural,Pending,09-15-2019,Multan Cantt
+LN2294,Michael Brown,male,,2,Under Graduate,yes,4556,0,,360,,Urban,N,08-02-2021,Islamabad F-7
+LN2781,Rabia Smith,FEMALE,N,0,Not Graduate,Yes,22202,4919,,360,0,rural,Approved,18-May-2020,Multan Cantt
+LN2650,Zainab Taylor,FEMALE,No,,Under Graduate,No,15485,6573,78,240,0,Semi Urban,approved,22-Jan-2023,ISLAMABAD F-7
+LN2792,Laura Siddiqui,Female,Y,0,Not Graduate,yes,20584,3836,,120,0,Semiurban ,approved,27-Sep-2021,  Lahore Main  
+LN2590,Imran Miller,FEMALE,no,,graduate,,8368,0,547,360,1,Rural,N,04-07-2019,Islamabad F-7
+LN1676,John Smith,MALE,No,1,Under Graduate,Yes,22590,8383,558,180,0,Urban,Pending,31/10/2020,Karachi DHA
+LN1918,Nadia Sheikh,Male,Y,,Graduate,,5458,,89,240,1,Rural,REJECTED,02-13-2020,karachi dha
+LN1259,Hassan Chaudhry,Male,N,1,Graduate,No,23356,0,,180,,Semiurban,Pending,27-Dec-2020,ISLAMABAD F-7
+LN1703,William Farooq,M,Y,3+,graduate,yes,9345,,320,,,Rural,N,07-24-2020,Faisalabad
+LN2579,William Williams,Male,Y,2,Under Graduate,,24316,7319,690,120,0,Urban,Y,31-May-2021,karachi dha
+LN1319,Omar Ansari,,Yes,1,Not Graduate,,24691,7203,438,180,0,Rural,REJECTED,04-07-2020,Karachi DHA
+LN2685,David Jones,M,No,0,,no,6308,,525,240,1,Semiurban ,N,11-Nov-2019,karachi dha
+LN1221,Zainab Jones,male,Y,2,Under Graduate,,9226,7081,203,,1,Rural,REJECTED,08/08/2024,karachi dha
+LN2601,Fatima Ansari,M,,0,graduate,Yes,3003,,,240,1,Semiurban,Y,10-16-2023,London Central
+LN2297,Rabia Johnson,male,,1,Under Graduate,yes,9650,,,120,0,Urban,N,10-Apr-2024,New York
+LN2789,Hira Davis,MALE,No,,,,7084,,,240,1,URBAN,Approved,04-05-2024,Karachi DHA
+LN1448,William Chaudhry,MALE,Yes,3+,Graduate,Yes,24442,3633,486,360,1,Semi Urban,Approved,2022-05-31,Multan Cantt
+LN2780,Anna Raza,female,yes,,Graduate,yes,10541,3332,347,360,1,URBAN,approved,12-22-2021,Multan Cantt
+LN2510,Faisal Iqbal,M,,2,Graduate,Yes,6439,0,279,120,0,Semiurban ,approved,21/05/2019,ISLAMABAD F-7
+LN1461,Laura Siddiqui,F,Yes,0,GRADUATE,,13595,35,201,240,,Semiurban ,N,2024-05-13,Karachi DHA
+LN1064,Robert Butt,female,no,,Under Graduate,Yes,11667,0,,,1,Semiurban,Y,27/08/2020,Karachi DHA
+LN1570,Zainab Malik,Female,Y,2,GRADUATE,No,20728,554,,,1,Rural,REJECTED,05-01-2024,New York
+LN2232,Ayesha Anderson,MALE,Yes,,Graduate,no,24757,,91,360,,Rural,Rejected,03-23-2022,Lahore Main
+LN1355,Salman Wilson,M,Yes,,GRADUATE,no,20867,0,,360,1,Semiurban,Y,05-Sep-2023,Karachi DHA
+LN1101,Ayesha Malik,,Y,3+,Under Graduate,,6891,,572,,1,URBAN,Rejected,03-Oct-2024,  Lahore Main  
+LN2252,William Miller,female,N,0,Under Graduate,No,8992,,213,,1,Rural,REJECTED,05-24-2023,karachi dha
+LN2007,Laura Johnson,,yes,1,GRADUATE,Yes,5806,0,490,,,Semiurban,Y,08-22-2023,  Lahore Main  
+LN1412,Sara Brown,FEMALE,yes,2,,No,15394,,,,,URBAN,Approved,12-Jan-2023,London Central
+LN2462,James Butt,M,Y,,Not Graduate,yes,20971,,,240,,rural,approved,17/05/2019,New York
+LN2488,Zainab Smith,,yes,,graduate,Yes,-500,2231,,360,1,Rural,Y,02-02-2024,Karachi DHA
+LN1689,William Wilson,male,N,3+,,,13733,,,,1,Semi Urban,N,11/03/2020,  Lahore Main  
+LN1574,Hassan Johnson,Female,no,,,No,16687,,,240,,Semiurban,approved,06-Oct-2023,karachi dha
+LN2056,Sara Davis,FEMALE,yes,1,graduate,No,1987,1522,508,360,0,Rural,REJECTED,2024-01-03,Faisalabad
+LN2191,Ali Farooq,MALE,,0,GRADUATE,Yes,2903,0,571,,0,Semiurban,Approved,27-Sep-2024,Karachi DHA
+LN1669,Laura Wilson,M,No,3+,GRADUATE,,15683,0,381,360,1,Rural,Rejected,25-Oct-2024,Faisalabad
+LN1849,Ali Taylor,MALE,no,1,GRADUATE,,5654,0,609,,1,URBAN,N,2020-08-18,Multan Cantt
+LN1325,Imran Chaudhry,M,N,,GRADUATE,Yes,19646,,,360,1,URBAN,approved,19-Jul-2024,ISLAMABAD F-7
+LN1505,David Sheikh,female,no,1,graduate,,16221,4346,450,120,1,Rural,Approved,10-31-2024,ISLAMABAD F-7
+LN2332,Emily Chaudhry,male,yes,2,Not Graduate,,6898,8633,,360,1,rural,Pending,05-Nov-2022,karachi dha
+LN1151,John Miller,female,N,0,GRADUATE,,17218,8231,,360,1,rural,Rejected,05-01-2019,Lahore Main
+LN2779,Ahmed Butt,MALE,no,3+,Not Graduate,yes,3436,6134,,,1,Rural,REJECTED,02-Dec-2020,Islamabad F-7
+LN1359,William Jones,FEMALE,,1,Graduate,,2875,0,,,1,Semi Urban,REJECTED,03-Sep-2024,Karachi DHA
+LN1984,Sarah Anderson,FEMALE,Y,1,GRADUATE,No,13654,9355,580,180,0,Urban,REJECTED,2024-03-10,Islamabad F-7
+LN2531,Zainab Jones,FEMALE,Yes,1,graduate,,3621,614,52,,0,Urban,Approved,2023-09-03,Karachi DHA
+LN2263,Salman Iqbal,MALE,yes,1,Graduate,,6243,4035,,240,1,URBAN,Rejected,2019-09-19,New York
+LN2334,Sara Iqbal,F,N,3+,Graduate,no,12792,,600,120,1,Semi Urban,Approved,07-Apr-2022,Islamabad F-7
+LN1804,Mariam Anderson,F,Yes,3+,Under Graduate,Yes,19847,8502,,360,0,Semiurban,N,06-20-2024,Multan Cantt
+LN2784,Sara Khan,,Yes,2,graduate,no,19033,2752,260,120,,URBAN,Approved,10-Oct-2023,ISLAMABAD F-7
+LN1806,Fatima Williams,M,Yes,1,graduate,no,5023,2842,269,240,,Semiurban ,Pending,03/02/2020,London Central
+LN1789,Anna Davis,FEMALE,no,0,GRADUATE,No,6078,6606,,360,0,Semiurban ,Approved,08-Jul-2024,London Central
+LN1869,Omar Brown,F,,1,Graduate,Yes,8006,6063,652,240,,Urban,approved,2019-03-22,London Central
+LN2449,Laura Ansari,F,yes,2,,No,24316,5314,,180,1,Semiurban,Y,08-23-2019,  Lahore Main  
+LN2306,Sara Chaudhry,female,No,1,GRADUATE,,4409,,,240,1,URBAN,Rejected,21/08/2023,London Central
+LN1429,David Khan,F,N,1,,No,13838,,233,360,,Semiurban,Pending,12/11/2023,London Central
+LN2723,Ahmed Raza,Male,No,0,Graduate,No,22369,8447,,360,,rural,N,23-Dec-2023,Lahore Main
+LN2763,Emily Butt,Female,no,,graduate,No,7207,,166,120,1,Semi Urban,REJECTED,01-Jun-2022,ISLAMABAD F-7
+LN1993,Ahmed Johnson,Female,Yes,3+,,,19419,,263,180,,rural,N,02-24-2020,Multan Cantt
+LN2476,Sara Taylor,Female,Y,0,Under Graduate,Yes,-500,0,459,,1,Semiurban,Rejected,11-Jun-2019,  Lahore Main  
+LN2501,Michael Brown,male,No,0,graduate,,23699,,,180,1,Urban,Rejected,13/07/2019,Faisalabad
+LN2625,Omar Siddiqui,FEMALE,Y,1,GRADUATE,no,15664,129,356,180,1,Rural,Y,16-Jul-2023,Multan Cantt
+LN1336,Tariq Williams,M,N,1,,Yes,19027,4186,,180,,Rural,REJECTED,23-Jul-2022,Lahore Main
+LN2344,Tariq Davis,FEMALE,Yes,1,GRADUATE,,6115,,296,120,0,Semiurban,Pending,14-Mar-2024,Karachi DHA
+LN1193,Tariq Johnson,Female,,1,Under Graduate,No,7525,,,180,,Semiurban,approved,01-17-2023,Faisalabad
+LN1211,Ali Williams,female,N,1,GRADUATE,yes,6571,,,,1,Semiurban ,Rejected,20-Aug-2023,Islamabad F-7
+LN1132,Sarah Williams,FEMALE,No,0,,no,16310,4558,,360,1,Semiurban ,N,17-Jan-2020,New York
+LN2362,Rabia Butt,female,no,2,Under Graduate,no,16722,0,304,,0,Semiurban ,N,28/10/2022,London Central
+LN2331,David Brown,FEMALE,No,0,Under Graduate,yes,5631,9119,579,,,rural,Y,08-23-2023,London Central
+LN1410,Nadia Raza,Male,No,,,yes,2797,0,,180,0,rural,Approved,14/10/2021,ISLAMABAD F-7
+LN1686,James Khan,Male,,,Under Graduate,,9086,1448,,120,,Semiurban,Y,08-19-2020,New York
+LN2499,John Malik,M,Yes,1,GRADUATE,no,19110,6903,,360,1,Semiurban ,N,07-Nov-2022,ISLAMABAD F-7
+LN2549,Omar Khan,female,Y,1,graduate,,23209,0,109,180,1,Urban,Rejected,2020-01-08,Islamabad F-7
+LN2355,Sara Farooq,male,yes,2,GRADUATE,Yes,22534,2404,363,,,Semiurban,REJECTED,12-17-2021,London Central
+LN1285,Emily Ansari,M,yes,,,Yes,16358,5298,125,240,1,Semiurban,Approved,11-23-2021,Islamabad F-7
+LN1846,Tariq Williams,,N,3+,Under Graduate,Yes,6004,,666,240,1,rural,N,2019-09-17,Multan Cantt
+LN2667,Fatima Miller,F,N,,Under Graduate,,20521,0,173,360,1,Semiurban,Approved,2020-09-15,ISLAMABAD F-7
+LN2036,Emily Iqbal,female,N,1,Not Graduate,yes,19520,,,240,0,Semiurban ,N,2023-10-05,New York
+LN1675,William Farooq,FEMALE,yes,3+,,,10831,0,615,120,0,Semiurban,N,2023-03-17,London Central
+LN2194,Zainab Sheikh,Male,N,0,GRADUATE,,4835,4034,,120,,URBAN,Rejected,05/11/2020,Lahore Main
+LN2378,William Raza,male,Y,,Under Graduate,,6725,1249,,,1,Rural,Pending,08-Apr-2020,ISLAMABAD F-7
+LN2542,Usman Iqbal,FEMALE,,0,Graduate,,24205,4112,,180,0,Rural,N,2021-03-16,karachi dha
+LN2407,James Johnson,MALE,No,0,Not Graduate,Yes,3099,3432,,120,0,Semiurban ,approved,10-22-2023,Faisalabad
+LN1007,Sana Khan,M,Y,2,Under Graduate,Yes,18135,2504,215,360,1,URBAN,Approved,04-03-2020,Multan Cantt
+LN2107,Sara Raza,male,,,GRADUATE,Yes,12486,770,,180,,Urban,Approved,2023-07-10,Multan Cantt
+LN1498,Fatima Sheikh,M,no,2,,yes,20415,0,,360,1,Semi Urban,Pending,01-29-2024,Multan Cantt
+LN1027,Laura Jones,male,Y,0,GRADUATE,,23225,2223,316,120,0,URBAN,approved,14-Oct-2022,Multan Cantt
+LN1310,Robert Wilson,Female,No,,,no,15388,0,,240,,rural,approved,28-Sep-2019,Karachi DHA
+LN2055,Ali Johnson,,N,3+,Graduate,No,10329,,,360,1,Rural,Rejected,26-Jul-2024,Faisalabad
+LN2141,David Ansari,female,Yes,2,Under Graduate,yes,24317,,,180,1,Urban,Y,16-Jan-2023,ISLAMABAD F-7
+LN1238,Sana Malik,F,Y,,graduate,,2832,0,271,360,,Rural,Pending,28/04/2023,Faisalabad
+LN2592,Omar Ansari,female,no,0,GRADUATE,,20670,0,587,,1,Semiurban ,N,21-Oct-2021,ISLAMABAD F-7
+LN2460,Ahmed Jones,Female,,,GRADUATE,no,23981,,,240,0,Rural,Rejected,20/02/2021,karachi dha
+LN2575,Zainab Khan,,,,Under Graduate,No,7949,7628,,360,1,URBAN,Pending,26/08/2020,Karachi DHA
+LN1470,Rabia Malik,M,No,2,,no,4080,2638,,120,1,rural,N,2023-10-31,London Central
+LN2400,Ali Brown,Female,N,,Not Graduate,Yes,23441,3890,184,240,1,Urban,approved,06-20-2019,Islamabad F-7
+LN1261,Rabia Miller,Female,no,0,GRADUATE,,10008,,697,240,,Rural,Pending,08-11-2021,Faisalabad
+LN2597,Anna Davis,Male,No,,Not Graduate,No,14463,,392,,,URBAN,REJECTED,11-28-2021,  Lahore Main  
+LN1424,John Davis,Female,,1,Not Graduate,,13853,,,360,1,Urban,Approved,01-01-2020,ISLAMABAD F-7
+LN1781,Rabia Sheikh,M,yes,2,Graduate,,9863,,636,,,Semi Urban,approved,2024-02-12,karachi dha
+LN2423,Nadia Butt,Male,Yes,,GRADUATE,Yes,8771,5131,,,1,URBAN,Pending,2020-02-27,Karachi DHA
+LN1624,Omar Miller,Female,,,Not Graduate,,19235,9994,,360,1,Semiurban ,approved,07-Apr-2020,London Central
+LN1911,John Wilson,female,No,2,GRADUATE,Yes,8495,,,360,,Urban,Approved,2024-12-27,  Lahore Main  
+LN2799,Michael Ansari,Male,N,3+,Graduate,No,6688,1094,547,240,1,Semiurban ,REJECTED,07/02/2024,London Central
+LN2073,Nadia Farooq,female,yes,0,Graduate,,10080,817,700,,1,Semiurban,Rejected,02-10-2024,Multan Cantt
+LN1632,Faisal Iqbal,female,No,3+,GRADUATE,,8576,,,240,0,Semiurban ,Pending,25-Jun-2023,Multan Cantt
+LN2641,John Johnson,M,Y,0,,,11975,,,180,,Urban,Y,02/12/2024,Lahore Main
+LN1447,Bilal Miller,male,No,0,Graduate,yes,24468,7764,,180,1,Rural,REJECTED,06-07-2019,Faisalabad
+LN1038,Tariq Iqbal,male,yes,2,Graduate,Yes,11579,,,360,0,URBAN,REJECTED,2019-11-26,London Central
+LN1417,Omar Brown,Female,Yes,1,Not Graduate,yes,8365,0,477,,1,Semi Urban,REJECTED,29/11/2020,New York
+LN1961,Sana Butt,female,no,0,Graduate,Yes,3937,3295,,120,0,URBAN,Y,17-Sep-2019,New York
+LN1327,Usman Siddiqui,Female,N,1,graduate,Yes,12562,,70,360,1,Semiurban,REJECTED,05-18-2023,ISLAMABAD F-7
+LN1445,Bilal Williams,MALE,N,1,Graduate,No,8020,,,120,,Semiurban ,N,26-Jun-2023,Islamabad F-7
+LN1073,Mariam Johnson,female,no,1,graduate,No,24919,5493,343,,,Rural,N,05-Apr-2024,ISLAMABAD F-7
+LN1018,Hassan Smith,MALE,,3+,graduate,No,5042,,,180,1,Semi Urban,Rejected,06-21-2023,Multan Cantt
+LN2647,Ahmed Williams,F,N,0,graduate,No,20208,,,240,0,Semiurban ,Approved,04-04-2024,London Central
+LN1004,Michael Farooq,Female,Y,2,Under Graduate,,10345,3598,107,,1,URBAN,approved,29/09/2019,ISLAMABAD F-7
+LN1133,Robert Sheikh,,no,3+,GRADUATE,No,10299,8967,,,,Urban,Approved,12-Feb-2020,Lahore Main
+LN1634,Laura Iqbal,FEMALE,yes,0,GRADUATE,,15848,,,240,,Semi Urban,Rejected,09-19-2019,Karachi DHA
+LN2067,Robert Chaudhry,MALE,yes,3+,,,13099,3739,327,360,1,Semiurban ,REJECTED,23/08/2020,Karachi DHA
+LN2246,Omar Khan,,,3+,Under Graduate,yes,3873,,,240,0,rural,Rejected,14/10/2019,ISLAMABAD F-7
+LN1341,Hassan Brown,male,Yes,0,graduate,No,13612,0,,,1,Semi Urban,Rejected,20-Apr-2023,ISLAMABAD F-7
+LN1593,Ahmed Chaudhry,male,Y,0,Graduate,No,19966,9300,,180,,Semiurban ,Y,10/06/2020,ISLAMABAD F-7
+LN2271,Anna Williams,,Yes,,Not Graduate,no,23675,1408,439,240,,rural,Pending,08-Jun-2022,London Central
+LN2607,Ayesha Khan,MALE,yes,0,GRADUATE,Yes,19124,7231,574,180,1,rural,N,09-Dec-2022,Faisalabad
+LN1766,Rabia Butt,female,no,2,graduate,,12039,,92,,1,Urban,REJECTED,01/05/2021,London Central
+LN1932,Sarah Farooq,M,N,3+,graduate,,11505,1987,,120,0,URBAN,approved,07-16-2021,London Central
+LN2005,Kashif Chaudhry,Female,N,,Graduate,No,7433,0,,,,URBAN,N,27/04/2024,London Central
+LN1723,Sana Ansari,FEMALE,Yes,1,,no,21711,9454,,,,Semiurban ,Y,10-31-2024,ISLAMABAD F-7
+LN2685,David Jones,M,No,0,,no,6308,,525,240,1,Semiurban ,N,11-Nov-2019,karachi dha
+LN2777,Emily Farooq,Male,,3+,Under Graduate,,24892,,,120,0,Semi Urban,REJECTED,14/10/2021,New York
+LN1964,Nadia Johnson,MALE,Y,,Not Graduate,,20333,3344,,120,1,Rural,Pending,22-Jan-2022,Lahore Main
+LN1855,James Miller,Male,no,2,Not Graduate,yes,5786,6860,346,240,,Semiurban,Pending,22/11/2022,Lahore Main
+LN1714,Tariq Davis,MALE,No,3+,Graduate,No,24848,0,,,0,Rural,Pending,04/02/2021,Lahore Main
+LN1387,Mariam Wilson,Male,no,1,Not Graduate,No,22489,7657,,360,1,URBAN,approved,2020-10-26,  Lahore Main  
+LN2569,Salman Johnson,FEMALE,,,GRADUATE,No,22048,,449,360,,Semiurban,Rejected,2019-07-03,London Central
+LN1025,Sara Siddiqui,female,yes,1,graduate,,14051,0,,360,1,URBAN,Approved,27-Apr-2021,London Central
+LN1395,William Iqbal,Female,Yes,1,graduate,Yes,8063,4959,,,,Semi Urban,Y,2021-12-05,Multan Cantt
+LN1356,Faisal Anderson,F,no,,Graduate,No,10937,3599,,120,,Semi Urban,REJECTED,09-04-2023,  Lahore Main  
+LN1308,David Davis,Male,No,1,graduate,Yes,21734,0,,,,Semiurban,Rejected,2019-04-03,karachi dha
+LN1278,Faisal Sheikh,male,N,0,GRADUATE,,4063,1279,,360,,Urban,REJECTED,03-Feb-2024,ISLAMABAD F-7
+LN1010,Usman Farooq,FEMALE,No,2,,,16988,0,412,240,1,Semiurban ,Y,2019-08-10,Lahore Main
+LN1796,Mariam Chaudhry,Male,yes,0,GRADUATE,,6206,5722,138,,,Semi Urban,approved,03-02-2019,karachi dha
+LN1464,Sana Chaudhry,,no,3+,Not Graduate,No,24299,0,484,,1,Semi Urban,Pending,30-Oct-2019,ISLAMABAD F-7
+LN1709,Ali Iqbal,M,no,,GRADUATE,No,14886,7276,679,360,0,Semiurban ,approved,20-Apr-2021,London Central
+LN2367,Sana Williams,,yes,1,Under Graduate,no,16491,,,120,,Semiurban ,Y,07/02/2024,Karachi DHA
+LN1744,Fatima Taylor,Female,No,0,graduate,yes,4110,9459,615,240,,Urban,approved,2023-09-18,New York
+LN2074,Fatima Jones,Male,no,,Graduate,,22859,,,240,0,Semiurban ,N,10-03-2019,Multan Cantt
+LN1035,Rabia Siddiqui,FEMALE,no,,graduate,No,3183,,125,180,0,Semiurban ,Pending,2022-05-29,Faisalabad
+LN2335,Imran Jones,F,,1,,,21721,3670,,,1,Urban,N,07-Jan-2023,Multan Cantt
+LN2398,Omar Sheikh,Female,Y,2,graduate,yes,4370,0,,,,Semiurban,Approved,01/12/2022,Multan Cantt
+LN1956,Fatima Siddiqui,male,Yes,2,,no,6245,0,,360,0,Semiurban ,Approved,26-Feb-2022,karachi dha
+LN1500,Salman Farooq,,Y,,Under Graduate,no,5077,0,,180,1,rural,Approved,02/02/2022,ISLAMABAD F-7
+LN2519,Tariq Wilson,female,Y,,Not Graduate,no,9381,533,,240,1,rural,approved,20-Aug-2023,Multan Cantt
+LN2614,Sarah Miller,male,no,0,Not Graduate,,4726,,590,120,1,rural,Approved,2021-09-25,karachi dha
+LN2507,Fatima Johnson,female,No,1,Not Graduate,,-500,2832,,,,Semiurban ,N,04-01-2019,Karachi DHA
+LN1186,Ahmed Ansari,FEMALE,No,,Graduate,yes,21516,3122,160,,,Semi Urban,Pending,19-May-2020,  Lahore Main  
+LN2241,Tariq Khan,,,1,Not Graduate,No,22313,,312,,1,Semi Urban,Rejected,2019-10-29,Lahore Main
+LN1222,Tariq Smith,FEMALE,yes,0,Under Graduate,,3063,,148,,1,Semiurban,approved,01-15-2023,New York
+LN1418,Hassan Chaudhry,female,no,2,Under Graduate,Yes,16267,966,468,,0,Urban,N,2020-11-11,Multan Cantt
+LN1800,Nadia Sheikh,Female,N,,GRADUATE,,6412,,,360,0,Rural,REJECTED,06-06-2019,karachi dha
+LN2631,Michael Williams,F,,,Under Graduate,no,23683,5526,540,120,,Semiurban,Pending,17/12/2021,London Central
+LN1227,Emily Wilson,male,Y,,,,22464,5073,,,1,URBAN,approved,07-Feb-2023,Multan Cantt
+LN1021,Hira Williams,M,Y,2,Not Graduate,no,7202,,,120,0,URBAN,N,12-Aug-2022,  Lahore Main  
+LN2758,Robert Miller,MALE,No,,,,16929,4453,668,,0,Semi Urban,N,2023-01-15,karachi dha
+LN2201,Omar Jones,FEMALE,,2,graduate,Yes,9377,2307,267,,1,Semiurban,Approved,05/02/2024,Multan Cantt
+LN1831,Ali Butt,Male,Y,0,Graduate,,15019,,458,240,0,URBAN,Pending,2019-06-24,karachi dha
+LN1645,Anna Iqbal,F,No,,Not Graduate,yes,14671,6927,329,,1,URBAN,N,22-Aug-2023,Multan Cantt
+LN1989,Emily Butt,Male,yes,1,Graduate,No,8452,,438,180,1,Urban,Rejected,29-Nov-2022,ISLAMABAD F-7
+LN1275,Ahmed Khan,,,1,Graduate,yes,9208,,,,0,URBAN,Rejected,09-Feb-2021,New York
+LN1247,Omar Jones,FEMALE,Yes,1,Not Graduate,,8442,8991,68,120,0,Urban,approved,04-02-2021,Lahore Main
+LN1009,Michael Johnson,FEMALE,Y,,Graduate,No,20777,3770,57,180,1,Urban,N,2022-09-15,karachi dha
+LN1482,Kashif Iqbal,,yes,0,,yes,15089,0,,120,0,rural,REJECTED,17-Sep-2021,Faisalabad
+LN1273,Salman Jones,F,Y,1,GRADUATE,No,5063,6208,556,180,,Rural,Pending,01/01/2019,Islamabad F-7
+,,,,,,,,,,,,,,,
+LN1865,Mariam Miller,male,,0,graduate,yes,17269,4493,,360,,Urban,N,04-11-2023,Islamabad F-7
+LN1161,Zainab Iqbal,M,Y,0,Not Graduate,,12765,6782,112,,0,URBAN,Pending,28/04/2024,  Lahore Main  
+LN2499,John Malik,M,Yes,1,GRADUATE,no,19110,6903,,360,1,Semiurban ,N,07-Nov-2022,ISLAMABAD F-7
+LN2154,Mariam Raza,Female,yes,,graduate,no,24545,2413,571,360,,Semi Urban,Rejected,04/06/2019,ISLAMABAD F-7
+LN2516,Emily Jones,Male,Yes,,Graduate,,23821,0,99,180,0,Rural,Rejected,06/05/2022,Lahore Main
+LN1370,James Anderson,MALE,no,3+,GRADUATE,yes,16019,4544,,360,,Urban,Y,15/12/2019,ISLAMABAD F-7
+LN1376,Zainab Williams,F,,3+,Under Graduate,,19001,0,,,0,Semiurban,REJECTED,05-13-2021,New York
+LN2169,Robert Williams,MALE,No,3+,,,5718,516,,180,,Rural,Approved,06-Mar-2023,Islamabad F-7
+LN1797,Sana Butt,M,no,2,,Yes,18632,2273,457,,0,Urban,Pending,12-28-2024,Faisalabad
+LN1420,Mariam Farooq,FEMALE,no,1,Under Graduate,no,13649,,437,120,,Semiurban,N,2020-02-15,  Lahore Main  
+LN2452,Salman Iqbal,F,N,1,,yes,23151,,378,240,0,rural,N,2019-12-28,Faisalabad
+LN1533,Usman Ansari,male,,0,Not Graduate,Yes,2761,0,616,,1,Semiurban,Approved,2022-12-18,ISLAMABAD F-7
+LN1105,Michael Malik,female,N,0,GRADUATE,no,9178,8255,,180,1,Rural,Y,05/11/2024,London Central
+LN2285,Usman Smith,MALE,,3+,,,20701,7894,,180,1,Semiurban ,approved,09-Mar-2020,Multan Cantt
+LN2014,William Butt,,Yes,1,Graduate,,19695,5402,,360,0,Semi Urban,approved,2019-02-19,New York
+LN1332,Usman Williams,female,Yes,2,Not Graduate,Yes,11675,6914,,360,1,Semiurban ,N,11/02/2022,Lahore Main
+LN2603,John Davis,MALE,Yes,,Under Graduate,Yes,21040,,629,180,0,Rural,Rejected,30-Mar-2019,Karachi DHA
+LN1120,Bilal Siddiqui,F,Y,3+,GRADUATE,yes,11050,8044,,,,URBAN,approved,11/04/2020,ISLAMABAD F-7
+LN1460,Hassan Butt,female,Yes,0,graduate,Yes,21675,9904,,360,0,Semi Urban,REJECTED,09-07-2020,ISLAMABAD F-7
+LN1871,Mariam Anderson,Male,yes,3+,GRADUATE,no,8129,,447,,1,rural,Rejected,2023-11-11,  Lahore Main  
+LN2171,David Anderson,M,yes,,,yes,7584,4889,503,,1,Rural,approved,28-Sep-2024,London Central
+LN1175,Michael Khan,female,No,1,graduate,No,4865,749,,240,,Rural,approved,06-30-2024,Faisalabad
+LN1406,Sarah Williams,female,No,1,Not Graduate,No,2025,3148,,360,1,rural,Approved,09-01-2022,karachi dha
+LN2515,Robert Khan,female,,,Not Graduate,Yes,15410,9728,661,240,,rural,Rejected,14/07/2020,Faisalabad
+LN1837,Mariam Davis,female,N,1,Not Graduate,no,15885,9118,470,360,0,Rural,REJECTED,2022-03-20,  Lahore Main  
+LN2243,Imran Johnson,Male,,1,GRADUATE,no,4720,,,240,0,URBAN,Pending,11-24-2024,Lahore Main
+LN2286,Sara Anderson,male,yes,1,,,9825,,174,180,0,rural,approved,01-06-2023,Karachi DHA
+LN2040,Anna Jones,M,,1,graduate,,24623,816,315,,0,URBAN,Rejected,21/01/2024,karachi dha
+LN2170,John Khan,Female,N,0,Graduate,Yes,8307,9435,,180,0,URBAN,Approved,29/05/2021,Faisalabad
+LN1987,Sana Jones,Male,yes,1,Not Graduate,,15359,0,,180,0,Semi Urban,REJECTED,2019-03-23,Karachi DHA
+LN2077,Faisal Butt,,No,2,,No,17077,0,512,120,0,rural,N,2022-09-11,London Central
+LN1623,John Brown,MALE,Y,3+,Not Graduate,yes,3811,6577,,,1,Semiurban ,approved,2019-02-14,karachi dha
+LN2134,Ayesha Ansari,M,no,,graduate,Yes,3213,8536,,360,1,URBAN,approved,11-11-2021,Karachi DHA
+LN1996,Omar Raza,,,1,Under Graduate,no,22861,5884,269,120,,URBAN,REJECTED,02-27-2019,Karachi DHA
+LN2188,Sara Iqbal,Female,yes,3+,graduate,Yes,14966,,,120,0,Semiurban,Rejected,07-28-2024,Karachi DHA
+LN2580,Kashif Anderson,female,Yes,1,,No,14480,0,,360,,Semiurban ,Approved,04-Mar-2019,Karachi DHA
+LN2434,Nadia Sheikh,female,,0,Not Graduate,No,24119,7149,,120,,rural,Pending,28-Sep-2019,  Lahore Main  
+LN2143,William Sheikh,FEMALE,Y,2,graduate,No,13355,0,,180,1,Semi Urban,Rejected,20-Jun-2021,Karachi DHA
+LN1639,Nadia Siddiqui,Male,,1,Graduate,No,7456,0,,360,0,URBAN,Y,28/12/2020,  Lahore Main  
+LN2514,Sana Johnson,male,yes,,Not Graduate,No,3965,6461,559,360,,Semiurban ,Y,08-13-2019,  Lahore Main  
+LN1924,Zainab Khan,Female,Y,,Under Graduate,No,12019,,50,120,0,URBAN,Rejected,2019-03-03,ISLAMABAD F-7
+LN2163,Hassan Smith,F,Yes,3+,graduate,yes,9882,2304,,240,,Rural,Rejected,09-28-2019,New York
+LN1880,James Chaudhry,,no,,Under Graduate,,8490,9751,335,240,,Semi Urban,Approved,09/10/2024,  Lahore Main  
+LN2453,James Jones,,No,0,,yes,16826,0,139,360,0,Semiurban ,approved,13-Dec-2024,Lahore Main
+LN2314,William Siddiqui,Male,yes,0,GRADUATE,,9428,0,,360,0,URBAN,REJECTED,05-13-2019,  Lahore Main  
+LN1298,Salman Ansari,male,Y,3+,Graduate,no,8592,7581,,180,1,URBAN,Pending,29/06/2021,ISLAMABAD F-7
+LN1167,Emily Raza,M,yes,,Under Graduate,no,5559,,,120,0,Semiurban ,approved,01-06-2020,Lahore Main
+LN1264,Omar Taylor,F,Y,0,Not Graduate,,23962,0,,360,0,URBAN,Rejected,04-23-2020,New York
+LN2216,Rabia Chaudhry,MALE,yes,,Under Graduate,yes,6185,,,,1,Semi Urban,Approved,11/12/2023,Multan Cantt
+LN2745,Michael Sheikh,M,,2,Graduate,,4435,6415,662,360,,Semiurban,N,26/10/2021,London Central
+LN1828,Bilal Davis,Male,no,1,graduate,,17206,0,137,240,,rural,Approved,16/08/2023,Islamabad F-7
+LN2244,Sara Williams,male,no,,Not Graduate,,7531,0,249,,1,Urban,REJECTED,23/08/2022,Islamabad F-7
+LN1809,Robert Ansari,male,no,1,Under Graduate,yes,12625,6913,,180,0,Rural,approved,2020-05-01,London Central
+LN1765,Nadia Davis,Male,Y,,GRADUATE,Yes,21134,6191,,,0,Semiurban,Pending,06-Sep-2020,London Central
+LN1305,Rabia Smith,F,no,,GRADUATE,yes,20087,,430,180,1,Semiurban,REJECTED,12/11/2020,karachi dha
+LN2047,David Brown,,Yes,1,graduate,No,23736,0,511,,1,Rural,N,26-Nov-2019,Faisalabad
+LN1153,Rabia Taylor,male,Y,3+,GRADUATE,,11627,3811,589,360,1,rural,Rejected,06-18-2020,Islamabad F-7
+LN1761,Hassan Wilson,female,,2,Not Graduate,Yes,18159,0,397,120,1,Semiurban,Pending,11/07/2020,Lahore Main
+LN1535,Faisal Siddiqui,Male,No,1,Graduate,yes,6417,8368,270,,,Rural,REJECTED,2019-11-18,Faisalabad
+LN1270,Rabia Chaudhry,Female,,,Graduate,no,23928,3796,,240,0,Semi Urban,Y,09-15-2022,  Lahore Main  
+LN1384,Michael Malik,,Yes,0,GRADUATE,no,9138,,525,120,,Semi Urban,N,17-Apr-2019,karachi dha
+LN1385,Hira Taylor,female,Yes,1,Graduate,,7844,8337,481,,0,URBAN,Rejected,22/09/2021,Lahore Main
+LN1851,Nadia Taylor,M,N,1,graduate,yes,20779,1812,663,,,Semiurban ,REJECTED,19/01/2023,London Central
+LN1685,Michael Williams,Male,Yes,,GRADUATE,no,15014,4601,,360,,Semiurban,N,09/02/2021,  Lahore Main  
+LN2203,Usman Raza,female,N,2,Under Graduate,yes,23639,1352,,360,1,Urban,N,26-Jul-2020,London Central
+LN1425,William Raza,Female,Y,1,Not Graduate,yes,13958,9667,,,1,Semiurban ,Y,01/06/2020,Karachi DHA
+LN1449,Kashif Farooq,F,N,,Not Graduate,yes,3208,3473,533,240,0,Semiurban,REJECTED,01-29-2023,Multan Cantt
+LN1147,Hassan Jones,FEMALE,yes,,Graduate,,8303,1964,361,180,,Semiurban ,approved,2020-08-30,Faisalabad
+LN1239,Mariam Iqbal,male,Y,,,Yes,16531,6997,613,360,1,Semi Urban,Rejected,26-Dec-2024,New York
+LN1847,Sara Raza,Female,Y,3+,graduate,,8203,6674,536,360,1,Rural,Rejected,06-29-2019,New York
+LN2425,David Brown,F,yes,2,Not Graduate,,5068,3836,,360,,Semiurban ,Pending,07-Jan-2021,London Central
+LN1245,Tariq Raza,FEMALE,no,3+,Under Graduate,,9568,0,473,120,1,Rural,approved,2022-11-12,Multan Cantt
+LN2739,Michael Wilson,Female,yes,0,Not Graduate,Yes,21006,1073,,120,0,Semiurban,Rejected,2022-11-20,  Lahore Main  
+LN2720,David Farooq,F,N,2,graduate,No,15870,,,240,1,Urban,N,15-Sep-2024,New York
+LN2165,Rabia Smith,M,No,,GRADUATE,,15768,0,152,180,1,Semiurban,Rejected,12-12-2019,Karachi DHA
+LN1700,Sarah Brown,Male,,1,GRADUATE,Yes,23508,7369,540,,,Semiurban ,Y,06/10/2020,ISLAMABAD F-7
+LN1029,Fatima Jones,M,,1,Not Graduate,,5253,0,639,240,,Rural,Approved,2021-09-21,Multan Cantt
+LN2310,David Miller,male,No,0,,yes,12429,6924,,,,Rural,REJECTED,2023-10-27,Lahore Main
+LN1835,Ahmed Malik,M,no,,GRADUATE,Yes,11677,,547,360,1,Urban,Approved,11/12/2021,karachi dha
+LN1514,David Wilson,female,no,,graduate,yes,4777,,525,,1,Rural,Approved,06-Mar-2022,Karachi DHA
+LN1795,Robert Miller,male,Y,1,GRADUATE,Yes,16233,,171,240,,Urban,REJECTED,26/07/2024,London Central
+LN1490,Mariam Farooq,MALE,yes,1,GRADUATE,Yes,5256,0,,180,,Semiurban,Approved,02-09-2019,Lahore Main
+LN2645,Anna Iqbal,female,N,,Graduate,no,22535,,,360,1,URBAN,Y,27/08/2021,Lahore Main
+LN1862,James Williams,female,,0,graduate,yes,14168,3760,,120,,Rural,approved,2019-02-18,Karachi DHA
+LN1491,Emily Smith,female,no,1,Not Graduate,,8452,1686,126,,,URBAN,approved,04/08/2022,Faisalabad
+LN2159,Tariq Raza,MALE,no,,GRADUATE,Yes,13871,1277,,120,0,Semiurban ,Approved,04/07/2020,Islamabad F-7
+LN1089,Mariam Jones,,yes,1,Not Graduate,Yes,12611,5990,571,360,1,Urban,Approved,07-15-2020,  Lahore Main  
+LN1618,James Raza,male,Yes,2,,Yes,1883,7927,693,240,0,URBAN,Pending,12-Dec-2021,Karachi DHA
+LN2746,Zainab Raza,MALE,yes,0,graduate,No,15210,1522,210,240,,Rural,Rejected,14-Dec-2023,karachi dha
+LN2147,Nadia Sheikh,male,No,,,Yes,23385,0,610,180,0,Semi Urban,N,12-Nov-2024,Karachi DHA
+LN1850,Sara Jones,M,no,1,Not Graduate,yes,7552,,,,0,URBAN,Y,12-09-2023,karachi dha
+LN1863,Mariam Sheikh,MALE,no,,Under Graduate,yes,18348,4163,,240,1,Semiurban ,Pending,05-11-2021,Karachi DHA
+LN1166,Fatima Brown,FEMALE,,1,Graduate,,3650,0,,,1,Rural,Approved,2024-02-13,New York
+LN1853,Rabia Farooq,F,yes,0,GRADUATE,no,22997,9378,,180,1,Semiurban,REJECTED,03-17-2023,karachi dha
+LN2388,Anna Miller,Male,,2,Under Graduate,,18996,307,532,360,,Urban,Y,07-24-2019,Lahore Main
+LN1852,Anna Malik,F,Yes,1,GRADUATE,Yes,8940,,,180,1,Semi Urban,Y,2020-05-30,karachi dha
+LN1748,Bilal Malik,female,No,0,,Yes,14434,0,265,240,1,Semiurban,Rejected,06/01/2024,Islamabad F-7
+LN1666,Sarah Brown,Female,N,,Graduate,,13344,1079,,,,URBAN,approved,08-08-2024,  Lahore Main  
+LN2419,Ali Raza,Female,yes,1,GRADUATE,yes,17025,7739,,360,0,Rural,N,01-17-2024,Multan Cantt
+LN1225,Robert Khan,male,N,3+,,yes,24460,,611,,1,rural,N,2019-12-07,Multan Cantt
+LN1959,James Ansari,M,No,3+,Under Graduate,,13141,0,511,360,,URBAN,Rejected,17-Feb-2024,Faisalabad
+LN2676,Faisal Johnson,Male,N,0,Under Graduate,yes,23081,,476,180,,Urban,Rejected,02-17-2019,ISLAMABAD F-7
+LN1735,William Jones,female,yes,3+,GRADUATE,yes,9019,,,360,0,Semiurban ,REJECTED,05-Sep-2021,Lahore Main
+LN1712,Sara Brown,M,yes,3+,graduate,yes,8680,8473,,360,,Rural,Approved,2020-10-12,ISLAMABAD F-7
+LN1144,Sara Wilson,FEMALE,Yes,1,Not Graduate,yes,11458,,,180,1,URBAN,Approved,08-12-2021,Lahore Main
+LN2041,Mariam Siddiqui,Male,no,,GRADUATE,yes,13861,,,180,,rural,REJECTED,03-May-2024,Islamabad F-7
+LN2068,Fatima Raza,MALE,Yes,0,,,10777,0,,,1,Urban,Y,16-Mar-2021,Islamabad F-7
+LN1802,Robert Johnson,M,yes,2,Under Graduate,no,20950,4819,,,1,Semiurban ,N,29/06/2021,karachi dha
+LN1867,Tariq Raza,male,No,1,Graduate,Yes,1988,,494,360,1,Urban,Pending,23-May-2024,Karachi DHA
+LN1107,Omar Chaudhry,FEMALE,Yes,,GRADUATE,,18866,,,360,1,URBAN,Y,2019-06-11,Faisalabad
+LN2393,Ahmed Malik,MALE,yes,,GRADUATE,Yes,16298,4086,375,,1,Rural,Y,2021-10-15,London Central
+LN1728,Hassan Siddiqui,F,Yes,0,Under Graduate,Yes,2794,,,360,,rural,Approved,11/03/2022,Karachi DHA
+LN1185,Hira Johnson,Male,,3+,GRADUATE,yes,24983,0,149,120,1,Semiurban ,Y,04-10-2022,Karachi DHA
+LN1694,Emily Taylor,MALE,,0,graduate,,24379,0,,240,1,Semi Urban,Rejected,11/11/2019,  Lahore Main  
+LN2704,Hassan Johnson,M,,1,,No,21260,9396,308,360,1,rural,Rejected,15/06/2023,New York
+LN2698,Nadia Khan,FEMALE,Yes,3+,,no,20605,0,,,,URBAN,N,28/11/2023,New York
+LN2682,Omar Wilson,F,N,1,,Yes,5726,0,139,360,0,rural,approved,2023-09-28,London Central
+LN1819,Ahmed Smith,female,N,,Under Graduate,no,5186,9495,183,,,Semiurban ,Approved,07-05-2020,London Central
+LN2546,Salman Jones,FEMALE,N,3+,,No,4131,9729,,,1,Semiurban ,Approved,03/05/2019,New York
+LN2151,Bilal Sheikh,,no,3+,Under Graduate,yes,10680,8341,,360,1,URBAN,Approved,24/02/2020,Faisalabad
+LN2558,Laura Williams,F,yes,,,,19949,694,,180,0,Semiurban,Rejected,31-Aug-2023,Lahore Main
+LN1258,Sarah Farooq,Male,no,,GRADUATE,,1688,,469,360,0,Urban,Rejected,13/02/2022,Lahore Main
+LN1413,Hassan Davis,FEMALE,no,,Not Graduate,no,13998,9751,,240,1,Semiurban,REJECTED,06-Mar-2022,karachi dha
+LN2787,Ayesha Ansari,Male,Y,,Graduate,yes,21721,,682,360,1,Rural,Approved,2019-09-10,Multan Cantt
+LN2458,Bilal Williams,F,yes,3+,graduate,no,13121,4087,,360,0,Semiurban,Y,10-Aug-2019,ISLAMABAD F-7
+LN2030,Hassan Butt,Male,no,2,Under Graduate,,16037,0,282,240,1,URBAN,Approved,2024-09-28,ISLAMABAD F-7
+LN2066,Sara Sheikh,female,no,0,,Yes,2196,610,337,360,,Semi Urban,REJECTED,13-Aug-2019,London Central
+LN1367,Bilal Miller,male,no,,Not Graduate,,18838,7755,622,360,,URBAN,Approved,05-10-2020,ISLAMABAD F-7
+LN2327,Imran Johnson,M,no,0,GRADUATE,no,2865,381,,240,1,Semi Urban,approved,2021-04-16,Karachi DHA
+LN1592,Imran Smith,male,No,,Not Graduate,yes,12314,4009,352,120,,URBAN,Y,11-22-2021,ISLAMABAD F-7
+LN1708,James Williams,female,Y,0,Not Graduate,Yes,21623,2040,,240,0,Rural,Rejected,06-21-2021,Karachi DHA
+LN2700,Fatima Jones,F,Y,2,GRADUATE,,3466,4418,,180,0,Semiurban,Pending,26/02/2023,New York
+LN1364,Anna Wilson,M,No,0,,no,5118,0,177,120,0,Semi Urban,Approved,01-31-2024,Faisalabad
+LN1663,Salman Butt,Male,N,2,Not Graduate,,4159,7093,131,120,,rural,Rejected,03/05/2024,  Lahore Main  
+LN1986,Ayesha Sheikh,male,N,3+,,Yes,15734,1869,674,120,1,rural,Approved,03/04/2019,Karachi DHA
+LN1717,William Brown,male,Y,,Not Graduate,Yes,3905,,,120,1,Semiurban,REJECTED,2021-03-24,Faisalabad
+LN1550,Sarah Wilson,Female,N,0,Under Graduate,No,6644,3757,,240,0,rural,Y,2021-10-15,Lahore Main
+LN2530,Hassan Iqbal,F,N,1,Not Graduate,,7037,7731,465,,0,Urban,Rejected,08-26-2023,London Central
+LN1180,Ayesha Malik,Male,,2,,,15843,1522,400,240,1,URBAN,approved,29-Apr-2023,London Central
+LN2528,Fatima Farooq,M,no,0,,yes,20671,6705,,,0,rural,REJECTED,2020-01-09,Lahore Main
+LN2404,Faisal Ansari,,Yes,0,GRADUATE,No,1558,1839,,240,0,Semiurban,REJECTED,2022-03-04,  Lahore Main  
+LN1262,Ali Butt,Male,no,1,,No,15086,0,,,1,Semiurban,approved,09-06-2024,Lahore Main
+LN2266,Sara Malik,,no,3+,Under Graduate,No,4709,1237,273,240,,URBAN,Approved,04-21-2019,Islamabad F-7
+LN2204,Hassan Anderson,Female,no,2,Graduate,no,11182,,,360,1,Semi Urban,Rejected,22-Dec-2020,London Central
+LN1999,John Sheikh,Male,Y,,,,11643,,651,180,,URBAN,approved,25/07/2023,Islamabad F-7
+LN2391,James Khan,Male,N,1,Under Graduate,yes,21500,,,360,0,Semi Urban,Rejected,16-Aug-2022,London Central
+LN1026,Anna Taylor,Male,,,GRADUATE,Yes,15230,8947,,240,1,Urban,REJECTED,08-Oct-2022,Islamabad F-7
+LN1611,Ayesha Williams,Male,no,3+,GRADUATE,Yes,15870,0,229,180,,Rural,Approved,06-26-2024,New York
+LN2360,Ahmed Siddiqui,Female,Y,,Under Graduate,No,2965,4872,312,240,1,Urban,Pending,08-Dec-2019,Lahore Main
+LN1454,Tariq Iqbal,M,Yes,2,graduate,No,10361,0,,120,1,Semi Urban,Pending,17/12/2021,London Central
+LN1201,James Iqbal,MALE,yes,1,Not Graduate,,17227,0,229,,1,Semiurban ,N,27/07/2020,Multan Cantt
+LN1848,Tariq Miller,Female,no,1,,Yes,13306,2369,177,240,1,Semi Urban,Approved,03-02-2021,Multan Cantt
+LN1217,James Smith,MALE,yes,0,,yes,23575,5603,,180,0,Semiurban,Rejected,17-Feb-2021,Faisalabad
+LN1509,Bilal Brown,,No,0,graduate,Yes,16611,,191,,1,rural,Y,04-Jan-2023,New York
+LN2379,Nadia Siddiqui,M,Yes,,Graduate,No,7879,0,381,180,0,URBAN,approved,2022-10-18,Islamabad F-7
+LN1088,Ahmed Siddiqui,FEMALE,Y,,graduate,,10166,6606,96,360,0,Rural,approved,2022-03-28,London Central
+LN2683,John Wilson,FEMALE,Y,,,,10725,,,360,1,Rural,Y,29-Jun-2022,Multan Cantt
+LN2436,Nadia Anderson,female,no,0,Under Graduate,,20101,,,,0,Semiurban,N,14-Oct-2021,karachi dha
+LN1553,Imran Sheikh,female,no,0,GRADUATE,yes,24531,6449,160,180,0,Urban,REJECTED,08-Aug-2021,New York
+LN1495,Ayesha Malik,M,Yes,0,graduate,,21578,0,,,0,Semiurban ,REJECTED,2024-01-05,karachi dha
+LN2738,Imran Ansari,male,Yes,1,GRADUATE,yes,9227,0,,180,,Rural,REJECTED,06-09-2020,Faisalabad
+LN2301,Emily Raza,F,Y,,Under Graduate,,2111,,,240,1,Semiurban,Approved,07-09-2020,Islamabad F-7
+LN1067,Faisal Miller,male,Yes,,Graduate,yes,24906,,,120,1,Semiurban,REJECTED,08-02-2023,ISLAMABAD F-7
+LN2457,Ali Khan,FEMALE,No,,Under Graduate,yes,20583,,,360,,Urban,REJECTED,09/07/2023,London Central
+LN1991,Hassan Johnson,F,,1,Graduate,no,23744,697,,240,1,Semiurban ,Rejected,24-Sep-2023,London Central
+LN1946,Ahmed Iqbal,F,N,,,,23441,7941,,360,0,Semiurban,Approved,10-28-2021,Islamabad F-7
+LN1158,Anna Williams,male,N,1,Under Graduate,Yes,17318,507,,360,1,Semiurban,Rejected,17-Feb-2021,karachi dha
+LN2365,William Sheikh,male,Y,3+,Not Graduate,Yes,22300,0,397,360,1,URBAN,Approved,2024-06-13,Faisalabad
+LN1635,David Farooq,M,N,0,,,15617,7407,,180,0,Semiurban ,Pending,26/07/2023,karachi dha
+LN2416,Salman Iqbal,MALE,Yes,,Graduate,Yes,4531,0,,,1,Semiurban ,REJECTED,08-08-2020,  Lahore Main  
+LN2782,Sarah Davis,male,yes,,graduate,No,20722,4148,269,120,,Semi Urban,Pending,04-29-2020,Faisalabad
+LN1118,Omar Brown,MALE,,1,,,20241,2274,324,180,1,Rural,REJECTED,04-Feb-2022,Multan Cantt
+LN1058,Hira Farooq,F,No,,Graduate,Yes,4297,982,,,,Semiurban ,REJECTED,07-30-2019,ISLAMABAD F-7
+LN2429,Nadia Siddiqui,MALE,No,,Graduate,Yes,23212,0,,120,,Rural,REJECTED,10-Feb-2020,London Central
+LN2032,Sana Miller,Male,Yes,2,,yes,23426,6475,174,,1,rural,Y,04-16-2023,  Lahore Main  
+LN1263,Ayesha Smith,F,no,0,Not Graduate,No,12573,,692,,0,Semiurban,REJECTED,2023-08-23,karachi dha
+LN2522,Omar Williams,Male,,3+,GRADUATE,Yes,14596,5453,,240,1,Semiurban,Rejected,20/06/2023,London Central
+LN1092,Ahmed Taylor,Female,No,0,GRADUATE,yes,6462,0,,360,1,Semi Urban,REJECTED,22-Nov-2024,New York
+LN1704,Michael Johnson,,Y,1,Not Graduate,no,11050,3370,,180,1,URBAN,Y,13-Jan-2022,karachi dha
+LN2315,Omar Jones,female,No,1,graduate,no,12627,0,,120,1,Urban,Y,12/11/2020,karachi dha
+LN2554,Rabia Khan,F,no,,graduate,Yes,11426,0,,240,1,Rural,N,12-17-2021,Lahore Main
+,,,,,,,,,,,,,,,
+LN2004,David Brown,Female,no,1,Under Graduate,No,3741,4207,,,0,Semiurban ,approved,15/04/2022,Islamabad F-7
+LN1868,Ali Wilson,Female,,0,Not Graduate,yes,9208,4740,137,,1,Semiurban,REJECTED,20/07/2020,New York
+LN1468,Kashif Anderson,F,Yes,3+,graduate,No,19246,5064,,360,0,rural,Approved,2024-06-04,Lahore Main
+LN2544,Imran Taylor,MALE,Y,0,,,11192,5032,426,,,rural,N,30-Jun-2021,ISLAMABAD F-7
+LN2391,James Khan,Male,N,1,Under Graduate,yes,21500,,,360,0,Semi Urban,Rejected,16-Aug-2022,London Central
+LN2262,William Brown,FEMALE,No,1,Not Graduate,No,18900,630,564,,1,Semi Urban,Rejected,23/08/2019,New York
+LN2534,Hassan Sheikh,,,0,Under Graduate,No,6939,,201,120,,Semiurban ,Rejected,05-30-2021,  Lahore Main  
+LN1090,Mariam Jones,male,Y,2,graduate,,21701,9727,571,,0,Semiurban,REJECTED,03-10-2019,New York
+LN1925,Robert Davis,Female,No,1,Not Graduate,yes,8112,,87,180,1,Rural,REJECTED,02-Jul-2024,Faisalabad
+LN2714,Bilal Iqbal,female,Yes,1,Under Graduate,,16722,0,,360,,rural,Pending,21-Aug-2019,Lahore Main
+LN1617,David Butt,MALE,yes,1,Not Graduate,No,7549,9679,385,120,,Rural,Pending,21-May-2019,Lahore Main
+LN2403,Tariq Miller,Female,no,,,,4403,0,408,,0,URBAN,approved,28/06/2023,London Central
+LN1256,Hira Jones,Male,No,,Under Graduate,,12119,0,,360,0,Semi Urban,REJECTED,26/09/2024,London Central
+LN1093,Hassan Jones,,yes,1,,,10162,7932,,180,1,Semiurban ,approved,29-Apr-2021,New York
+LN2566,Sarah Williams,,Yes,0,graduate,Yes,12764,0,175,,1,Semiurban ,Approved,02-24-2019,Multan Cantt
+LN1710,James Miller,F,yes,0,GRADUATE,,21673,0,,,1,Rural,Rejected,07-11-2022,London Central
+LN2408,Usman Davis,FEMALE,no,3+,Graduate,,24028,7881,,120,0,URBAN,Y,2020-09-21,Karachi DHA
+LN2227,Zainab Johnson,,Yes,1,GRADUATE,yes,15909,5975,,120,0,URBAN,REJECTED,2020-08-04,  Lahore Main  
+LN2000,Hassan Johnson,Female,no,0,Not Graduate,No,24237,,152,360,0,Semiurban,REJECTED,23-Nov-2024,Karachi DHA
+LN2561,Imran Wilson,FEMALE,Yes,,,no,4016,5098,,,,Semiurban ,Pending,2023-02-06,  Lahore Main  
+LN1963,Bilal Jones,FEMALE,no,1,GRADUATE,,5126,9495,,,1,Rural,Y,10/03/2019,London Central
+LN2205,Salman Raza,FEMALE,,0,GRADUATE,No,5635,3778,,360,,Semiurban ,approved,01/02/2019,Islamabad F-7
+LN2029,Anna Chaudhry,F,N,0,,,10835,8583,423,360,0,URBAN,approved,07-04-2021,karachi dha
+LN1142,Kashif Malik,FEMALE,,2,graduate,No,23589,0,,360,1,Semiurban,REJECTED,06/09/2020,Lahore Main
+LN2613,William Miller,F,no,,Under Graduate,no,20731,5398,,,1,rural,Rejected,13/06/2024,Faisalabad
+LN1020,Anna Taylor,female,yes,0,,no,19143,,,,,Urban,Y,05-15-2022,London Central
+LN2012,Zainab Butt,MALE,,0,Graduate,,4525,,517,,,rural,Approved,2023-05-10,karachi dha
+LN1524,Usman Johnson,MALE,no,0,Not Graduate,Yes,7928,0,615,240,,URBAN,Y,27-May-2020,London Central
+LN1677,Sarah Johnson,F,yes,1,GRADUATE,yes,3536,6821,,240,0,Urban,N,04/12/2021,Faisalabad
+LN1749,David Butt,F,yes,,GRADUATE,,18502,,,240,1,Semiurban,REJECTED,07-20-2019,Lahore Main
+LN2103,John Davis,FEMALE,Yes,0,graduate,Yes,1912,5225,,360,,Rural,Pending,04/09/2020,Karachi DHA
+LN2015,Fatima Smith,female,yes,,GRADUATE,Yes,20333,4102,329,240,1,Rural,Y,2019-08-08,Lahore Main
+LN1770,Nadia Iqbal,F,yes,2,graduate,No,23410,4584,575,,0,Semi Urban,Approved,17/02/2023,karachi dha
+LN2078,Faisal Raza,MALE,No,0,,No,18376,394,,360,0,Rural,N,28-Apr-2020,Lahore Main
+LN2511,Mariam Anderson,Male,Y,1,Under Graduate,no,23697,0,639,360,0,Urban,Y,07/06/2021,New York
+LN1320,Sana Butt,,No,,graduate,,19756,,,,,URBAN,Rejected,07-27-2023,London Central
+LN1621,Robert Miller,,Yes,1,Under Graduate,No,24230,2713,674,,0,Semiurban,Approved,06-30-2023,London Central
+LN1348,Ali Raza,male,no,,graduate,,6550,5080,,360,0,URBAN,REJECTED,09-May-2023,Multan Cantt
+LN1759,Sara Chaudhry,MALE,Yes,,Not Graduate,,24887,9694,,240,1,Rural,Pending,12-29-2023,New York
+LN1149,Laura Williams,F,N,1,Under Graduate,,9981,0,389,240,1,Rural,Pending,10-Nov-2023,  Lahore Main  
+LN1529,Robert Anderson,MALE,no,0,GRADUATE,no,16049,0,,360,0,Semiurban ,approved,11/12/2021,Lahore Main
+LN1062,Usman Williams,Male,Yes,3+,graduate,No,5996,8149,,360,0,Semiurban ,Y,2022-12-21,London Central
+LN1013,Ahmed Taylor,FEMALE,Y,2,Graduate,,3726,0,633,360,1,URBAN,Y,11-11-2024,Multan Cantt
+LN2197,Usman Johnson,FEMALE,Y,0,,No,5281,2390,,180,,Semi Urban,REJECTED,02-26-2019,New York
+LN2689,Anna Farooq,M,Y,3+,Not Graduate,,16181,,,,1,URBAN,Approved,2020-07-28,  Lahore Main  
+LN1488,Anna Raza,Male,yes,2,Not Graduate,Yes,24162,5710,557,360,1,Rural,approved,09/12/2020,Multan Cantt
+LN1296,Fatima Smith,female,,1,graduate,No,9269,,649,240,0,Rural,Pending,07/02/2024,London Central
+LN1659,Ayesha Raza,F,yes,1,graduate,,2022,5983,,360,1,URBAN,approved,2020-11-14,Faisalabad
+LN2572,Ahmed Ansari,Female,yes,,Not Graduate,No,4342,4481,,,,URBAN,N,2019-05-19,karachi dha
+LN1515,Rabia Williams,Male,Y,0,Graduate,,23034,,,120,0,Semiurban ,N,23/08/2024,New York
+,,,,,,,,,,,,,,,
+LN1612,Imran Raza,female,Yes,1,GRADUATE,yes,18170,,,120,,Urban,REJECTED,16/05/2022,Karachi DHA
+LN1601,Mariam Siddiqui,F,,,Graduate,,11332,5304,,360,,Rural,approved,16-Oct-2024,ISLAMABAD F-7
+LN2346,Zainab Butt,female,yes,0,,,14394,,,180,0,Semiurban ,Rejected,02-11-2023,New York
+LN1807,Sana Smith,Male,Yes,0,Not Graduate,,22580,,442,,0,rural,REJECTED,04/09/2019,  Lahore Main  
+LN2673,Hassan Brown,F,yes,1,GRADUATE,,8295,,,,0,Rural,Pending,28/02/2020,karachi dha
+LN2713,Tariq Khan,Male,Y,0,GRADUATE,No,2401,0,,120,0,Rural,Pending,17-Aug-2022,Lahore Main
+LN1643,Sarah Malik,,,0,Not Graduate,Yes,20219,0,597,120,1,Rural,approved,03-Aug-2019,karachi dha
+LN1566,Fatima Miller,male,N,0,Graduate,No,8010,8281,,120,0,Semiurban,Approved,30-Oct-2022,ISLAMABAD F-7
+LN2196,Sara Anderson,F,,2,Under Graduate,Yes,10106,7440,,360,,rural,Y,2021-07-03,London Central
+LN2435,Imran Farooq,Male,,3+,Not Graduate,No,20229,2943,,,,URBAN,N,2024-02-04,Islamabad F-7
+LN2448,Omar Chaudhry,MALE,,2,Under Graduate,Yes,5746,0,467,360,,Semi Urban,N,2021-03-10,New York
+LN2535,Sara Brown,M,no,2,Graduate,,1538,,301,360,,Urban,Pending,28-Sep-2024,London Central
+LN1138,James Iqbal,FEMALE,no,1,Not Graduate,no,20961,,,360,,Rural,N,2024-04-13,Lahore Main
+LN2193,Robert Ansari,male,No,2,Under Graduate,No,7430,,,120,0,rural,Pending,2022-05-02,Lahore Main
+LN2280,Fatima Khan,Female,Y,1,GRADUATE,,14622,8615,,360,0,URBAN,Pending,08-21-2019,Islamabad F-7
+LN1684,Anna Davis,male,Yes,1,Graduate,,20498,4475,626,360,,Semi Urban,Rejected,2021-06-01,London Central
+LN2486,Bilal Sheikh,M,no,0,Under Graduate,,19189,4828,156,,0,Semiurban,Y,27/04/2024,Karachi DHA
+LN2390,Sarah Sheikh,M,,0,Graduate,,5062,1862,,360,1,URBAN,N,06-Sep-2022,ISLAMABAD F-7
+LN1787,Michael Miller,MALE,Y,,GRADUATE,Yes,14187,0,,,,Semiurban ,Approved,2019-07-16,London Central
+LN1170,John Smith,M,yes,0,Not Graduate,No,9374,0,,240,1,URBAN,Y,25/05/2019,New York
+LN1734,Michael Miller,M,Y,,Under Graduate,,21561,8964,601,120,1,Urban,REJECTED,15-Sep-2019,London Central
+LN2236,Salman Ansari,Female,yes,,GRADUATE,,24794,6346,295,180,1,URBAN,Y,22-Jul-2020,London Central
+LN2701,Mariam Malik,female,N,1,,No,18469,,140,,0,Semiurban,approved,22/04/2022,New York
+LN1615,James Khan,F,Yes,,Graduate,,13854,8604,,180,1,URBAN,Approved,05-Apr-2020,  Lahore Main  
+LN2208,David Iqbal,Female,no,,GRADUATE,,10834,,,,1,Rural,Y,2020-03-03,  Lahore Main  
+LN2472,Bilal Farooq,F,No,1,GRADUATE,No,19526,8969,64,,,Semi Urban,Pending,21-Jan-2022,New York
+LN2695,Mariam Butt,FEMALE,no,2,graduate,no,6770,0,246,360,1,Semiurban ,approved,30/09/2021,Faisalabad
+LN2372,Mariam Chaudhry,MALE,,,Graduate,,15886,0,633,180,1,Rural,REJECTED,02/04/2024,  Lahore Main  
+LN2212,Ahmed Khan,female,no,1,Not Graduate,,19125,1198,,360,,Semi Urban,Pending,06-Apr-2023,ISLAMABAD F-7
+LN1174,Rabia Ansari,FEMALE,,1,Not Graduate,,22258,0,,360,1,Semiurban ,N,15/12/2024,Lahore Main
+LN2235,Ali Miller,Male,No,,graduate,,8346,9795,,360,0,Semi Urban,Rejected,07-Jan-2023,Karachi DHA
+LN2146,Salman Malik,,Y,0,graduate,,24837,3442,574,240,0,rural,Approved,2020-09-29,  Lahore Main  
+LN2570,Robert Siddiqui,FEMALE,No,,Graduate,no,23529,9542,182,240,1,Urban,N,18-May-2023,Islamabad F-7
+LN2087,Salman Butt,FEMALE,Yes,2,GRADUATE,No,10169,9746,392,360,1,Rural,Approved,24/04/2022,Multan Cantt
+LN1542,Mariam Farooq,F,Yes,1,graduate,No,5384,4726,,,1,Rural,Approved,27/04/2021,Lahore Main
+LN2100,James Siddiqui,M,yes,,graduate,,1502,,,360,1,Semi Urban,N,10-Apr-2024,New York
+LN1371,Tariq Taylor,Male,Y,3+,GRADUATE,,2111,310,643,360,,rural,Pending,05-Aug-2022,ISLAMABAD F-7
+LN2119,Usman Raza,F,N,,graduate,,23472,0,298,,1,Semiurban ,Y,12-30-2019,Faisalabad
+LN1767,Salman Anderson,,no,1,Graduate,,22348,0,451,360,0,Semi Urban,Approved,12-07-2021,Islamabad F-7
+LN1330,Michael Wilson,F,No,,GRADUATE,yes,21978,304,,,,Semi Urban,REJECTED,02-Jan-2022,ISLAMABAD F-7
+LN1229,Imran Williams,female,No,,GRADUATE,No,9349,4664,472,180,0,Semiurban,Approved,09-Feb-2024,Multan Cantt
+LN2574,William Brown,Male,yes,3+,graduate,,6395,0,,120,,Rural,Y,03-22-2020,Karachi DHA
+LN1947,Salman Smith,Female,no,1,Not Graduate,No,6156,,236,120,,Semiurban,Rejected,2020-08-14,London Central
+LN1930,Rabia Brown,male,no,,Graduate,Yes,6000,3649,,360,1,Semi Urban,Approved,01-04-2021,New York
+LN1423,Anna Jones,Female,no,3+,Not Graduate,No,23118,2625,,,1,Semi Urban,REJECTED,19/05/2020,karachi dha
+LN2270,Sara Malik,F,Yes,3+,Not Graduate,yes,13797,0,,120,,Rural,Rejected,10/05/2019,Karachi DHA
+LN2337,Hassan Farooq,male,No,0,Under Graduate,,8544,,,240,,Semi Urban,Approved,2019-12-06,Multan Cantt
+LN1740,James Brown,Female,,,Not Graduate,No,20713,,518,120,,Semiurban,Rejected,2019-06-21,  Lahore Main  
+LN2588,Kashif Butt,male,yes,2,Graduate,Yes,14240,310,280,120,,rural,Approved,07-Dec-2019,New York
+LN2634,Sara Farooq,female,No,2,,,14959,,,180,0,Rural,Pending,2020-01-28,London Central
+LN2517,James Williams,F,Y,,graduate,yes,24301,,393,,0,URBAN,Rejected,08-05-2020,karachi dha
+LN1469,Hira Sheikh,M,Yes,1,graduate,no,14300,0,389,360,,Semiurban ,Rejected,08-Apr-2019,  Lahore Main  
+LN1323,Zainab Davis,FEMALE,No,2,Graduate,Yes,3231,9905,206,,1,Semi Urban,N,30-Oct-2024,  Lahore Main  
+LN1069,Emily Sheikh,M,Y,,,yes,23959,6937,,180,0,Semiurban,N,14/06/2024,Faisalabad
+LN2366,Ahmed Johnson,MALE,Y,,Graduate,,3915,0,,,,Semi Urban,Pending,06/08/2022,Faisalabad
+LN1344,Anna Farooq,M,Y,1,GRADUATE,No,6456,7208,,180,1,URBAN,approved,31-Oct-2020,London Central
+LN1707,Anna Taylor,Male,Yes,1,graduate,,10582,9348,,180,1,rural,Pending,21/07/2022,Islamabad F-7
+LN1346,Sarah Taylor,male,no,1,Not Graduate,no,4590,6458,,180,1,Urban,REJECTED,19-May-2024,Multan Cantt
+LN1979,Usman Davis,,Y,0,Not Graduate,No,5589,3293,88,360,0,Rural,N,10-07-2019,Islamabad F-7
+LN1748,Bilal Malik,female,No,0,,Yes,14434,0,265,240,1,Semiurban,Rejected,06/01/2024,Islamabad F-7
+LN1671,Imran Iqbal,female,yes,3+,graduate,,10692,2082,,,0,rural,Rejected,17-Oct-2021,ISLAMABAD F-7
+LN2161,Zainab Siddiqui,Male,Y,2,Not Graduate,No,3553,7115,435,360,1,Rural,REJECTED,09-Jun-2020,Faisalabad
+LN1511,Sana Miller,FEMALE,,0,Graduate,Yes,10353,,389,,0,Semi Urban,Pending,06/08/2019,karachi dha
+LN1110,Fatima Smith,female,no,3+,GRADUATE,,17511,8037,,,0,URBAN,Rejected,2019-08-29,Karachi DHA
+LN1578,Emily Smith,,yes,1,Not Graduate,no,18923,5523,577,240,1,URBAN,approved,2019-06-13,  Lahore Main  
+LN2195,James Brown,M,Yes,1,GRADUATE,,2841,0,,360,0,Semiurban,N,11/09/2022,Multan Cantt
+LN1357,James Ansari,female,yes,1,,no,7178,,,360,1,Urban,approved,12-04-2021,Islamabad F-7
+LN1112,Ali Miller,M,Y,0,Graduate,,24367,1578,,,1,Semiurban,N,2023-06-14,New York
+LN1511,Sana Miller,FEMALE,,0,Graduate,Yes,10353,,389,,0,Semi Urban,Pending,06/08/2019,karachi dha
+LN1421,Robert Williams,male,Yes,1,Under Graduate,yes,21762,,,360,,Semiurban,N,07-07-2019,  Lahore Main  
+LN2186,Anna Jones,Male,No,1,graduate,Yes,16552,4900,,240,1,Semiurban ,Pending,18-Feb-2023,London Central
+LN2711,Robert Davis,Female,yes,1,GRADUATE,No,1640,9302,619,180,1,Semi Urban,N,2023-01-20,  Lahore Main  
+LN2800,Hira Jones,MALE,yes,1,graduate,yes,21733,1815,,,,Semi Urban,Approved,2020-03-17,Islamabad F-7
+LN2428,Nadia Jones,Male,no,0,graduate,yes,22507,7577,174,180,1,Urban,REJECTED,02-08-2021,Multan Cantt
+LN1929,Anna Sheikh,MALE,,3+,GRADUATE,yes,24130,,,,0,URBAN,Rejected,04-Jun-2019,Multan Cantt
+LN1279,David Smith,MALE,yes,0,graduate,No,11463,0,,360,1,Semi Urban,approved,04-22-2019,  Lahore Main  
+LN2354,Mariam Ansari,F,No,,Not Graduate,,16929,,489,360,,Rural,Y,10/06/2020,Islamabad F-7
+LN1523,Laura Smith,Male,No,,Graduate,,24538,0,,120,,Urban,Approved,26-May-2019,karachi dha
+LN2505,Mariam Johnson,M,Yes,3+,Under Graduate,yes,24099,,,,,Urban,REJECTED,2022-07-07,Karachi DHA
+LN1502,Hira Sheikh,male,No,1,GRADUATE,No,1917,0,,240,0,Urban,REJECTED,10-Oct-2021,Karachi DHA
+LN2152,John Smith,Male,No,,Under Graduate,no,14395,0,498,360,1,rural,Approved,05/08/2020,Multan Cantt
+LN1586,Salman Butt,Female,no,3+,Not Graduate,Yes,6713,,272,360,1,Semiurban,N,2023-01-27,New York
+LN1861,Sana Williams,female,No,0,,,23733,,124,120,,Urban,Y,2019-09-06,ISLAMABAD F-7
+LN1220,Michael Raza,MALE,Y,1,graduate,yes,21579,7722,238,240,0,URBAN,Y,03-05-2023,London Central
+LN1322,Fatima Smith,female,Y,,Graduate,No,24879,,537,240,0,Semiurban,Rejected,2024-02-06,Karachi DHA
+LN1895,Sana Jones,Male,N,2,Graduate,no,5253,9023,,360,,Semiurban ,Pending,2020-12-01,New York
+LN1978,John Raza,F,,2,graduate,no,18831,9512,,120,1,Semiurban ,Pending,2021-04-12,New York
+LN2039,Sara Jones,Female,Yes,,Not Graduate,Yes,16699,7875,,360,1,Semiurban,approved,2021-07-23,Islamabad F-7
+LN2670,Nadia Wilson,male,No,0,Not Graduate,,9715,4125,452,,0,Semiurban ,Rejected,11/02/2019,New York
+LN1627,Mariam Williams,Male,Y,1,Under Graduate,,20362,,,,,URBAN,N,2024-03-02,London Central
+LN1609,Rabia Siddiqui,Male,Y,,Graduate,Yes,8880,,,,,rural,Rejected,12/02/2021,Faisalabad
+LN2690,John Sheikh,F,No,,Under Graduate,,7591,5705,,,,Urban,REJECTED,15-Oct-2024,  Lahore Main  
+LN2529,Sara Jones,Male,no,1,Not Graduate,,21913,0,,,,rural,approved,2022-02-28,Multan Cantt
+LN1253,Bilal Ansari,female,No,0,GRADUATE,Yes,10342,3351,681,,1,Semiurban ,REJECTED,07-Oct-2021,London Central
+LN2295,Zainab Chaudhry,M,Yes,,GRADUATE,,18289,3302,,180,1,Rural,REJECTED,2023-02-28,karachi dha
+LN1656,William Anderson,,N,0,,Yes,4309,5133,,120,,Urban,approved,16-Jul-2022,  Lahore Main  
+LN1218,Usman Iqbal,M,No,3+,Not Graduate,No,21770,0,93,120,0,Semiurban,REJECTED,30-Jan-2022,Islamabad F-7
+LN2470,Hassan Jones,Male,yes,0,Under Graduate,,17588,2728,,180,0,Semi Urban,Y,2024-10-24,Karachi DHA
+LN1577,Hassan Smith,male,Y,,,no,17429,893,485,360,,Semiurban ,REJECTED,08-18-2024,  Lahore Main  
+LN1902,Nadia Anderson,Male,,2,Under Graduate,,8648,8867,684,240,0,Rural,Pending,29/11/2019,Karachi DHA
+LN1790,William Malik,male,Y,1,graduate,Yes,14518,3199,514,180,1,Semiurban,Y,02/12/2020,New York
+LN1030,Robert Anderson,Female,,0,graduate,,18079,,158,120,,Semiurban ,REJECTED,18-Sep-2020,Islamabad F-7
+LN1866,Zainab Chaudhry,female,,3+,Under Graduate,no,6832,,,360,0,Rural,Pending,2024-10-09,ISLAMABAD F-7
+LN2630,Emily Wilson,M,Yes,,,,8176,,563,120,,Semiurban,approved,04-27-2023,  Lahore Main  
+LN2639,Hira Smith,F,No,,GRADUATE,No,23600,,371,360,1,Semi Urban,N,24-Nov-2023,Lahore Main
+LN1284,Imran Butt,,Yes,,graduate,No,2276,1506,663,360,,rural,Rejected,20/03/2023,Karachi DHA
+LN1886,Michael Ansari,Male,Yes,2,Not Graduate,no,11780,0,130,120,0,Semiurban ,Y,01-19-2021,ISLAMABAD F-7
+LN1036,Ayesha Wilson,MALE,Y,3+,Under Graduate,no,16007,0,,,0,Semiurban,Y,29/11/2019,Faisalabad
+LN1513,Laura Miller,FEMALE,no,0,Graduate,yes,9198,0,492,180,0,Semiurban ,Y,12/09/2021,karachi dha
+LN1772,Zainab Taylor,F,N,1,GRADUATE,,8770,,176,360,0,Rural,Pending,10/01/2020,  Lahore Main  
+LN1294,Hassan Davis,Female,N,0,graduate,no,5350,1567,,120,1,Rural,Approved,03-Sep-2020,  Lahore Main  
+LN1047,Michael Ansari,male,No,1,Under Graduate,no,21806,7555,520,,1,Semiurban,Y,2020-10-09,  Lahore Main  
+LN1952,Nadia Iqbal,MALE,No,,,,21895,0,491,120,,Semiurban,Pending,2024-10-07,karachi dha
